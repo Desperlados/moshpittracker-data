@@ -1,0 +1,2802 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-22T14:56:00+01:00",
+ "releasesUpdatedAt": "2026-12-22T08:54:02.661Z",
+ "concertsUpdatedAt": "2026-12-22T13:28:34.670Z",
+ "genres": [
+  "Heavy Metal",
+  "Power Metal",
+  "Thrash Metal",
+  "Death Metal",
+  "Black Metal",
+  "Doom/Stoner",
+  "Progressive Metal",
+  "Symphonic/Gothic",
+  "Metalcore",
+  "Folk/Pagan"
+ ],
+ "releases": [
+  {
+   "artist": "Sentient Ignition",
+   "album": "Maps Of Ancient Light",
+   "releaseDate": "2026-12-24",
+   "genre": "Death Metal",
+   "source": "Websuche",
+   "note": null
+  },
+  {
+   "artist": "Darkestrah",
+   "album": "Under the Blue Sky of Tengri",
+   "releaseDate": "2026-12-25",
+   "genre": "Folk/Pagan",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Man With A Mission",
+   "album": "The Circus",
+   "releaseDate": "2026-12-25",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Manntra",
+   "album": "Wild Hunt",
+   "releaseDate": "2026-12-25",
+   "genre": "Folk/Pagan",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Skagos",
+   "album": "Stricken",
+   "releaseDate": "2026-12-25",
+   "genre": "Black Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Ulver",
+   "album": "Neverland II",
+   "releaseDate": "2026-12-31",
+   "genre": "Black Metal",
+   "source": "Wikipedia",
+   "note": "Digital; physisch 5. März 2027"
+  },
+  {
+   "artist": "Callejon",
+   "album": "Das Herz ist schwer",
+   "releaseDate": "2027-01-01",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Decades",
+   "album": "Inertia Bloom",
+   "releaseDate": "2027-01-01",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Owls Woods Graves",
+   "album": "Swampthrone",
+   "releaseDate": "2027-01-01",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Aegror",
+   "album": "Reign of Disease",
+   "releaseDate": "2027-01-08",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Diamante",
+   "album": "Supernova",
+   "releaseDate": "2027-01-08",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Lord Velvet",
+   "album": "Wiccan Moon",
+   "releaseDate": "2027-01-08",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Orden Ogan",
+   "album": "Lords of the Grave",
+   "releaseDate": "2027-01-08",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Patriarchs in Black",
+   "album": "To Serve Man",
+   "releaseDate": "2027-01-08",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Powerglove",
+   "album": "Ocarina of Time",
+   "releaseDate": "2027-01-08",
+   "genre": "Power Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Scary Kids Scaring Kids",
+   "album": "Rise",
+   "releaseDate": "2027-01-08",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Takida",
+   "album": "Numbers",
+   "releaseDate": "2027-01-08",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "U.D.O.",
+   "album": "Voodoo Ranger",
+   "releaseDate": "2027-01-08",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "concealer.",
+   "album": "This Room Could Be Heaven.",
+   "releaseDate": "2027-01-08",
+   "genre": "Metalcore",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Blacktoothed",
+   "album": "Feral Bloom",
+   "releaseDate": "2027-01-15",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Carnal Ghoul",
+   "album": "Feed the Vault",
+   "releaseDate": "2027-01-15",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Dirty Honey",
+   "album": "Catch My Butterfly",
+   "releaseDate": "2027-01-15",
+   "genre": "Heavy Metal",
+   "source": "Websuche · Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Enemy Inside",
+   "album": "R.I.P.",
+   "releaseDate": "2027-01-15",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Everdawn",
+   "album": "Kali",
+   "releaseDate": "2027-01-15",
+   "genre": "Power Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Floor Jansen",
+   "album": "Hytress",
+   "releaseDate": "2027-01-15",
+   "genre": "Symphonic/Gothic",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Grave Digger",
+   "album": "Faces of Pain",
+   "releaseDate": "2027-01-15",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Hagane",
+   "album": "Through the Night",
+   "releaseDate": "2027-01-15",
+   "genre": "Power Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Ignite",
+   "album": "Still Wide Awake",
+   "releaseDate": "2027-01-15",
+   "genre": "Metalcore",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Jaded Heart",
+   "album": "Toxic",
+   "releaseDate": "2027-01-15",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Lambrini Girls",
+   "album": "No Refunds",
+   "releaseDate": "2027-01-15",
+   "genre": "Metalcore",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Margin Code",
+   "album": "Solar/Lunar",
+   "releaseDate": "2027-01-15",
+   "genre": "Progressive Metal",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Pyogenesis",
+   "album": "Adolescence",
+   "releaseDate": "2027-01-15",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Resolve",
+   "album": "Spread My Ashes into Space",
+   "releaseDate": "2027-01-15",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Sons of Cream",
+   "album": "Half and Half",
+   "releaseDate": "2027-01-15",
+   "genre": "Heavy Metal",
+   "source": "Media Junkbox",
+   "note": null
+  },
+  {
+   "artist": "Soul Glo",
+   "album": "NA I'M GON GRAB ALLAT",
+   "releaseDate": "2027-01-15",
+   "genre": "Metalcore",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Spiritus Mortis",
+   "album": "No Human Contact",
+   "releaseDate": "2027-01-15",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Wisdom in Chains",
+   "album": "The Gospel",
+   "releaseDate": "2027-01-15",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Band of Spice",
+   "album": "Fathers in the Sky",
+   "releaseDate": "2027-01-22",
+   "genre": "Doom/Stoner",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Celestial Sanctuary",
+   "album": "Cradle of the Rotten, Shrine to Those Most Foul",
+   "releaseDate": "2027-01-22",
+   "genre": "Death Metal",
+   "source": "Websuche · Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Chris Harms",
+   "album": "Aporia",
+   "releaseDate": "2027-01-22",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Clutch",
+   "album": "Wasted Lands",
+   "releaseDate": "2027-01-22",
+   "genre": "Doom/Stoner",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Gates of Ishtar",
+   "album": "Murder the Light",
+   "releaseDate": "2027-01-22",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Lifesick",
+   "album": "When Brutality Becomes the Language",
+   "releaseDate": "2027-01-22",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Meridian Veil",
+   "album": "Forgotten Sun",
+   "releaseDate": "2027-01-22",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Monolithe",
+   "album": "Agalma",
+   "releaseDate": "2027-01-22",
+   "genre": "Doom/Stoner",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Oceans Ate Alaska",
+   "album": "Purge",
+   "releaseDate": "2027-01-22",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Palaye Royale",
+   "album": "Amsterdamage",
+   "releaseDate": "2027-01-22",
+   "genre": "Heavy Metal",
+   "source": "The Metalverse",
+   "note": null
+  },
+  {
+   "artist": "Sangreal",
+   "album": "The Fisher King",
+   "releaseDate": "2027-01-22",
+   "genre": "Power Metal",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Saxon",
+   "album": "Gods of Thunder",
+   "releaseDate": "2027-01-22",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Scarlet Anger",
+   "album": "Echoes of the Past",
+   "releaseDate": "2027-01-22",
+   "genre": "Thrash Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Starkill",
+   "album": "Hanging Up My Halo",
+   "releaseDate": "2027-01-22",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Tony MacAlpine",
+   "album": "Edge of Insanity: The Second Coming",
+   "releaseDate": "2027-01-22",
+   "genre": "Progressive Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Winona Fighter",
+   "album": "Brutal & Extremely Underrated",
+   "releaseDate": "2027-01-22",
+   "genre": "Metalcore",
+   "source": "Media Junkbox",
+   "note": null
+  },
+  {
+   "artist": "Words of Farewell",
+   "album": "Heirs to Apathy",
+   "releaseDate": "2027-01-22",
+   "genre": "Death Metal",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Avslut",
+   "album": "Servants of Ruin",
+   "releaseDate": "2027-01-29",
+   "genre": "Black Metal",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Crossbone Skully",
+   "album": "Condemned to Rock n' Roll",
+   "releaseDate": "2027-01-29",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Crownshift",
+   "album": "The Shadows We Buried",
+   "releaseDate": "2027-01-29",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Death from Above 1979",
+   "album": "Private Lives",
+   "releaseDate": "2027-01-29",
+   "genre": "Heavy Metal",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Entrails",
+   "album": "Memorial Garden",
+   "releaseDate": "2027-01-29",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Iron Mask",
+   "album": "Crimson Prophecy",
+   "releaseDate": "2027-01-29",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Memoriam",
+   "album": "Endgame",
+   "releaseDate": "2027-01-29",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "MxPx",
+   "album": "Living in the Chaos",
+   "releaseDate": "2027-01-29",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Overpower",
+   "album": "…And the Moon Became as Blood",
+   "releaseDate": "2027-01-29",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Serious Black",
+   "album": "Keeper of the Light",
+   "releaseDate": "2027-01-29",
+   "genre": "Power Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Seven Kingdoms",
+   "album": "Sono Sola",
+   "releaseDate": "2027-01-29",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Seventh Wonder",
+   "album": "VII",
+   "releaseDate": "2027-01-29",
+   "genre": "Progressive Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Silent Planet",
+   "album": "Infinite Sleep",
+   "releaseDate": "2027-01-29",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Suidakra",
+   "album": "Dawnbringer",
+   "releaseDate": "2027-01-29",
+   "genre": "Folk/Pagan",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "The Interrupters",
+   "album": "Battle Scars",
+   "releaseDate": "2027-01-29",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "The Offspring",
+   "album": "Just The Punk Stuff (Live At The Stone Pony)",
+   "releaseDate": "2027-01-29",
+   "genre": "Metalcore",
+   "source": "Websuche · Metal Lair",
+   "note": "Live-Album"
+  },
+  {
+   "artist": "Trivax",
+   "album": "Sol in Noctem",
+   "releaseDate": "2027-01-29",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Vallendusk",
+   "album": "Steadfast",
+   "releaseDate": "2027-01-29",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Abyssic",
+   "album": "Trollsyn",
+   "releaseDate": "2027-02-05",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "As I Lay Dying",
+   "album": "As I Lay Dying",
+   "releaseDate": "2027-02-05",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Charlotte Wessels",
+   "album": "Mute Swan Empire",
+   "releaseDate": "2027-02-05",
+   "genre": "Symphonic/Gothic",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Extreme",
+   "album": "Paris Rising",
+   "releaseDate": "2027-02-05",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": "Live-Album"
+  },
+  {
+   "artist": "Gwydion",
+   "album": "Legacy",
+   "releaseDate": "2027-02-05",
+   "genre": "Folk/Pagan",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Horned Almighty",
+   "album": "Antipsalms",
+   "releaseDate": "2027-02-05",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Impending Doom",
+   "album": "At the Throne of God",
+   "releaseDate": "2027-02-05",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Knoll",
+   "album": "Doth Appear",
+   "releaseDate": "2027-02-05",
+   "genre": "Death Metal",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Secret Rule",
+   "album": "Someone Killed the Pope",
+   "releaseDate": "2027-02-05",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Spurv",
+   "album": "Kelolågen",
+   "releaseDate": "2027-02-05",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Terveet Kädet",
+   "album": "Subterra",
+   "releaseDate": "2027-02-05",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "The 69 Eyes",
+   "album": "Acustica",
+   "releaseDate": "2027-02-05",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "The Intersphere",
+   "album": "Peopleized",
+   "releaseDate": "2027-02-05",
+   "genre": "Progressive Metal",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Thundermother",
+   "album": "Mothers of Thunder",
+   "releaseDate": "2027-02-05",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Unlight",
+   "album": "Demons of the Underground",
+   "releaseDate": "2027-02-05",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Cloak",
+   "album": "Above, Below & Through",
+   "releaseDate": "2027-02-12",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Currents",
+   "album": "Our Fates Lie in Tandem",
+   "releaseDate": "2027-02-12",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Cyco Miko",
+   "album": "My Personal Revolution",
+   "releaseDate": "2027-02-12",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": "Compilation"
+  },
+  {
+   "artist": "Dawn of Solace",
+   "album": "Skeletons",
+   "releaseDate": "2027-02-12",
+   "genre": "Doom/Stoner",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Dream State",
+   "album": "This Beautiful Delusion",
+   "releaseDate": "2027-02-12",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Gatta Morta",
+   "album": "Immaculator",
+   "releaseDate": "2027-02-12",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Hemotoxin",
+   "album": "The Vicious Cycle",
+   "releaseDate": "2027-02-12",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Illumishade",
+   "album": "Unholy Ghosts",
+   "releaseDate": "2027-02-12",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Kerry King",
+   "album": "The End of All Gods",
+   "releaseDate": "2027-02-12",
+   "genre": "Thrash Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Pulled Apart by Horses",
+   "album": "Dopamine Hits",
+   "releaseDate": "2027-02-12",
+   "genre": "Heavy Metal",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Reliqa",
+   "album": "High Risk Thoughts",
+   "releaseDate": "2027-02-12",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Serenity",
+   "album": "Melancholia",
+   "releaseDate": "2027-02-12",
+   "genre": "Symphonic/Gothic",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "The Distillers",
+   "album": "Prey",
+   "releaseDate": "2027-02-12",
+   "genre": "Metalcore",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Vestige",
+   "album": "Mara",
+   "releaseDate": "2027-02-12",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Viscera",
+   "album": "Hunting Season",
+   "releaseDate": "2027-02-12",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Warpath",
+   "album": "Nemesis",
+   "releaseDate": "2027-02-12",
+   "genre": "Thrash Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "200 Stab Wounds",
+   "album": "Lowest Form",
+   "releaseDate": "2027-02-19",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Atomwinter",
+   "album": "Terror Testament",
+   "releaseDate": "2027-02-19",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Battlesnake",
+   "album": "Bogpocalypse and the Annihilation of Lucifer",
+   "releaseDate": "2027-02-19",
+   "genre": "Heavy Metal",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Bipolar Architecture",
+   "album": "The Worrier",
+   "releaseDate": "2027-02-19",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Brave Rival",
+   "album": "Beware the Beautiful",
+   "releaseDate": "2027-02-19",
+   "genre": "Heavy Metal",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Colour Haze",
+   "album": "Electric Starglow",
+   "releaseDate": "2027-02-19",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Evil Invaders",
+   "album": "Weaponized Chaos",
+   "releaseDate": "2027-02-19",
+   "genre": "Thrash Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Firewind",
+   "album": "Gods, Myths & Titans",
+   "releaseDate": "2027-02-19",
+   "genre": "Power Metal",
+   "source": "Wikipedia · Websuche",
+   "note": null
+  },
+  {
+   "artist": "Heathen",
+   "album": "Lifetime in Hell",
+   "releaseDate": "2027-02-19",
+   "genre": "Thrash Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Håndgemeng",
+   "album": "Scandinavian Steel",
+   "releaseDate": "2027-02-19",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Knosis",
+   "album": "Exdeus",
+   "releaseDate": "2027-02-19",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Krilloan",
+   "album": "Twilight Requiem",
+   "releaseDate": "2027-02-19",
+   "genre": "Power Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Strychnos",
+   "album": "Forever in the Moment of Death",
+   "releaseDate": "2027-02-19",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Tanith",
+   "album": "Worldview",
+   "releaseDate": "2027-02-19",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "The Halo Effect",
+   "album": "The Sum of Us",
+   "releaseDate": "2027-02-19",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Axel Rudi Pell",
+   "album": "Electric Knights",
+   "releaseDate": "2027-02-26",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Ayron Jones",
+   "album": "Excuse Me",
+   "releaseDate": "2027-02-26",
+   "genre": "Heavy Metal",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Bombus",
+   "album": "No Magic",
+   "releaseDate": "2027-02-26",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Burn Eternal",
+   "album": "Burn Eternal",
+   "releaseDate": "2027-02-26",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Candlemass",
+   "album": "Black Diamonds",
+   "releaseDate": "2027-02-26",
+   "genre": "Doom/Stoner",
+   "source": "Wikipedia",
+   "note": "Box-Set"
+  },
+  {
+   "artist": "Ciemra",
+   "album": "Into the Abyss",
+   "releaseDate": "2027-02-26",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Dream Theater",
+   "album": "Living the Dream: Live in Santiago",
+   "releaseDate": "2027-02-26",
+   "genre": "Progressive Metal",
+   "source": "Wikipedia",
+   "note": "Live-Album"
+  },
+  {
+   "artist": "Fearless V",
+   "album": "Circus Life",
+   "releaseDate": "2027-02-26",
+   "genre": "Power Metal",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Grope",
+   "album": "Mørkere",
+   "releaseDate": "2027-02-26",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Horndal",
+   "album": "The Price of Steel",
+   "releaseDate": "2027-02-26",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Kassogtha",
+   "album": "Everything Will Stay the Same",
+   "releaseDate": "2027-02-26",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "League of Distortion",
+   "album": "Sick of Bullshit",
+   "releaseDate": "2027-02-26",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Lord Vicar",
+   "album": "Fist",
+   "releaseDate": "2027-02-26",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Mar de Grises",
+   "album": "The Shapes of Meaning",
+   "releaseDate": "2027-02-26",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Mass Hysteria",
+   "album": "Zénith (Live)",
+   "releaseDate": "2027-02-26",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "live album"
+  },
+  {
+   "artist": "Monasterium",
+   "album": "Death Conquers All",
+   "releaseDate": "2027-02-26",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Slash featuring Myles Kennedy & the Conspirators",
+   "album": "Flying Blind",
+   "releaseDate": "2027-02-26",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Steve Hackett",
+   "album": "Through a Sea of Flames",
+   "releaseDate": "2027-02-26",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Terrifier",
+   "album": "Imminent Retaliation",
+   "releaseDate": "2027-02-26",
+   "genre": "Thrash Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "The Dead Daisies",
+   "album": "Lift Me Up",
+   "releaseDate": "2027-02-26",
+   "genre": "Heavy Metal",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Brainstorm",
+   "album": "Nightfall",
+   "releaseDate": "2027-03-05",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Care of Night",
+   "album": "The Rush",
+   "releaseDate": "2027-03-05",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Destroy Boys",
+   "album": "Foie Gras",
+   "releaseDate": "2027-03-05",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Dynazty",
+   "album": "Dark Arts",
+   "releaseDate": "2027-03-05",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Knives",
+   "album": "Nothing New Under the Sun",
+   "releaseDate": "2027-03-05",
+   "genre": "Metalcore",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Mavis",
+   "album": "Chrysalis",
+   "releaseDate": "2027-03-05",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Pain of Salvation",
+   "album": "The Deep End",
+   "releaseDate": "2027-03-05",
+   "genre": "Progressive Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Sabaton",
+   "album": "Legends (Deluxe)",
+   "releaseDate": "2027-03-05",
+   "genre": "Power Metal",
+   "source": "Websuche · Heavy Music HQ",
+   "note": "reissue"
+  },
+  {
+   "artist": "Staind",
+   "album": "The Space Between the Darkness and the Light",
+   "releaseDate": "2027-03-05",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Tesseract",
+   "album": "Arc_One: Obscura",
+   "releaseDate": "2027-03-05",
+   "genre": "Progressive Metal",
+   "source": "Wikipedia",
+   "note": "EP"
+  },
+  {
+   "artist": "The Chats",
+   "album": "Half Cut",
+   "releaseDate": "2027-03-05",
+   "genre": "Metalcore",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Vorga",
+   "album": "The Descent",
+   "releaseDate": "2027-03-05",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Airbag",
+   "album": "While Evading Attackers",
+   "releaseDate": "2027-03-12",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Blutengel",
+   "album": "Schatten:Welt",
+   "releaseDate": "2027-03-12",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Bokassa",
+   "album": "Anomalies",
+   "releaseDate": "2027-03-12",
+   "genre": "Doom/Stoner",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Bruce Dickinson",
+   "album": "PsychoGod",
+   "releaseDate": "2027-03-12",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Chaosbay",
+   "album": "Good",
+   "releaseDate": "2027-03-12",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Craneium",
+   "album": "Currents",
+   "releaseDate": "2027-03-12",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Disguised Malignance",
+   "album": "Chaos Magic",
+   "releaseDate": "2027-03-12",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Dragged Under",
+   "album": "Social Battery: Low",
+   "releaseDate": "2027-03-12",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Klone",
+   "album": "The Moon Is Witness",
+   "releaseDate": "2027-03-12",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Opeth",
+   "album": "Sorceress (Anniversary Edition)",
+   "releaseDate": "2027-03-12",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": "Reissue"
+  },
+  {
+   "artist": "Wargasm",
+   "album": "Right to Remain Violent",
+   "releaseDate": "2027-03-12",
+   "genre": "Metalcore",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Awake Again",
+   "album": "From Our Days of Doom",
+   "releaseDate": "2027-03-18",
+   "genre": "Metalcore",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Alexisonfire",
+   "album": "Bleed It",
+   "releaseDate": "2027-03-19",
+   "genre": "Metalcore",
+   "source": "Websuche · Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Breaking Benjamin",
+   "album": "Endless",
+   "releaseDate": "2027-03-19",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Bullet for My Valentine",
+   "album": "Social Apocalypse",
+   "releaseDate": "2027-03-19",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Dieth",
+   "album": "The Wake of the Dying Will",
+   "releaseDate": "2027-03-19",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "DragonForce",
+   "album": "DragonForce",
+   "releaseDate": "2027-03-19",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Dragony",
+   "album": "Folklorn",
+   "releaseDate": "2027-03-19",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Enforcer",
+   "album": "Metal Commandments",
+   "releaseDate": "2027-03-19",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": "EP"
+  },
+  {
+   "artist": "Grand Slam",
+   "album": "Slam!",
+   "releaseDate": "2027-03-19",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Nelson",
+   "album": "Amazing",
+   "releaseDate": "2027-03-19",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Sum 41 & Deryck Whibley",
+   "album": "Diamonds of the Night, Vol. 1",
+   "releaseDate": "2027-03-19",
+   "genre": "Metalcore",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "The Obsessed",
+   "album": "Live Fast, Love Hard, Die Free",
+   "releaseDate": "2027-03-19",
+   "genre": "Doom/Stoner",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Unto Others",
+   "album": "Nothing Lasts Forever",
+   "releaseDate": "2027-03-19",
+   "genre": "Symphonic/Gothic",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Graham Bonnet Band",
+   "album": "Circuit Breaker",
+   "releaseDate": "2027-03-26",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Grimming",
+   "album": "Jagatod",
+   "releaseDate": "2027-03-26",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Havukruunu",
+   "album": "Through Darkling Doors – Live in Finland 2026",
+   "releaseDate": "2027-03-26",
+   "genre": "Folk/Pagan",
+   "source": "Heavy Music HQ",
+   "note": "Live-Album"
+  },
+  {
+   "artist": "Phantom Wolf",
+   "album": "Devil at Your Door",
+   "releaseDate": "2027-03-26",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Starcrawler",
+   "album": "Kick Me",
+   "releaseDate": "2027-03-26",
+   "genre": "Heavy Metal",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Defecto",
+   "album": "72 Minutes",
+   "releaseDate": "2027-04-02",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Harem Scarem",
+   "album": "Rise from the Wreckage",
+   "releaseDate": "2027-04-02",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Korpiklaani",
+   "album": "Kaarne",
+   "releaseDate": "2027-04-02",
+   "genre": "Folk/Pagan",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Delain",
+   "album": "Lyra",
+   "releaseDate": "2027-04-09",
+   "genre": "Symphonic/Gothic",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Fear Factory",
+   "album": "Roboticist",
+   "releaseDate": "2027-04-09",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Moundrag",
+   "album": "Red Moon",
+   "releaseDate": "2027-04-09",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Wolves at the Gate",
+   "album": "Borderland",
+   "releaseDate": "2027-04-09",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Ianwill",
+   "album": "Hollow-born",
+   "releaseDate": "2027-04-16",
+   "genre": "Symphonic/Gothic",
+   "source": "Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Oh, Sleeper",
+   "album": "Back to the Wild",
+   "releaseDate": "2027-04-16",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Primal Fear",
+   "album": "Shadowriders",
+   "releaseDate": "2027-04-16",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Dame Tu Alma",
+   "album": "Dream of Endymion",
+   "releaseDate": "2027-04-23",
+   "genre": "Black Metal",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
+   "artist": "Dying Light",
+   "album": "The Wicked Crow",
+   "releaseDate": "2027-04-23",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Legion of the Damned",
+   "album": "Defiant Resurrection",
+   "releaseDate": "2027-04-23",
+   "genre": "Thrash Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Vulvarine",
+   "album": "Cosmic Coven",
+   "releaseDate": "2027-05-07",
+   "genre": "Heavy Metal",
+   "source": "Websuche · Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Black Coast",
+   "album": "Invisible Scars",
+   "releaseDate": "2027-05-14",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Hate World Hero",
+   "album": "The Beginning",
+   "releaseDate": "2027-05-14",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Project 86",
+   "album": "Omni Part III",
+   "releaseDate": "2027-06-01",
+   "genre": "Metalcore",
+   "source": "Websuche · Metal Lair",
+   "note": null
+  },
+  {
+   "artist": "Wolfheart",
+   "album": "Feathers Dark as Death",
+   "releaseDate": "2027-09-24",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null
+  }
+ ],
+ "concerts": [
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-03-29",
+   "city": "Dublin",
+   "country": "Ireland",
+   "venue": "3Arena",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-03-31",
+   "city": "Glasgow",
+   "country": "United Kingdom",
+   "venue": "OVO Hydro",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-02",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "venue": "Co-op Live",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-03",
+   "city": "London",
+   "country": "United Kingdom",
+   "venue": "Alexandra Palace",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-04",
+   "city": "Cardiff",
+   "country": "UK",
+   "venue": "Utilita Arena Cardiff",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-06",
+   "city": "Forest (Brussels)",
+   "country": "Belgium",
+   "venue": "Vorst Nationaal/Forest National",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-07",
+   "city": "Paris",
+   "country": "France",
+   "venue": "ZENITH PARIS - LA VILLETTE",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-09",
+   "city": "Hamburg",
+   "country": null,
+   "venue": "Sporthalle Hamburg",
+   "source": "Eventim",
+   "url": "https://www.eventim.de/en/artist/trivium/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-10",
+   "city": "Dresden",
+   "country": null,
+   "venue": "MESSE DRESDEN",
+   "source": "Eventim",
+   "url": "https://www.eventim.de/en/artist/trivium/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-11",
+   "city": "Berlin",
+   "country": null,
+   "venue": "Velodrom",
+   "source": "Eventim",
+   "url": "https://www.eventim.de/en/artist/trivium/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-13",
+   "city": "Esch-sur-Alzette",
+   "country": "LU",
+   "venue": "Rockhal",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-14",
+   "city": "Bern",
+   "country": "CH",
+   "venue": "Festhalle",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-16",
+   "city": "Frankfurt",
+   "country": null,
+   "venue": "Festhalle Frankfurt",
+   "source": "Eventim",
+   "url": "https://www.eventim.de/en/artist/trivium/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-17",
+   "city": "Düsseldorf",
+   "country": null,
+   "venue": "PSD BANK DOME",
+   "source": "Eventim",
+   "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-18",
+   "city": "Amsterdam",
+   "country": "NL",
+   "venue": "AFAS Live",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-20",
+   "city": "Praha 9",
+   "country": "Czech Republic",
+   "venue": "O2 universum",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-21",
+   "city": "Vienna",
+   "country": "AT",
+   "venue": "Stadthalle",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-23",
+   "city": "Stuttgart",
+   "country": null,
+   "venue": "Hanns-Martin-Schleyer-Halle",
+   "source": "Eventim",
+   "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-24",
+   "city": "München",
+   "country": null,
+   "venue": "Zenith",
+   "source": "Eventim",
+   "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-25",
+   "city": "Bamberg",
+   "country": null,
+   "venue": "BROSE ARENA",
+   "source": "Eventim",
+   "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-27",
+   "city": "Copenhagen",
+   "country": "DK",
+   "venue": "K.B. Hallen",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-04-29",
+   "city": "Oslo",
+   "country": "Norway",
+   "venue": "Oslo Spektrum",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-05-01",
+   "city": "Stockholm",
+   "country": "SE",
+   "venue": "Avicii Arena",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-05-03",
+   "city": "Tampere",
+   "country": "FI",
+   "venue": "Nokia Arena",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-05-15",
+   "city": "Columbus",
+   "country": "United States",
+   "venue": "Historic Crew Stadium",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/beartooth-tickets/artist/1836474?utm_medium=affiliate&utm_source=3585897-New%20Releases%20Now&irgwc=1&afsrc=1&clickid=&camefrom=CFC_BUYAT_3585897&impradid=3585897&REFERRAL_ID=tmfeedbuyat3585897&wt.mc_id=aff_BUYAT_3585897&impradname=New%20Releases%20Now&ircid=4272"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-05-29",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "venue": "Temple Newsam",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/artist/K8vZ9178zM0?ac_link=setlist_findtickets"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-05-30",
+   "city": "Hatfield",
+   "country": "UK",
+   "venue": "Slam Dunk (South)",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-01",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "venue": "Melkweg",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/artist/K8vZ9178zM0?ac_link=setlist_findtickets"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-04",
+   "city": "Nürburg",
+   "country": "GER",
+   "venue": "Rock am Ring",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-05",
+   "city": "Hradec Králové",
+   "country": "CZE",
+   "venue": "Rock For People",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-06",
+   "city": "Nürnberg",
+   "country": "GER",
+   "venue": "Rock im Park",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-08",
+   "city": "Budapest",
+   "country": "HUN",
+   "venue": "Akvárium Klub",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-09",
+   "city": "Zagreb",
+   "country": "HRV",
+   "venue": "Arena Zagreb",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-11",
+   "city": "Nickelsdorf",
+   "country": "AUT",
+   "venue": "Nova Rock",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-12",
+   "city": "Interlaken",
+   "country": "SWI",
+   "venue": "Greenfield",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-15",
+   "city": "Dornbirn",
+   "country": "AUT",
+   "venue": "Conrad Sohm",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-17",
+   "city": "Warsaw",
+   "country": "POL",
+   "venue": "Summer Punch",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-19",
+   "city": "Dessel",
+   "country": "BEL",
+   "venue": "Graspop Metal Meeting",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-25",
+   "city": "Leipzig",
+   "country": "GER",
+   "venue": "Impericon",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-26",
+   "city": "Münster",
+   "country": "GER",
+   "venue": "Vainstream",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-28",
+   "city": "Lyon",
+   "country": "FRA",
+   "venue": "CCO",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-29",
+   "city": "Toulouse",
+   "country": "FRA",
+   "venue": "Le Bikini",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-06-30",
+   "city": "Barcelona",
+   "country": "SPA",
+   "venue": "Razzmatazz",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "In Flames",
+   "concertDate": "2027-07-01",
+   "city": "Göteborg",
+   "country": "Sweden",
+   "venue": "Frihamnen",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-07-02",
+   "city": "Viveiro",
+   "country": "SPA",
+   "venue": "Resurrection Fest",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Beartooth",
+   "concertDate": "2027-07-04",
+   "city": "Lisbon",
+   "country": "POR",
+   "venue": "MEO Arena",
+   "source": "themosh.net",
+   "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  }
+ ],
+ "bands": [
+  {
+   "artist": "200 Stab Wounds",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Abyssic",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Aegror",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Airbag",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Alexisonfire",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "As I Lay Dying",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Atomwinter",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Avslut",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Awake Again",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Axel Rudi Pell",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Ayron Jones",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Band of Spice",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Battlesnake",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Bipolar Architecture",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Black Coast",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Blacktoothed",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Blutengel",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Bokassa",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Bombus",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Brainstorm",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Brave Rival",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Breaking Benjamin",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Bruce Dickinson",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Bullet for My Valentine",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Burn Eternal",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Callejon",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Candlemass",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Care of Night",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Carnal Ghoul",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Celestial Sanctuary",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Chaosbay",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Charlotte Wessels",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Chris Harms",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Ciemra",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Cloak",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Clutch",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Colour Haze",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "concealer.",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Craneium",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Crossbone Skully",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Crownshift",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Currents",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Cyco Miko",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Dame Tu Alma",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Darkestrah",
+   "genre": "Folk/Pagan"
+  },
+  {
+   "artist": "Dawn of Solace",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Death from Above 1979",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Decades",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Defecto",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Delain",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Destroy Boys",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Diamante",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Dieth",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Dirty Honey",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Disguised Malignance",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Dragged Under",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "DragonForce",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Dragony",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Dream State",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Dream Theater",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Dying Light",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Dynazty",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Enemy Inside",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Enforcer",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Entrails",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Everdawn",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Evil Invaders",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Extreme",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Fear Factory",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Fearless V",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Firewind",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Floor Jansen",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Gates of Ishtar",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Gatta Morta",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Graham Bonnet Band",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Grand Slam",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Grave Digger",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Grimming",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Grope",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Gwydion",
+   "genre": "Folk/Pagan"
+  },
+  {
+   "artist": "Hagane",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Harem Scarem",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Hate World Hero",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Havukruunu",
+   "genre": "Folk/Pagan"
+  },
+  {
+   "artist": "Heathen",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Hemotoxin",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Horndal",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Horned Almighty",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Håndgemeng",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Ianwill",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Ignite",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Illumishade",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Impending Doom",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Iron Mask",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Jaded Heart",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Kassogtha",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Kerry King",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Klone",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Knives",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Knoll",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Knosis",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Korpiklaani",
+   "genre": "Folk/Pagan"
+  },
+  {
+   "artist": "Krilloan",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Lambrini Girls",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "League of Distortion",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Legion of the Damned",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Lifesick",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Lord Velvet",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Lord Vicar",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Man With A Mission",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Manntra",
+   "genre": "Folk/Pagan"
+  },
+  {
+   "artist": "Mar de Grises",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Margin Code",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Mass Hysteria",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Mavis",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Memoriam",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Meridian Veil",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Monasterium",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Monolithe",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Moundrag",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "MxPx",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Nelson",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Oceans Ate Alaska",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Oh, Sleeper",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Opeth",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Orden Ogan",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Overpower",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Owls Woods Graves",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Pain of Salvation",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Palaye Royale",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Patriarchs in Black",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Phantom Wolf",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Powerglove",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Primal Fear",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Project 86",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Pulled Apart by Horses",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Pyogenesis",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Reliqa",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Resolve",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Sabaton",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Sangreal",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Saxon",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Scarlet Anger",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Scary Kids Scaring Kids",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Secret Rule",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Sentient Ignition",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Serenity",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Serious Black",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Seven Kingdoms",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Seventh Wonder",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Silent Planet",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Skagos",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Slash featuring Myles Kennedy & the Conspirators",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Sons of Cream",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Soul Glo",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Spiritus Mortis",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Spurv",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Staind",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Starcrawler",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Starkill",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Steve Hackett",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Strychnos",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Suidakra",
+   "genre": "Folk/Pagan"
+  },
+  {
+   "artist": "Sum 41 & Deryck Whibley",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Takida",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Tanith",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Terrifier",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Terveet Kädet",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Tesseract",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "The 69 Eyes",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "The Chats",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "The Dead Daisies",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "The Distillers",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "The Halo Effect",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "The Interrupters",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "The Intersphere",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "The Obsessed",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "The Offspring",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Thundermother",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Tony MacAlpine",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Trivax",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "U.D.O.",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Ulver",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Unlight",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Unto Others",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Vallendusk",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Vestige",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Viscera",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Vorga",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Vulvarine",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Wargasm",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Warpath",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Winona Fighter",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Wisdom in Chains",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Wolfheart",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Wolves at the Gate",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Words of Farewell",
+   "genre": "Death Metal"
+  }
+ ]
+}
