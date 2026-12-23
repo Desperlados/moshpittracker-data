@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T14:56:00+01:00",
- "releasesUpdatedAt": "2026-12-22T08:54:02.661Z",
+ "generatedAt": "2026-12-23T09:51:04+01:00",
+ "releasesUpdatedAt": "2026-12-23T08:50:23.861Z",
  "concertsUpdatedAt": "2026-12-22T13:28:34.670Z",
  "genres": [
   "Heavy Metal",
@@ -17,12 +17,92 @@
  ],
  "releases": [
   {
+   "artist": "Hexcastle",
+   "album": "Arx Obscura",
+   "releaseDate": "2026-12-23",
+   "genre": "Black Metal",
+   "source": "Metal Archives",
+   "note": null
+  },
+  {
+   "artist": "Lifeblood",
+   "album": "Per Aspera Ad Astra",
+   "releaseDate": "2026-12-23",
+   "genre": "Black Metal",
+   "source": "Metal Archives",
+   "note": null
+  },
+  {
+   "artist": "Soulers",
+   "album": "Desperation V",
+   "releaseDate": "2026-12-23",
+   "genre": "Doom/Stoner",
+   "source": "Metal Archives",
+   "note": null
+  },
+  {
+   "artist": "Supremative / Genocidal Rites",
+   "album": "Genocidal Rites / Supremative",
+   "releaseDate": "2026-12-23",
+   "genre": "Black Metal",
+   "source": "Metal Archives",
+   "note": "Split"
+  },
+  {
+   "artist": "Unflesh",
+   "album": "Unflesh",
+   "releaseDate": "2026-12-23",
+   "genre": "Death Metal",
+   "source": "Metal Archives",
+   "note": null
+  },
+  {
+   "artist": "罪號人~Zygote~",
+   "album": "罪獄旤 Catastrophizing",
+   "releaseDate": "2026-12-23",
+   "genre": "Heavy Metal",
+   "source": "Metal Archives",
+   "note": null
+  },
+  {
+   "artist": "Funus",
+   "album": "Still Circling Downwards (Acoustic Version)",
+   "releaseDate": "2026-12-24",
+   "genre": "Black Metal",
+   "source": "Metal Archives",
+   "note": "Single"
+  },
+  {
    "artist": "Sentient Ignition",
    "album": "Maps Of Ancient Light",
    "releaseDate": "2026-12-24",
    "genre": "Death Metal",
-   "source": "Websuche",
+   "source": "Websuche · Metal Archives",
    "note": null
+  },
+  {
+   "artist": "Septic Karnage",
+   "album": "Like 7 Years of Pure Animegrind!!!",
+   "releaseDate": "2026-12-24",
+   "genre": "Death Metal",
+   "source": "Metal Archives",
+   "note": "Compilation"
+  },
+  {
+   "artist": "Vaticide",
+   "album": "Devils & Demons",
+   "releaseDate": "2026-12-24",
+   "genre": "Thrash Metal",
+   "source": "Metal Archives",
+   "note": null
+  },
+  {
+   "artist": "A Somber Funeral",
+   "album": "May the Sky Be the Limit",
+   "releaseDate": "2026-12-25",
+   "genre": "Black Metal",
+   "source": "Metal Archives",
+   "note": "EP"
   },
   {
    "artist": "Darkestrah",
@@ -33,11 +113,35 @@
    "note": null
   },
   {
+   "artist": "Decimate Our Kind",
+   "album": "The Hell in the Ordinary",
+   "releaseDate": "2026-12-25",
+   "genre": "Death Metal",
+   "source": "Metal Archives",
+   "note": null
+  },
+  {
+   "artist": "Gölden Axe",
+   "album": "Love, Lies And Loaded Dice",
+   "releaseDate": "2026-12-25",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
+   "artist": "Jesus Cringe",
+   "album": "Uncanny Metopic Suture",
+   "releaseDate": "2026-12-25",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null
+  },
+  {
    "artist": "Man With A Mission",
    "album": "The Circus",
    "releaseDate": "2026-12-25",
    "genre": "Heavy Metal",
-   "source": "Wikipedia",
+   "source": "Wikipedia · Heavy Music HQ",
    "note": null
   },
   {
@@ -45,16 +149,40 @@
    "album": "Wild Hunt",
    "releaseDate": "2026-12-25",
    "genre": "Folk/Pagan",
-   "source": "Wikipedia",
+   "source": "Wikipedia · Heavy Music HQ",
    "note": null
   },
   {
-   "artist": "Skagos",
-   "album": "Stricken",
+   "artist": "Medenera",
+   "album": "La notte apre le sue porte",
    "releaseDate": "2026-12-25",
    "genre": "Black Metal",
-   "source": "Wikipedia",
+   "source": "Metal Archives",
    "note": null
+  },
+  {
+   "artist": "Osmazome / Sadoghoul",
+   "album": "Sodomitic Protovagrancy",
+   "releaseDate": "2026-12-25",
+   "genre": "Black Metal",
+   "source": "Metal Archives",
+   "note": "Split"
+  },
+  {
+   "artist": "Sukkubys",
+   "album": "Schadenfreude",
+   "releaseDate": "2026-12-25",
+   "genre": "Black Metal",
+   "source": "Metal Archives",
+   "note": null
+  },
+  {
+   "artist": "Weerzin",
+   "album": "Zwijnenbestijger",
+   "releaseDate": "2026-12-25",
+   "genre": "Black Metal",
+   "source": "Metal Archives",
+   "note": "EP"
   },
   {
    "artist": "Ulver",
@@ -97,6 +225,14 @@
    "note": null
   },
   {
+   "artist": "concealer.",
+   "album": "This Room Could Be Heaven.",
+   "releaseDate": "2027-01-08",
+   "genre": "Metalcore",
+   "source": "Demonic Nights",
+   "note": null
+  },
+  {
    "artist": "Diamante",
    "album": "Supernova",
    "releaseDate": "2027-01-08",
@@ -110,14 +246,6 @@
    "releaseDate": "2027-01-08",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
-  },
-  {
-   "artist": "Orden Ogan",
-   "album": "Lords of the Grave",
-   "releaseDate": "2027-01-08",
-   "genre": "Power Metal",
-   "source": "Wikipedia",
    "note": null
   },
   {
@@ -158,14 +286,6 @@
    "releaseDate": "2027-01-08",
    "genre": "Heavy Metal",
    "source": "Wikipedia",
-   "note": null
-  },
-  {
-   "artist": "concealer.",
-   "album": "This Room Could Be Heaven.",
-   "releaseDate": "2027-01-08",
-   "genre": "Metalcore",
-   "source": "Demonic Nights",
    "note": null
   },
   {
@@ -1325,7 +1445,7 @@
    "album": "Endless",
    "releaseDate": "2027-03-19",
    "genre": "Heavy Metal",
-   "source": "Wikipedia",
+   "source": "Wikipedia · overdrivelive.net",
    "note": null
   },
   {
@@ -2015,6 +2135,10 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "A Somber Funeral",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Abyssic",
    "genre": "Doom/Stoner"
   },
@@ -2203,6 +2327,10 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "Decimate Our Kind",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Defecto",
    "genre": "Progressive Metal"
   },
@@ -2299,6 +2427,10 @@
    "genre": "Symphonic/Gothic"
   },
   {
+   "artist": "Funus",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Gates of Ishtar",
    "genre": "Death Metal"
   },
@@ -2331,6 +2463,10 @@
    "genre": "Folk/Pagan"
   },
   {
+   "artist": "Gölden Axe",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Hagane",
    "genre": "Power Metal"
   },
@@ -2353,6 +2489,10 @@
   {
    "artist": "Hemotoxin",
    "genre": "Death Metal"
+  },
+  {
+   "artist": "Hexcastle",
+   "genre": "Black Metal"
   },
   {
    "artist": "Horndal",
@@ -2389,6 +2529,10 @@
   {
    "artist": "Jaded Heart",
    "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Jesus Cringe",
+   "genre": "Death Metal"
   },
   {
    "artist": "Kassogtha",
@@ -2435,6 +2579,10 @@
    "genre": "Thrash Metal"
   },
   {
+   "artist": "Lifeblood",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Lifesick",
    "genre": "Metalcore"
   },
@@ -2469,6 +2617,10 @@
   {
    "artist": "Mavis",
    "genre": "Metalcore"
+  },
+  {
+   "artist": "Medenera",
+   "genre": "Black Metal"
   },
   {
    "artist": "Memoriam",
@@ -2511,8 +2663,8 @@
    "genre": "Progressive Metal"
   },
   {
-   "artist": "Orden Ogan",
-   "genre": "Power Metal"
+   "artist": "Osmazome / Sadoghoul",
+   "genre": "Black Metal"
   },
   {
    "artist": "Overpower",
@@ -2595,6 +2747,10 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Septic Karnage",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Serenity",
    "genre": "Symphonic/Gothic"
   },
@@ -2615,10 +2771,6 @@
    "genre": "Metalcore"
   },
   {
-   "artist": "Skagos",
-   "genre": "Black Metal"
-  },
-  {
    "artist": "Slash featuring Myles Kennedy & the Conspirators",
    "genre": "Heavy Metal"
   },
@@ -2629,6 +2781,10 @@
   {
    "artist": "Soul Glo",
    "genre": "Metalcore"
+  },
+  {
+   "artist": "Soulers",
+   "genre": "Doom/Stoner"
   },
   {
    "artist": "Spiritus Mortis",
@@ -2663,8 +2819,16 @@
    "genre": "Folk/Pagan"
   },
   {
+   "artist": "Sukkubys",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Sum 41 & Deryck Whibley",
    "genre": "Metalcore"
+  },
+  {
+   "artist": "Supremative / Genocidal Rites",
+   "genre": "Black Metal"
   },
   {
    "artist": "Takida",
@@ -2743,6 +2907,10 @@
    "genre": "Black Metal"
   },
   {
+   "artist": "Unflesh",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Unlight",
    "genre": "Black Metal"
   },
@@ -2753,6 +2921,10 @@
   {
    "artist": "Vallendusk",
    "genre": "Black Metal"
+  },
+  {
+   "artist": "Vaticide",
+   "genre": "Thrash Metal"
   },
   {
    "artist": "Vestige",
@@ -2779,6 +2951,10 @@
    "genre": "Thrash Metal"
   },
   {
+   "artist": "Weerzin",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Winona Fighter",
    "genre": "Metalcore"
   },
@@ -2797,6 +2973,10 @@
   {
    "artist": "Words of Farewell",
    "genre": "Death Metal"
+  },
+  {
+   "artist": "罪號人~Zygote~",
+   "genre": "Heavy Metal"
   }
  ]
 }
