@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-23T09:51:04+01:00",
- "releasesUpdatedAt": "2026-12-23T08:50:23.861Z",
+ "generatedAt": "2026-12-24T09:52:11+01:00",
+ "releasesUpdatedAt": "2026-12-24T08:50:54.761Z",
  "concertsUpdatedAt": "2026-12-22T13:28:34.670Z",
  "genres": [
   "Heavy Metal",
@@ -16,6 +16,722 @@
   "Folk/Pagan"
  ],
  "releases": [
+  {
+   "artist": "Cloven Hoof",
+   "album": "Never a Prophet in Your Own Land",
+   "releaseDate": "2026-09-25",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/5MT0QlKCVTnLz0VfVxLrGG"
+  },
+  {
+   "artist": "Lacrimas Profundere",
+   "album": "Lay Me Down O Silent Fear",
+   "releaseDate": "2026-09-25",
+   "genre": "Symphonic/Gothic",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/06smIdi6gtRme1ltsloWst"
+  },
+  {
+   "artist": "Metalite",
+   "album": "Discovery",
+   "releaseDate": "2026-09-25",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/2ftAZGz5dN2VBtXooux5Q8"
+  },
+  {
+   "artist": "Amon Amarth",
+   "album": "The Allfather Awakens",
+   "releaseDate": "2026-10-02",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3wWGwDzC7aLeOOV85PUMmh"
+  },
+  {
+   "artist": "Brymir",
+   "album": "What We Leave Behind",
+   "releaseDate": "2026-10-02",
+   "genre": "Folk/Pagan",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/7evJoB8VJPRH78mfAOuX52"
+  },
+  {
+   "artist": "Frozen Crown",
+   "album": "The Legend of the Six Kings",
+   "releaseDate": "2026-10-02",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3RWVd1atwXdPYAr3ZvXVYj"
+  },
+  {
+   "artist": "Imminence",
+   "album": "Axis Mundi",
+   "releaseDate": "2026-10-02",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/2lMWLzBdhNZ6asnZRLsitT"
+  },
+  {
+   "artist": "Miss May I",
+   "album": "No Place for Me",
+   "releaseDate": "2026-10-02",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3mBFreN8RPwTvFRjwkCZAa"
+  },
+  {
+   "artist": "Smoulder",
+   "album": "Witch Wife in an Alien World",
+   "releaseDate": "2026-10-09",
+   "genre": "Doom/Stoner",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3808SzhSJ1FU8gJllXoIbV"
+  },
+  {
+   "artist": "Tungsten",
+   "album": "Ashes",
+   "releaseDate": "2026-10-09",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/5I1v7LeFFrkwOqeMl3oiRm"
+  },
+  {
+   "artist": "Wage War",
+   "album": "Landfall",
+   "releaseDate": "2026-10-09",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0Ay1TtiMnvGMq1SnRXOnHp"
+  },
+  {
+   "artist": "Elysion",
+   "album": "Identity",
+   "releaseDate": "2026-10-16",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/6NoBpbNd2fVnb73aKzLTm6"
+  },
+  {
+   "artist": "Gloryhammer",
+   "album": "Space 1993: Wrath of Kor-Virliath",
+   "releaseDate": "2026-10-16",
+   "genre": "Power Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/6omfB3FEnCZjXjsH1AMoCI"
+  },
+  {
+   "artist": "Gothminister",
+   "album": "We Are All Demons",
+   "releaseDate": "2026-10-16",
+   "genre": "Symphonic/Gothic",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3AO21Ik9cPZmbX8hjrqIUl"
+  },
+  {
+   "artist": "Iapetus",
+   "album": "The Mother Void",
+   "releaseDate": "2026-10-16",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/6ipNjJ6lW6m3NnaZ3SAIEJ"
+  },
+  {
+   "artist": "Insomnium",
+   "album": "Netherworlds",
+   "releaseDate": "2026-10-16",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/4951xpcIwMAPnhBzCY47dn"
+  },
+  {
+   "artist": "Master",
+   "album": "Among the Seeds of Death",
+   "releaseDate": "2026-10-16",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/6cjiRcqhX54pGNmgYri6iq"
+  },
+  {
+   "artist": "Mother of Graves",
+   "album": "The Light That Keeps Us",
+   "releaseDate": "2026-10-16",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0ZMo2KVpENWdufCW2awbsI"
+  },
+  {
+   "artist": "Temperance",
+   "album": "Arcani",
+   "releaseDate": "2026-10-16",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0qt534LZMLWVb7LJpfzqeL"
+  },
+  {
+   "artist": "Anagnorisis",
+   "album": "Caregriever",
+   "releaseDate": "2026-10-23",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/2RDpTS8WCsqqw4yoo55QMy"
+  },
+  {
+   "artist": "Dragonland",
+   "album": "Prophecies",
+   "releaseDate": "2026-10-23",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3v2nLRA6DW4b9sr0S6opyV"
+  },
+  {
+   "artist": "Forbidden",
+   "album": "Forbidden",
+   "releaseDate": "2026-10-23",
+   "genre": "Thrash Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0TlpUYO3l2VaIQeshmf0wQ"
+  },
+  {
+   "artist": "Half Me",
+   "album": "Dogma",
+   "releaseDate": "2026-10-23",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/35fCwI0kqyptJbWYFv7Srf"
+  },
+  {
+   "artist": "Ignea",
+   "album": "Monumental",
+   "releaseDate": "2026-10-23",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3GMzYbdq0hHfAtl6IufZR5"
+  },
+  {
+   "artist": "Iommi",
+   "album": "From the Dark",
+   "releaseDate": "2026-10-23",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Wolves in the Throne Room",
+   "album": "Estuary",
+   "releaseDate": "2026-10-23",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/511sRdt65eu4O7kciac68R"
+  },
+  {
+   "artist": "Blind Channel",
+   "album": "Painstream",
+   "releaseDate": "2026-10-30",
+   "genre": "Metalcore",
+   "source": "Media Junkbox",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/7Jsy2NKQfHt9zAT2rXGI0R"
+  },
+  {
+   "artist": "Cirith Ungol",
+   "album": "All the Shadows",
+   "releaseDate": "2026-10-30",
+   "genre": "Doom/Stoner",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3P2xuRX2duTR5szpMwK0MP"
+  },
+  {
+   "artist": "Crystal Eyes",
+   "album": "Thunder God",
+   "releaseDate": "2026-10-30",
+   "genre": "Power Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3OxWB8SHxR5ukn4UB7ldzA"
+  },
+  {
+   "artist": "Darkest Hour",
+   "album": "Suffer Divine",
+   "releaseDate": "2026-10-30",
+   "genre": "Metalcore",
+   "source": "Media Junkbox",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/1RSEGA4IMVEVzACVonsQTP"
+  },
+  {
+   "artist": "Enslaved",
+   "album": "Mið",
+   "releaseDate": "2026-10-30",
+   "genre": "Progressive Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/4YMrTpx1I30qGlSsRzzwMm"
+  },
+  {
+   "artist": "Xentrix",
+   "album": "Allied with the Enemy",
+   "releaseDate": "2026-10-30",
+   "genre": "Thrash Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/6e7lWuSMdAFAf0MR1vNefK"
+  },
+  {
+   "artist": "Carnifex",
+   "album": "More than Misery",
+   "releaseDate": "2026-11-06",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/4qrt6Dxmo2t9BwHt8fB75Q"
+  },
+  {
+   "artist": "Cult of Luna",
+   "album": "In the Shadow of Your Shadow",
+   "releaseDate": "2026-11-06",
+   "genre": "Doom/Stoner",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/2jo7MOpWqcaorbFYvAhmZL"
+  },
+  {
+   "artist": "Extol",
+   "album": "Aura of Decay",
+   "releaseDate": "2026-11-06",
+   "genre": "Progressive Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/7DZluT9OJKwoQVzcwTA3vx"
+  },
+  {
+   "artist": "Hatebreed",
+   "album": "Fatal Paradox",
+   "releaseDate": "2026-11-06",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0oJ6F8pi3Tago0ACutMmTw"
+  },
+  {
+   "artist": "Hypno5e",
+   "album": "Trame Noire",
+   "releaseDate": "2026-11-06",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/4kGXM3pTwu8EmDFn9MqnTV"
+  },
+  {
+   "artist": "Prong",
+   "album": "Prong",
+   "releaseDate": "2026-11-06",
+   "genre": "Thrash Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/4rResGJMZyJL8Z2urPJHZ3"
+  },
+  {
+   "artist": "Trollfest",
+   "album": "Trollywood",
+   "releaseDate": "2026-11-06",
+   "genre": "Folk/Pagan",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/5gRwuZh0JFd1GimorydK5G"
+  },
+  {
+   "artist": "Underdark",
+   "album": "O Come Forth Annihilation",
+   "releaseDate": "2026-11-06",
+   "genre": "Black Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/1osRVxMNsvStxhyyB8q1eO"
+  },
+  {
+   "artist": "Waylander",
+   "album": "Mac Tíre – Son of the Land",
+   "releaseDate": "2026-11-06",
+   "genre": "Folk/Pagan",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/1IbqI7VQ1R2kkoRJcRlAJk"
+  },
+  {
+   "artist": "Artificial Brain",
+   "album": "Antillia",
+   "releaseDate": "2026-11-13",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/6Z9z8yQXuE1z4rYYyxGQyJ"
+  },
+  {
+   "artist": "Assumption",
+   "album": "Paradox of the Arrow",
+   "releaseDate": "2026-11-13",
+   "genre": "Doom/Stoner",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0GeHRQQY9UNwbiDeRWxVaM"
+  },
+  {
+   "artist": "Iron Savior",
+   "album": "Deathbringer",
+   "releaseDate": "2026-11-13",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/5bOw9JhR3X79LHJhvX0S2p"
+  },
+  {
+   "artist": "Satanic Warmaster",
+   "album": "Drachenkreuz",
+   "releaseDate": "2026-11-13",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/5A8BXwuxpgaYHVPFDT8Z9N"
+  },
+  {
+   "artist": "Sinister",
+   "album": "Lucid Nightmares",
+   "releaseDate": "2026-11-13",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0QyRlluUoRKNTAneaz6cmA"
+  },
+  {
+   "artist": "Walls of Jericho",
+   "album": "System Error: Humanity",
+   "releaseDate": "2026-11-13",
+   "genre": "Metalcore",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/7HWDlCAh3dwKvIMjGY5Rf3"
+  },
+  {
+   "artist": "Yngwie Malmsteen",
+   "album": "Hell or High Water",
+   "releaseDate": "2026-11-13",
+   "genre": "Heavy Metal",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Azarath",
+   "album": "Scorn Eternal",
+   "releaseDate": "2026-11-20",
+   "genre": "Death Metal",
+   "source": "Media Junkbox",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/7ufjdSzasrgzKS3eEjfALv"
+  },
+  {
+   "artist": "Domkraft",
+   "album": "Night Songs",
+   "releaseDate": "2026-11-20",
+   "genre": "Doom/Stoner",
+   "source": "Demonic Nights",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3gTZdYDFWuLN6aWUKpDwMD"
+  },
+  {
+   "artist": "Down",
+   "album": "Volume V",
+   "releaseDate": "2026-11-20",
+   "genre": "Doom/Stoner",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3zORhuGv9MMKoUhNnJtnyk"
+  },
+  {
+   "artist": "Suicide Silence",
+   "album": "Graceless",
+   "releaseDate": "2026-11-20",
+   "genre": "Metalcore",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/1wuUydn2HW0pnmQnTFNJtL"
+  },
+  {
+   "artist": "The Foreshadowing",
+   "album": "Ozymandias",
+   "releaseDate": "2026-11-20",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/024nLfH0jbWuyzt0Qvn7K1"
+  },
+  {
+   "artist": "Thy Catafalque",
+   "album": "XIII: Sárga erdő",
+   "releaseDate": "2026-11-20",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/7xcuUTuXqVLUwDItIW8J8p"
+  },
+  {
+   "artist": "Trivium",
+   "album": "Crown in the Grave",
+   "releaseDate": "2026-11-20",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ"
+  },
+  {
+   "artist": "Vanishing Point",
+   "album": "Eremition",
+   "releaseDate": "2026-11-20",
+   "genre": "Progressive Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/6u4BNtk7UrJz2pFJMMRUFd"
+  },
+  {
+   "artist": "Wolf",
+   "album": "Hour of the Wolf",
+   "releaseDate": "2026-11-20",
+   "genre": "Heavy Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/007bdBr3gNGbw5XHx0QQAc"
+  },
+  {
+   "artist": "Mgła",
+   "album": "Traitors to the Human Cause",
+   "releaseDate": "2026-11-24",
+   "genre": "Black Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/4Ka9zWnyIZquHCIYr1GP3W"
+  },
+  {
+   "artist": "Týr",
+   "album": "Týr",
+   "releaseDate": "2026-11-24",
+   "genre": "Folk/Pagan",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0dufuWZ6dkqtpj79Orl2Ie"
+  },
+  {
+   "artist": "Aodon",
+   "album": "Khamsin",
+   "releaseDate": "2026-11-27",
+   "genre": "Black Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/5wAyUtHPinTCPoV4rw8Vk0"
+  },
+  {
+   "artist": "Carnal Savagery",
+   "album": "Sickening Acts of Barbarity",
+   "releaseDate": "2026-11-27",
+   "genre": "Death Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/35d6Gkq17HVVY6DGrdZZTC"
+  },
+  {
+   "artist": "Contrarian",
+   "album": "Escaping Depravity",
+   "releaseDate": "2026-11-27",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/7vrgx1XYnpEOPNVrpLD7M7"
+  },
+  {
+   "artist": "Leviathan",
+   "album": "Die to This",
+   "releaseDate": "2026-11-27",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/6VzgZvdcOWpJIuxBf4X5L3"
+  },
+  {
+   "artist": "Mystic Prophecy",
+   "album": "In Metal",
+   "releaseDate": "2026-11-27",
+   "genre": "Power Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/1V2uDIiHmY3EDmibA5pfXs"
+  },
+  {
+   "artist": "Northlane",
+   "album": "Anemoia",
+   "releaseDate": "2026-11-27",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/7yMWsbfHNltTLoasYCbXBw"
+  },
+  {
+   "artist": "Ophis",
+   "album": "Encased in Deathlike Layers",
+   "releaseDate": "2026-11-27",
+   "genre": "Doom/Stoner",
+   "source": "Demonic Nights",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/2hhs3UoPrL6ewcksw4J37k"
+  },
+  {
+   "artist": "PeelingFlesh",
+   "album": "PeelingFlesh",
+   "releaseDate": "2026-11-27",
+   "genre": "Death Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3QPyiUIOXOLFyolBw7v7cu"
+  },
+  {
+   "artist": "Repentance",
+   "album": "Retaliate",
+   "releaseDate": "2026-11-27",
+   "genre": "Thrash Metal",
+   "source": "Demonic Nights",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/52RRhqdMHS6VBiYRKRx7cZ"
+  },
+  {
+   "artist": "Whiplash",
+   "album": "Roar",
+   "releaseDate": "2026-11-27",
+   "genre": "Thrash Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/5NU5irBBlLRXFvfjZd66nQ"
+  },
+  {
+   "artist": "Infant Annihilator",
+   "album": "The Somnial Plunge into Cyclic Ebullition",
+   "releaseDate": "2026-12-01",
+   "genre": "Death Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/2Uhma4B3JEAkmwgkQmyvK1"
+  },
+  {
+   "artist": "Hanabie.",
+   "album": "Umami",
+   "releaseDate": "2026-12-02",
+   "genre": "Metalcore",
+   "source": "Wikipedia",
+   "note": null
+  },
+  {
+   "artist": "Catalyst Crime",
+   "album": "Acquired Immunity",
+   "releaseDate": "2026-12-04",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/5yP3qtOmtgnE9IgAyO3pvz"
+  },
+  {
+   "artist": "Eleine",
+   "album": "The Water Taste of Blood",
+   "releaseDate": "2026-12-04",
+   "genre": "Symphonic/Gothic",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/5RV13lcX5MCqNrHdistSNU"
+  },
+  {
+   "artist": "Archon Angel",
+   "album": "Beyond the Grave",
+   "releaseDate": "2026-12-11",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/2V57Z1TpJH47vDRS78gy5g"
+  },
+  {
+   "artist": "Void Sector Zero",
+   "album": "Dead Space Enigma",
+   "releaseDate": "2026-12-11",
+   "genre": "Progressive Metal",
+   "source": "Demonic Nights",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/79t7KZPfsLEGU6RbjoBgKl"
+  },
+  {
+   "artist": "Æther Realm",
+   "album": "Season of Bloodshed",
+   "releaseDate": "2026-12-11",
+   "genre": "Folk/Pagan",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3gBOzTLLtWYGUoke6mBns1"
+  },
+  {
+   "artist": "Brother Against Brother",
+   "album": "The Legion Awakens",
+   "releaseDate": "2026-12-18",
+   "genre": "Heavy Metal",
+   "source": "Demonic Nights",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3PLDUkr28aFVkK3LmW3GWO"
+  },
+  {
+   "artist": "Knife",
+   "album": "Into Your Nightmare",
+   "releaseDate": "2026-12-18",
+   "genre": "Thrash Metal",
+   "source": "Demonic Nights",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/1Mc3F8VYOu84UGsZfWbwNf"
+  },
+  {
+   "artist": "Wind Wraith",
+   "album": "The Devil's Songbook",
+   "releaseDate": "2026-12-18",
+   "genre": "Power Metal",
+   "source": "The Metalverse",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/62DIv1FqyzDdWXsnZH8fdj"
+  },
+  {
+   "artist": "Skagos",
+   "album": "Stricken",
+   "releaseDate": "2026-12-21",
+   "genre": "Black Metal",
+   "source": "Websuche · Bindrune Recordings",
+   "note": null
+  },
   {
    "artist": "Hexcastle",
    "album": "Arx Obscura",
@@ -71,7 +787,8 @@
    "releaseDate": "2026-12-24",
    "genre": "Black Metal",
    "source": "Metal Archives",
-   "note": "Single"
+   "note": "Single",
+   "spotifyUrl": "https://open.spotify.com/album/4wN2kFliWJo5CIMGSabVTn"
   },
   {
    "artist": "Sentient Ignition",
@@ -111,7 +828,7 @@
    "releaseDate": "2026-12-25",
    "genre": "Folk/Pagan",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": "Compilation"
   },
   {
    "artist": "Decimate Our Kind",
@@ -120,6 +837,15 @@
    "genre": "Death Metal",
    "source": "Metal Archives",
    "note": null
+  },
+  {
+   "artist": "Döderjök",
+   "album": "Döderjök",
+   "releaseDate": "2026-12-25",
+   "genre": "Black Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/0rkz7Rvctx0dAArtmNnJEl"
   },
   {
    "artist": "Gölden Axe",
@@ -142,7 +868,7 @@
    "album": "The Circus",
    "releaseDate": "2026-12-25",
    "genre": "Heavy Metal",
-   "source": "Wikipedia · Heavy Music HQ",
+   "source": "Wikipedia · Heavy Music HQ · Loudwire",
    "note": null,
    "spotifyUrl": "https://open.spotify.com/album/0J6HrgbBhe1GGqrkXXLPL6"
   },
@@ -187,6 +913,22 @@
    "source": "Metal Archives",
    "note": "EP",
    "spotifyUrl": "https://open.spotify.com/album/3WYlt0ampVCjIvXW9GKxNw"
+  },
+  {
+   "artist": "Black Winter",
+   "album": "Primum Ens",
+   "releaseDate": "2026-12-28",
+   "genre": "Black Metal",
+   "source": "Metal Archives · Websuche",
+   "note": null
+  },
+  {
+   "artist": "Lost Dawning",
+   "album": "Lost Dawning",
+   "releaseDate": "2026-12-28",
+   "genre": "Power Metal",
+   "source": "Metal Archives · Websuche",
+   "note": null
   },
   {
    "artist": "Ulver",
@@ -2191,8 +2933,32 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Amon Amarth",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Anagnorisis",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Aodon",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Archon Angel",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Artificial Brain",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "As I Lay Dying",
    "genre": "Metalcore"
+  },
+  {
+   "artist": "Assumption",
+   "genre": "Doom/Stoner"
   },
   {
    "artist": "Atomwinter",
@@ -2215,6 +2981,10 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "Azarath",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Band of Spice",
    "genre": "Doom/Stoner"
   },
@@ -2231,7 +3001,15 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Black Winter",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Blacktoothed",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Blind Channel",
    "genre": "Metalcore"
   },
   {
@@ -2259,8 +3037,16 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "Brother Against Brother",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Bruce Dickinson",
    "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Brymir",
+   "genre": "Folk/Pagan"
   },
   {
    "artist": "Bullet for My Valentine",
@@ -2287,6 +3073,18 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Carnal Savagery",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Carnifex",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Catalyst Crime",
+   "genre": "Symphonic/Gothic"
+  },
+  {
    "artist": "Celestial Sanctuary",
    "genre": "Death Metal"
   },
@@ -2307,8 +3105,16 @@
    "genre": "Black Metal"
   },
   {
+   "artist": "Cirith Ungol",
+   "genre": "Doom/Stoner"
+  },
+  {
    "artist": "Cloak",
    "genre": "Black Metal"
+  },
+  {
+   "artist": "Cloven Hoof",
+   "genre": "Heavy Metal"
   },
   {
    "artist": "Clutch",
@@ -2323,6 +3129,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Contrarian",
+   "genre": "Progressive Metal"
+  },
+  {
    "artist": "Craneium",
    "genre": "Doom/Stoner"
   },
@@ -2335,6 +3145,14 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Crystal Eyes",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Cult of Luna",
+   "genre": "Doom/Stoner"
+  },
+  {
    "artist": "Currents",
    "genre": "Metalcore"
   },
@@ -2345,6 +3163,10 @@
   {
    "artist": "Dame Tu Alma",
    "genre": "Black Metal"
+  },
+  {
+   "artist": "Darkest Hour",
+   "genre": "Metalcore"
   },
   {
    "artist": "Darkestrah",
@@ -2395,11 +3217,23 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Domkraft",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Down",
+   "genre": "Doom/Stoner"
+  },
+  {
    "artist": "Dragged Under",
    "genre": "Metalcore"
   },
   {
    "artist": "DragonForce",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Dragonland",
    "genre": "Power Metal"
   },
   {
@@ -2423,12 +3257,28 @@
    "genre": "Power Metal"
   },
   {
+   "artist": "Döderjök",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Eleine",
+   "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Elysion",
+   "genre": "Symphonic/Gothic"
+  },
+  {
    "artist": "Enemy Inside",
    "genre": "Symphonic/Gothic"
   },
   {
    "artist": "Enforcer",
    "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Enslaved",
+   "genre": "Progressive Metal"
   },
   {
    "artist": "Entrails",
@@ -2441,6 +3291,10 @@
   {
    "artist": "Evil Invaders",
    "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Extol",
+   "genre": "Progressive Metal"
   },
   {
    "artist": "Extreme",
@@ -2463,6 +3317,14 @@
    "genre": "Symphonic/Gothic"
   },
   {
+   "artist": "Forbidden",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Frozen Crown",
+   "genre": "Power Metal"
+  },
+  {
    "artist": "Funus",
    "genre": "Black Metal"
   },
@@ -2473,6 +3335,14 @@
   {
    "artist": "Gatta Morta",
    "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Gloryhammer",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Gothminister",
+   "genre": "Symphonic/Gothic"
   },
   {
    "artist": "Graham Bonnet Band",
@@ -2507,11 +3377,23 @@
    "genre": "Power Metal"
   },
   {
+   "artist": "Half Me",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Hanabie.",
+   "genre": "Metalcore"
+  },
+  {
    "artist": "Harem Scarem",
    "genre": "Heavy Metal"
   },
   {
    "artist": "Hate World Hero",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Hatebreed",
    "genre": "Metalcore"
   },
   {
@@ -2539,12 +3421,24 @@
    "genre": "Black Metal"
   },
   {
+   "artist": "Hypno5e",
+   "genre": "Progressive Metal"
+  },
+  {
    "artist": "Håndgemeng",
    "genre": "Doom/Stoner"
   },
   {
    "artist": "Ianwill",
    "genre": "Symphonic/Gothic"
+  },
+  {
+   "artist": "Iapetus",
+   "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Ignea",
+   "genre": "Progressive Metal"
   },
   {
    "artist": "Ignite",
@@ -2555,11 +3449,31 @@
    "genre": "Symphonic/Gothic"
   },
   {
+   "artist": "Imminence",
+   "genre": "Metalcore"
+  },
+  {
    "artist": "Impending Doom",
    "genre": "Metalcore"
   },
   {
+   "artist": "Infant Annihilator",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Insomnium",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Iommi",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Iron Mask",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Iron Savior",
    "genre": "Power Metal"
   },
   {
@@ -2583,6 +3497,10 @@
    "genre": "Progressive Metal"
   },
   {
+   "artist": "Knife",
+   "genre": "Thrash Metal"
+  },
+  {
    "artist": "Knives",
    "genre": "Metalcore"
   },
@@ -2603,6 +3521,10 @@
    "genre": "Power Metal"
   },
   {
+   "artist": "Lacrimas Profundere",
+   "genre": "Symphonic/Gothic"
+  },
+  {
    "artist": "Lambrini Girls",
    "genre": "Metalcore"
   },
@@ -2613,6 +3535,10 @@
   {
    "artist": "Legion of the Damned",
    "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Leviathan",
+   "genre": "Black Metal"
   },
   {
    "artist": "Lifeblood",
@@ -2629,6 +3555,10 @@
   {
    "artist": "Lord Vicar",
    "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Lost Dawning",
+   "genre": "Power Metal"
   },
   {
    "artist": "Man With A Mission",
@@ -2651,6 +3581,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Master",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Mavis",
    "genre": "Metalcore"
   },
@@ -2667,11 +3601,27 @@
    "genre": "Black Metal"
   },
   {
+   "artist": "Metalite",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Mgła",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Miss May I",
+   "genre": "Metalcore"
+  },
+  {
    "artist": "Monasterium",
    "genre": "Doom/Stoner"
   },
   {
    "artist": "Monolithe",
+   "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Mother of Graves",
    "genre": "Doom/Stoner"
   },
   {
@@ -2683,8 +3633,16 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Mystic Prophecy",
+   "genre": "Power Metal"
+  },
+  {
    "artist": "Nelson",
    "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Northlane",
+   "genre": "Metalcore"
   },
   {
    "artist": "Oceans Ate Alaska",
@@ -2697,6 +3655,10 @@
   {
    "artist": "Opeth",
    "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Ophis",
+   "genre": "Doom/Stoner"
   },
   {
    "artist": "Osmazome / Sadoghoul",
@@ -2723,6 +3685,10 @@
    "genre": "Doom/Stoner"
   },
   {
+   "artist": "PeelingFlesh",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Phantom Wolf",
    "genre": "Heavy Metal"
   },
@@ -2739,6 +3705,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Prong",
+   "genre": "Thrash Metal"
+  },
+  {
    "artist": "Pulled Apart by Horses",
    "genre": "Heavy Metal"
   },
@@ -2751,6 +3721,10 @@
    "genre": "Progressive Metal"
   },
   {
+   "artist": "Repentance",
+   "genre": "Thrash Metal"
+  },
+  {
    "artist": "Resolve",
    "genre": "Metalcore"
   },
@@ -2761,6 +3735,10 @@
   {
    "artist": "Sangreal",
    "genre": "Power Metal"
+  },
+  {
+   "artist": "Satanic Warmaster",
+   "genre": "Black Metal"
   },
   {
    "artist": "Saxon",
@@ -2807,8 +3785,20 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Sinister",
+   "genre": "Death Metal"
+  },
+  {
+   "artist": "Skagos",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Slash featuring Myles Kennedy & the Conspirators",
    "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Smoulder",
+   "genre": "Doom/Stoner"
   },
   {
    "artist": "Sons of Cream",
@@ -2851,6 +3841,10 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Suicide Silence",
+   "genre": "Metalcore"
+  },
+  {
    "artist": "Suidakra",
    "genre": "Folk/Pagan"
   },
@@ -2873,6 +3867,10 @@
   {
    "artist": "Tanith",
    "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Temperance",
+   "genre": "Symphonic/Gothic"
   },
   {
    "artist": "Terrifier",
@@ -2903,6 +3901,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "The Foreshadowing",
+   "genre": "Symphonic/Gothic"
+  },
+  {
    "artist": "The Halo Effect",
    "genre": "Death Metal"
   },
@@ -2927,6 +3929,10 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "Thy Catafalque",
+   "genre": "Progressive Metal"
+  },
+  {
    "artist": "Tony MacAlpine",
    "genre": "Progressive Metal"
   },
@@ -2935,11 +3941,31 @@
    "genre": "Black Metal"
   },
   {
+   "artist": "Trivium",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Trollfest",
+   "genre": "Folk/Pagan"
+  },
+  {
+   "artist": "Tungsten",
+   "genre": "Power Metal"
+  },
+  {
+   "artist": "Týr",
+   "genre": "Folk/Pagan"
+  },
+  {
    "artist": "U.D.O.",
    "genre": "Heavy Metal"
   },
   {
    "artist": "Ulver",
+   "genre": "Black Metal"
+  },
+  {
+   "artist": "Underdark",
    "genre": "Black Metal"
   },
   {
@@ -2959,6 +3985,10 @@
    "genre": "Black Metal"
   },
   {
+   "artist": "Vanishing Point",
+   "genre": "Progressive Metal"
+  },
+  {
    "artist": "Vaticide",
    "genre": "Thrash Metal"
   },
@@ -2971,12 +4001,24 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Void Sector Zero",
+   "genre": "Progressive Metal"
+  },
+  {
    "artist": "Vorga",
    "genre": "Black Metal"
   },
   {
    "artist": "Vulvarine",
    "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Wage War",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Walls of Jericho",
+   "genre": "Metalcore"
   },
   {
    "artist": "Wargasm",
@@ -2987,8 +4029,20 @@
    "genre": "Thrash Metal"
   },
   {
+   "artist": "Waylander",
+   "genre": "Folk/Pagan"
+  },
+  {
    "artist": "Weerzin",
    "genre": "Black Metal"
+  },
+  {
+   "artist": "Whiplash",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Wind Wraith",
+   "genre": "Power Metal"
   },
   {
    "artist": "Winona Fighter",
@@ -2999,6 +4053,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Wolf",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Wolfheart",
    "genre": "Death Metal"
   },
@@ -3007,8 +4065,24 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Wolves in the Throne Room",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Words of Farewell",
    "genre": "Death Metal"
+  },
+  {
+   "artist": "Xentrix",
+   "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Yngwie Malmsteen",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Æther Realm",
+   "genre": "Folk/Pagan"
   },
   {
    "artist": "罪號人~Zygote~",
