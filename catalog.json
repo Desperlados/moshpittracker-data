@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T09:58:37+01:00",
+ "generatedAt": "2026-12-26T10:01:32+01:00",
  "releasesUpdatedAt": "2026-12-24T08:50:54.761Z",
- "concertsUpdatedAt": "2026-12-22T13:28:34.670Z",
+ "concertsUpdatedAt": "2026-12-26T08:57:06.509Z",
  "genres": [
   "Heavy Metal",
   "Power Metal",
@@ -16,33 +16,6 @@
   "Folk/Pagan"
  ],
  "releases": [
-  {
-   "artist": "Cloven Hoof",
-   "album": "Never a Prophet in Your Own Land",
-   "releaseDate": "2026-09-25",
-   "genre": "Heavy Metal",
-   "source": "Wikipedia",
-   "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/5MT0QlKCVTnLz0VfVxLrGG"
-  },
-  {
-   "artist": "Lacrimas Profundere",
-   "album": "Lay Me Down O Silent Fear",
-   "releaseDate": "2026-09-25",
-   "genre": "Symphonic/Gothic",
-   "source": "Wikipedia",
-   "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/06smIdi6gtRme1ltsloWst"
-  },
-  {
-   "artist": "Metalite",
-   "album": "Discovery",
-   "releaseDate": "2026-09-25",
-   "genre": "Power Metal",
-   "source": "Wikipedia",
-   "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/2ftAZGz5dN2VBtXooux5Q8"
-  },
   {
    "artist": "Amon Amarth",
    "album": "The Allfather Awakens",
@@ -857,7 +830,8 @@
    "releaseDate": "2026-12-25",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/28RvCJrU3z4qECpIKZ748D"
   },
   {
    "artist": "Man With A Mission",
@@ -936,6 +910,38 @@
    "note": null
   },
   {
+   "artist": "Obscurus Rex",
+   "album": "...et Homo Factus Est",
+   "releaseDate": "2026-12-28",
+   "genre": "Heavy Metal",
+   "source": "Metal Archives · Websuche",
+   "note": null
+  },
+  {
+   "artist": "Sadael",
+   "album": "Harmony Beyond",
+   "releaseDate": "2026-12-28",
+   "genre": "Death Metal",
+   "source": "Metal Archives · Websuche",
+   "note": null
+  },
+  {
+   "artist": "Wocket Launcher",
+   "album": "The Beasts Beyond the Beds & Baths",
+   "releaseDate": "2026-12-28",
+   "genre": "Metalcore",
+   "source": "Metal Archives · Websuche",
+   "note": null
+  },
+  {
+   "artist": "Mortal",
+   "album": "One With the Abyss Above",
+   "releaseDate": "2026-12-29",
+   "genre": "Black Metal",
+   "source": "Metal Archives · Websuche",
+   "note": null
+  },
+  {
    "artist": "Ulver",
    "album": "Neverland II",
    "releaseDate": "2026-12-31",
@@ -974,7 +980,7 @@
    "album": "EXHALE",
    "releaseDate": "2027-01-06",
    "genre": "Metalcore",
-   "source": "Metal Lair · Websuche",
+   "source": "Manuell",
    "note": null
   },
   {
@@ -1011,14 +1017,6 @@
    "source": "Heavy Music HQ",
    "note": null,
    "spotifyUrl": "https://open.spotify.com/album/7G9Qb3jGOHGPUDc1rlVmj0"
-  },
-  {
-   "artist": "Orden Ogan",
-   "album": "Lords of the Grave",
-   "releaseDate": "2027-01-08",
-   "genre": "Power Metal",
-   "source": "Wikipedia",
-   "note": null
   },
   {
    "artist": "Patriarchs in Black",
@@ -1355,7 +1353,7 @@
    "album": "872",
    "releaseDate": "2027-01-27",
    "genre": "Black Metal",
-   "source": "Metal Lair · Websuche",
+   "source": "Manuell",
    "note": null
   },
   {
@@ -1371,7 +1369,7 @@
    "album": "Misanthropic Bloodlust Hex",
    "releaseDate": "2027-01-29",
    "genre": "Black Metal",
-   "source": "Metal Lair · Websuche",
+   "source": "Manuell",
    "note": null,
    "spotifyUrl": "https://open.spotify.com/album/3mYxnq6UFbJG8KKO8IulVH"
   },
@@ -3155,10 +3153,6 @@
    "genre": "Black Metal"
   },
   {
-   "artist": "Cloven Hoof",
-   "genre": "Heavy Metal"
-  },
-  {
    "artist": "Clutch",
    "genre": "Doom/Stoner"
   },
@@ -3571,10 +3565,6 @@
    "genre": "Power Metal"
   },
   {
-   "artist": "Lacrimas Profundere",
-   "genre": "Symphonic/Gothic"
-  },
-  {
    "artist": "Lambrini Girls",
    "genre": "Metalcore"
   },
@@ -3651,10 +3641,6 @@
    "genre": "Black Metal"
   },
   {
-   "artist": "Metalite",
-   "genre": "Power Metal"
-  },
-  {
    "artist": "Mgła",
    "genre": "Black Metal"
   },
@@ -3669,6 +3655,10 @@
   {
    "artist": "Monolithe",
    "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Mortal",
+   "genre": "Black Metal"
   },
   {
    "artist": "Mother of Graves",
@@ -3695,6 +3685,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Obscurus Rex",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Oceans Ate Alaska",
    "genre": "Metalcore"
   },
@@ -3709,10 +3703,6 @@
   {
    "artist": "Ophis",
    "genre": "Doom/Stoner"
-  },
-  {
-   "artist": "Orden Ogan",
-   "genre": "Power Metal"
   },
   {
    "artist": "Osmazome / Sadoghoul",
@@ -3785,6 +3775,10 @@
   {
    "artist": "Sabaton",
    "genre": "Power Metal"
+  },
+  {
+   "artist": "Sadael",
+   "genre": "Death Metal"
   },
   {
    "artist": "Sangreal",
@@ -4104,6 +4098,10 @@
   },
   {
    "artist": "Wisdom in Chains",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Wocket Launcher",
    "genre": "Metalcore"
   },
   {
