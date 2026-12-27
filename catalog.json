@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-26T10:01:32+01:00",
- "releasesUpdatedAt": "2026-12-24T08:50:54.761Z",
- "concertsUpdatedAt": "2026-12-26T08:57:06.509Z",
+ "generatedAt": "2026-12-27T02:03:46+01:00",
+ "releasesUpdatedAt": "2026-12-27T01:00:39.505Z",
+ "concertsUpdatedAt": "2026-12-26T09:00:28.434Z",
  "genres": [
   "Heavy Metal",
   "Power Metal",
@@ -1170,7 +1170,7 @@
    "album": "Spread My Ashes into Space",
    "releaseDate": "2027-01-15",
    "genre": "Metalcore",
-   "source": "Wikipedia",
+   "source": "Wikipedia · joshuaclear.github.io",
    "note": null,
    "spotifyUrl": "https://open.spotify.com/album/1QSwzyZhcBJt9jfRjM3NQ8"
   },
@@ -1203,7 +1203,7 @@
    "album": "The Gospel",
    "releaseDate": "2027-01-15",
    "genre": "Metalcore",
-   "source": "Heavy Music HQ",
+   "source": "Heavy Music HQ · joshuaclear.github.io",
    "note": null,
    "spotifyUrl": "https://open.spotify.com/album/0lrE2TxHuD2CjkwrQykY2l"
   },
@@ -1470,7 +1470,7 @@
    "album": "Infinite Sleep",
    "releaseDate": "2027-01-29",
    "genre": "Metalcore",
-   "source": "Wikipedia",
+   "source": "Wikipedia · joshuaclear.github.io",
    "note": null
   },
   {
@@ -1669,6 +1669,14 @@
    "spotifyUrl": "https://open.spotify.com/album/2UsysRnB94jJQSE1F7SSae"
   },
   {
+   "artist": "Dischordia",
+   "album": "Nocturne",
+   "releaseDate": "2027-02-12",
+   "genre": "Death Metal",
+   "source": "Metal Lair · Websuche",
+   "note": null
+  },
+  {
    "artist": "Dream State",
    "album": "This Beautiful Delusion",
    "releaseDate": "2027-02-12",
@@ -1705,7 +1713,15 @@
    "album": "The End of All Gods",
    "releaseDate": "2027-02-12",
    "genre": "Thrash Metal",
-   "source": "Wikipedia",
+   "source": "Wikipedia · The Metalverse",
+   "note": null
+  },
+  {
+   "artist": "Petals Of Carrion",
+   "album": "If Only Once More, Make It Last Forever",
+   "releaseDate": "2027-02-12",
+   "genre": "Metalcore",
+   "source": "joshuaclear.github.io",
    "note": null
   },
   {
@@ -1906,7 +1922,7 @@
    "album": "No Magic",
    "releaseDate": "2027-02-26",
    "genre": "Doom/Stoner",
-   "source": "Heavy Music HQ",
+   "source": "Heavy Music HQ · Wikipedia",
    "note": null
   },
   {
@@ -2019,7 +2035,7 @@
    "album": "Flying Blind",
    "releaseDate": "2027-02-26",
    "genre": "Heavy Metal",
-   "source": "Wikipedia",
+   "source": "Wikipedia · The Metalverse",
    "note": null
   },
   {
@@ -2117,7 +2133,7 @@
    "album": "The Space Between the Darkness and the Light",
    "releaseDate": "2027-03-05",
    "genre": "Metalcore",
-   "source": "Wikipedia",
+   "source": "Wikipedia · The Metalverse",
    "note": null
   },
   {
@@ -2173,7 +2189,7 @@
    "album": "PsychoGod",
    "releaseDate": "2027-03-12",
    "genre": "Heavy Metal",
-   "source": "Wikipedia",
+   "source": "Wikipedia · The Metalverse",
    "note": null
   },
   {
@@ -2254,7 +2270,7 @@
    "album": "Endless",
    "releaseDate": "2027-03-19",
    "genre": "Heavy Metal",
-   "source": "Wikipedia · overdrivelive.net",
+   "source": "Wikipedia · overdrivelive.net · The Metalverse",
    "note": null
   },
   {
@@ -2262,7 +2278,7 @@
    "album": "Social Apocalypse",
    "releaseDate": "2027-03-19",
    "genre": "Metalcore",
-   "source": "Wikipedia",
+   "source": "Wikipedia · The Metalverse",
    "note": null,
    "spotifyUrl": "https://open.spotify.com/album/6TBRv74cGwsNjrRWKx1pWk"
   },
@@ -2418,7 +2434,7 @@
    "album": "Roboticist",
    "releaseDate": "2027-04-09",
    "genre": "Metalcore",
-   "source": "Wikipedia",
+   "source": "Wikipedia · The Metalverse",
    "note": null,
    "spotifyUrl": "https://open.spotify.com/album/1MQP8y8cF0kIUGWcJCiGBd"
   },
@@ -2532,37 +2548,37 @@
    "artist": "In Flames",
    "concertDate": "2027-03-29",
    "city": "Dublin",
-   "country": "Ireland",
+   "country": "IE",
    "venue": "3Arena",
-   "source": "Ticketmaster",
-   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
    "artist": "In Flames",
    "concertDate": "2027-03-31",
    "city": "Glasgow",
-   "country": "United Kingdom",
+   "country": "UK",
    "venue": "OVO Hydro",
-   "source": "Ticketmaster",
-   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
    "artist": "In Flames",
    "concertDate": "2027-04-02",
    "city": "Manchester",
-   "country": "United Kingdom",
+   "country": "UK",
    "venue": "Co-op Live",
-   "source": "Ticketmaster",
-   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
    "artist": "In Flames",
    "concertDate": "2027-04-03",
    "city": "London",
-   "country": "United Kingdom",
+   "country": "UK",
    "venue": "Alexandra Palace",
-   "source": "Ticketmaster",
-   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
    "artist": "In Flames",
@@ -2576,26 +2592,26 @@
   {
    "artist": "In Flames",
    "concertDate": "2027-04-06",
-   "city": "Forest (Brussels)",
-   "country": "Belgium",
-   "venue": "Vorst Nationaal/Forest National",
-   "source": "Ticketmaster",
-   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+   "city": "Brussels",
+   "country": "BE",
+   "venue": "Forest National",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
    "artist": "In Flames",
    "concertDate": "2027-04-07",
    "city": "Paris",
-   "country": "France",
-   "venue": "ZENITH PARIS - LA VILLETTE",
-   "source": "Ticketmaster",
-   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+   "country": "FR",
+   "venue": "Zénith Paris",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
    "artist": "In Flames",
    "concertDate": "2027-04-09",
    "city": "Hamburg",
-   "country": null,
+   "country": "DE",
    "venue": "Sporthalle Hamburg",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/"
@@ -2604,8 +2620,8 @@
    "artist": "In Flames",
    "concertDate": "2027-04-10",
    "city": "Dresden",
-   "country": null,
-   "venue": "MESSE DRESDEN",
+   "country": "DE",
+   "venue": "Messe Dresden",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/"
   },
@@ -2613,7 +2629,7 @@
    "artist": "In Flames",
    "concertDate": "2027-04-11",
    "city": "Berlin",
-   "country": null,
+   "country": "DE",
    "venue": "Velodrom",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/"
@@ -2640,7 +2656,7 @@
    "artist": "In Flames",
    "concertDate": "2027-04-16",
    "city": "Frankfurt",
-   "country": null,
+   "country": "DE",
    "venue": "Festhalle Frankfurt",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/"
@@ -2649,8 +2665,8 @@
    "artist": "In Flames",
    "concertDate": "2027-04-17",
    "city": "Düsseldorf",
-   "country": null,
-   "venue": "PSD BANK DOME",
+   "country": "DE",
+   "venue": "PSD Bank Dome",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
   },
@@ -2685,7 +2701,7 @@
    "artist": "In Flames",
    "concertDate": "2027-04-23",
    "city": "Stuttgart",
-   "country": null,
+   "country": "DE",
    "venue": "Hanns-Martin-Schleyer-Halle",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
@@ -2694,7 +2710,7 @@
    "artist": "In Flames",
    "concertDate": "2027-04-24",
    "city": "München",
-   "country": null,
+   "country": "DE",
    "venue": "Zenith",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
@@ -2703,8 +2719,8 @@
    "artist": "In Flames",
    "concertDate": "2027-04-25",
    "city": "Bamberg",
-   "country": null,
-   "venue": "BROSE ARENA",
+   "country": "DE",
+   "venue": "Brose Arena",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
   },
@@ -2721,10 +2737,10 @@
    "artist": "In Flames",
    "concertDate": "2027-04-29",
    "city": "Oslo",
-   "country": "Norway",
-   "venue": "Oslo Spektrum",
-   "source": "Ticketmaster",
-   "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
+   "country": "NO",
+   "venue": "Spektrum",
+   "source": "lambgoat.com",
+   "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
    "artist": "In Flames",
@@ -3249,6 +3265,10 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "Dischordia",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Disguised Malignance",
    "genre": "Death Metal"
   },
@@ -3731,6 +3751,10 @@
   {
    "artist": "PeelingFlesh",
    "genre": "Death Metal"
+  },
+  {
+   "artist": "Petals Of Carrion",
+   "genre": "Metalcore"
   },
   {
    "artist": "Phantom Wolf",
