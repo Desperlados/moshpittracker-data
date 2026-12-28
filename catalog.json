@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-27T02:03:46+01:00",
- "releasesUpdatedAt": "2026-12-27T01:00:39.505Z",
+ "generatedAt": "2026-12-28T02:03:39+01:00",
+ "releasesUpdatedAt": "2026-12-28T01:00:28.732Z",
  "concertsUpdatedAt": "2026-12-26T09:00:28.434Z",
  "genres": [
   "Heavy Metal",
@@ -23,7 +23,8 @@
    "genre": "Death Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3wWGwDzC7aLeOOV85PUMmh"
+   "spotifyUrl": "https://open.spotify.com/album/3wWGwDzC7aLeOOV85PUMmh",
+   "type": "album"
   },
   {
    "artist": "Brymir",
@@ -32,7 +33,8 @@
    "genre": "Folk/Pagan",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/7evJoB8VJPRH78mfAOuX52"
+   "spotifyUrl": "https://open.spotify.com/album/7evJoB8VJPRH78mfAOuX52",
+   "type": "album"
   },
   {
    "artist": "Frozen Crown",
@@ -41,7 +43,8 @@
    "genre": "Power Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3RWVd1atwXdPYAr3ZvXVYj"
+   "spotifyUrl": "https://open.spotify.com/album/3RWVd1atwXdPYAr3ZvXVYj",
+   "type": "album"
   },
   {
    "artist": "Imminence",
@@ -50,7 +53,8 @@
    "genre": "Metalcore",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/2lMWLzBdhNZ6asnZRLsitT"
+   "spotifyUrl": "https://open.spotify.com/album/2lMWLzBdhNZ6asnZRLsitT",
+   "type": "album"
   },
   {
    "artist": "Miss May I",
@@ -59,7 +63,8 @@
    "genre": "Metalcore",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3mBFreN8RPwTvFRjwkCZAa"
+   "spotifyUrl": "https://open.spotify.com/album/3mBFreN8RPwTvFRjwkCZAa",
+   "type": "album"
   },
   {
    "artist": "Smoulder",
@@ -68,7 +73,8 @@
    "genre": "Doom/Stoner",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3808SzhSJ1FU8gJllXoIbV"
+   "spotifyUrl": "https://open.spotify.com/album/3808SzhSJ1FU8gJllXoIbV",
+   "type": "album"
   },
   {
    "artist": "Tungsten",
@@ -77,7 +83,8 @@
    "genre": "Power Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/5I1v7LeFFrkwOqeMl3oiRm"
+   "spotifyUrl": "https://open.spotify.com/album/5I1v7LeFFrkwOqeMl3oiRm",
+   "type": "album"
   },
   {
    "artist": "Wage War",
@@ -86,7 +93,8 @@
    "genre": "Metalcore",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/0Ay1TtiMnvGMq1SnRXOnHp"
+   "spotifyUrl": "https://open.spotify.com/album/0Ay1TtiMnvGMq1SnRXOnHp",
+   "type": "album"
   },
   {
    "artist": "Elysion",
@@ -95,7 +103,8 @@
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/6NoBpbNd2fVnb73aKzLTm6"
+   "spotifyUrl": "https://open.spotify.com/album/6NoBpbNd2fVnb73aKzLTm6",
+   "type": "album"
   },
   {
    "artist": "Gloryhammer",
@@ -104,7 +113,8 @@
    "genre": "Power Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/6omfB3FEnCZjXjsH1AMoCI"
+   "spotifyUrl": "https://open.spotify.com/album/6omfB3FEnCZjXjsH1AMoCI",
+   "type": "album"
   },
   {
    "artist": "Gothminister",
@@ -113,7 +123,8 @@
    "genre": "Symphonic/Gothic",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3AO21Ik9cPZmbX8hjrqIUl"
+   "spotifyUrl": "https://open.spotify.com/album/3AO21Ik9cPZmbX8hjrqIUl",
+   "type": "album"
   },
   {
    "artist": "Iapetus",
@@ -122,7 +133,8 @@
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/6ipNjJ6lW6m3NnaZ3SAIEJ"
+   "spotifyUrl": "https://open.spotify.com/album/6ipNjJ6lW6m3NnaZ3SAIEJ",
+   "type": "album"
   },
   {
    "artist": "Insomnium",
@@ -131,7 +143,8 @@
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/4951xpcIwMAPnhBzCY47dn"
+   "spotifyUrl": "https://open.spotify.com/album/4951xpcIwMAPnhBzCY47dn",
+   "type": "album"
   },
   {
    "artist": "Master",
@@ -140,7 +153,8 @@
    "genre": "Death Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/6cjiRcqhX54pGNmgYri6iq"
+   "spotifyUrl": "https://open.spotify.com/album/6cjiRcqhX54pGNmgYri6iq",
+   "type": "album"
   },
   {
    "artist": "Mother of Graves",
@@ -149,7 +163,8 @@
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/0ZMo2KVpENWdufCW2awbsI"
+   "spotifyUrl": "https://open.spotify.com/album/0ZMo2KVpENWdufCW2awbsI",
+   "type": "album"
   },
   {
    "artist": "Temperance",
@@ -158,7 +173,8 @@
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/0qt534LZMLWVb7LJpfzqeL"
+   "spotifyUrl": "https://open.spotify.com/album/0qt534LZMLWVb7LJpfzqeL",
+   "type": "album"
   },
   {
    "artist": "Anagnorisis",
@@ -167,7 +183,8 @@
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/2RDpTS8WCsqqw4yoo55QMy"
+   "spotifyUrl": "https://open.spotify.com/album/2RDpTS8WCsqqw4yoo55QMy",
+   "type": "album"
   },
   {
    "artist": "Dragonland",
@@ -176,7 +193,8 @@
    "genre": "Power Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3v2nLRA6DW4b9sr0S6opyV"
+   "spotifyUrl": "https://open.spotify.com/album/3v2nLRA6DW4b9sr0S6opyV",
+   "type": "album"
   },
   {
    "artist": "Forbidden",
@@ -185,7 +203,8 @@
    "genre": "Thrash Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/0TlpUYO3l2VaIQeshmf0wQ"
+   "spotifyUrl": "https://open.spotify.com/album/0TlpUYO3l2VaIQeshmf0wQ",
+   "type": "album"
   },
   {
    "artist": "Half Me",
@@ -194,7 +213,8 @@
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/35fCwI0kqyptJbWYFv7Srf"
+   "spotifyUrl": "https://open.spotify.com/album/35fCwI0kqyptJbWYFv7Srf",
+   "type": "album"
   },
   {
    "artist": "Ignea",
@@ -203,7 +223,8 @@
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3GMzYbdq0hHfAtl6IufZR5"
+   "spotifyUrl": "https://open.spotify.com/album/3GMzYbdq0hHfAtl6IufZR5",
+   "type": "album"
   },
   {
    "artist": "Iommi",
@@ -211,7 +232,8 @@
    "releaseDate": "2026-10-23",
    "genre": "Heavy Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Wolves in the Throne Room",
@@ -220,7 +242,8 @@
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/511sRdt65eu4O7kciac68R"
+   "spotifyUrl": "https://open.spotify.com/album/511sRdt65eu4O7kciac68R",
+   "type": "album"
   },
   {
    "artist": "Blind Channel",
@@ -229,7 +252,8 @@
    "genre": "Metalcore",
    "source": "Media Junkbox",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/7Jsy2NKQfHt9zAT2rXGI0R"
+   "spotifyUrl": "https://open.spotify.com/album/7Jsy2NKQfHt9zAT2rXGI0R",
+   "type": "album"
   },
   {
    "artist": "Cirith Ungol",
@@ -238,7 +262,8 @@
    "genre": "Doom/Stoner",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3P2xuRX2duTR5szpMwK0MP"
+   "spotifyUrl": "https://open.spotify.com/album/3P2xuRX2duTR5szpMwK0MP",
+   "type": "album"
   },
   {
    "artist": "Crystal Eyes",
@@ -247,7 +272,8 @@
    "genre": "Power Metal",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3OxWB8SHxR5ukn4UB7ldzA"
+   "spotifyUrl": "https://open.spotify.com/album/3OxWB8SHxR5ukn4UB7ldzA",
+   "type": "album"
   },
   {
    "artist": "Darkest Hour",
@@ -256,7 +282,8 @@
    "genre": "Metalcore",
    "source": "Media Junkbox",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/1RSEGA4IMVEVzACVonsQTP"
+   "spotifyUrl": "https://open.spotify.com/album/1RSEGA4IMVEVzACVonsQTP",
+   "type": "album"
   },
   {
    "artist": "Enslaved",
@@ -265,7 +292,8 @@
    "genre": "Progressive Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/4YMrTpx1I30qGlSsRzzwMm"
+   "spotifyUrl": "https://open.spotify.com/album/4YMrTpx1I30qGlSsRzzwMm",
+   "type": "album"
   },
   {
    "artist": "Xentrix",
@@ -274,7 +302,8 @@
    "genre": "Thrash Metal",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/6e7lWuSMdAFAf0MR1vNefK"
+   "spotifyUrl": "https://open.spotify.com/album/6e7lWuSMdAFAf0MR1vNefK",
+   "type": "album"
   },
   {
    "artist": "Carnifex",
@@ -283,7 +312,8 @@
    "genre": "Death Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/4qrt6Dxmo2t9BwHt8fB75Q"
+   "spotifyUrl": "https://open.spotify.com/album/4qrt6Dxmo2t9BwHt8fB75Q",
+   "type": "album"
   },
   {
    "artist": "Cult of Luna",
@@ -292,7 +322,8 @@
    "genre": "Doom/Stoner",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/2jo7MOpWqcaorbFYvAhmZL"
+   "spotifyUrl": "https://open.spotify.com/album/2jo7MOpWqcaorbFYvAhmZL",
+   "type": "album"
   },
   {
    "artist": "Extol",
@@ -301,7 +332,8 @@
    "genre": "Progressive Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/7DZluT9OJKwoQVzcwTA3vx"
+   "spotifyUrl": "https://open.spotify.com/album/7DZluT9OJKwoQVzcwTA3vx",
+   "type": "album"
   },
   {
    "artist": "Hatebreed",
@@ -310,7 +342,8 @@
    "genre": "Metalcore",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/0oJ6F8pi3Tago0ACutMmTw"
+   "spotifyUrl": "https://open.spotify.com/album/0oJ6F8pi3Tago0ACutMmTw",
+   "type": "album"
   },
   {
    "artist": "Hypno5e",
@@ -319,7 +352,8 @@
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/4kGXM3pTwu8EmDFn9MqnTV"
+   "spotifyUrl": "https://open.spotify.com/album/4kGXM3pTwu8EmDFn9MqnTV",
+   "type": "album"
   },
   {
    "artist": "Prong",
@@ -328,7 +362,8 @@
    "genre": "Thrash Metal",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/4rResGJMZyJL8Z2urPJHZ3"
+   "spotifyUrl": "https://open.spotify.com/album/4rResGJMZyJL8Z2urPJHZ3",
+   "type": "album"
   },
   {
    "artist": "Trollfest",
@@ -337,7 +372,8 @@
    "genre": "Folk/Pagan",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/5gRwuZh0JFd1GimorydK5G"
+   "spotifyUrl": "https://open.spotify.com/album/5gRwuZh0JFd1GimorydK5G",
+   "type": "album"
   },
   {
    "artist": "Underdark",
@@ -346,7 +382,8 @@
    "genre": "Black Metal",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/1osRVxMNsvStxhyyB8q1eO"
+   "spotifyUrl": "https://open.spotify.com/album/1osRVxMNsvStxhyyB8q1eO",
+   "type": "album"
   },
   {
    "artist": "Waylander",
@@ -355,7 +392,8 @@
    "genre": "Folk/Pagan",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/1IbqI7VQ1R2kkoRJcRlAJk"
+   "spotifyUrl": "https://open.spotify.com/album/1IbqI7VQ1R2kkoRJcRlAJk",
+   "type": "album"
   },
   {
    "artist": "Artificial Brain",
@@ -364,7 +402,8 @@
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/6Z9z8yQXuE1z4rYYyxGQyJ"
+   "spotifyUrl": "https://open.spotify.com/album/6Z9z8yQXuE1z4rYYyxGQyJ",
+   "type": "album"
   },
   {
    "artist": "Assumption",
@@ -373,7 +412,8 @@
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/0GeHRQQY9UNwbiDeRWxVaM"
+   "spotifyUrl": "https://open.spotify.com/album/0GeHRQQY9UNwbiDeRWxVaM",
+   "type": "album"
   },
   {
    "artist": "Iron Savior",
@@ -382,7 +422,8 @@
    "genre": "Power Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/5bOw9JhR3X79LHJhvX0S2p"
+   "spotifyUrl": "https://open.spotify.com/album/5bOw9JhR3X79LHJhvX0S2p",
+   "type": "album"
   },
   {
    "artist": "Satanic Warmaster",
@@ -391,7 +432,8 @@
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/5A8BXwuxpgaYHVPFDT8Z9N"
+   "spotifyUrl": "https://open.spotify.com/album/5A8BXwuxpgaYHVPFDT8Z9N",
+   "type": "album"
   },
   {
    "artist": "Sinister",
@@ -400,7 +442,8 @@
    "genre": "Death Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/0QyRlluUoRKNTAneaz6cmA"
+   "spotifyUrl": "https://open.spotify.com/album/0QyRlluUoRKNTAneaz6cmA",
+   "type": "album"
   },
   {
    "artist": "Walls of Jericho",
@@ -409,7 +452,8 @@
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/7HWDlCAh3dwKvIMjGY5Rf3"
+   "spotifyUrl": "https://open.spotify.com/album/7HWDlCAh3dwKvIMjGY5Rf3",
+   "type": "album"
   },
   {
    "artist": "Yngwie Malmsteen",
@@ -417,7 +461,8 @@
    "releaseDate": "2026-11-13",
    "genre": "Heavy Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Azarath",
@@ -426,7 +471,8 @@
    "genre": "Death Metal",
    "source": "Media Junkbox",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/7ufjdSzasrgzKS3eEjfALv"
+   "spotifyUrl": "https://open.spotify.com/album/7ufjdSzasrgzKS3eEjfALv",
+   "type": "album"
   },
   {
    "artist": "Domkraft",
@@ -435,7 +481,8 @@
    "genre": "Doom/Stoner",
    "source": "Demonic Nights",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3gTZdYDFWuLN6aWUKpDwMD"
+   "spotifyUrl": "https://open.spotify.com/album/3gTZdYDFWuLN6aWUKpDwMD",
+   "type": "album"
   },
   {
    "artist": "Down",
@@ -444,7 +491,8 @@
    "genre": "Doom/Stoner",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3zORhuGv9MMKoUhNnJtnyk"
+   "spotifyUrl": "https://open.spotify.com/album/3zORhuGv9MMKoUhNnJtnyk",
+   "type": "album"
   },
   {
    "artist": "Suicide Silence",
@@ -453,7 +501,8 @@
    "genre": "Metalcore",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/1wuUydn2HW0pnmQnTFNJtL"
+   "spotifyUrl": "https://open.spotify.com/album/1wuUydn2HW0pnmQnTFNJtL",
+   "type": "album"
   },
   {
    "artist": "The Foreshadowing",
@@ -462,7 +511,8 @@
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/024nLfH0jbWuyzt0Qvn7K1"
+   "spotifyUrl": "https://open.spotify.com/album/024nLfH0jbWuyzt0Qvn7K1",
+   "type": "album"
   },
   {
    "artist": "Thy Catafalque",
@@ -471,7 +521,8 @@
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/7xcuUTuXqVLUwDItIW8J8p"
+   "spotifyUrl": "https://open.spotify.com/album/7xcuUTuXqVLUwDItIW8J8p",
+   "type": "album"
   },
   {
    "artist": "Trivium",
@@ -480,7 +531,8 @@
    "genre": "Metalcore",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ"
+   "spotifyUrl": "https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ",
+   "type": "album"
   },
   {
    "artist": "Vanishing Point",
@@ -489,7 +541,8 @@
    "genre": "Progressive Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/6u4BNtk7UrJz2pFJMMRUFd"
+   "spotifyUrl": "https://open.spotify.com/album/6u4BNtk7UrJz2pFJMMRUFd",
+   "type": "album"
   },
   {
    "artist": "Wolf",
@@ -498,7 +551,8 @@
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/007bdBr3gNGbw5XHx0QQAc"
+   "spotifyUrl": "https://open.spotify.com/album/007bdBr3gNGbw5XHx0QQAc",
+   "type": "album"
   },
   {
    "artist": "Mgła",
@@ -507,7 +561,8 @@
    "genre": "Black Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/4Ka9zWnyIZquHCIYr1GP3W"
+   "spotifyUrl": "https://open.spotify.com/album/4Ka9zWnyIZquHCIYr1GP3W",
+   "type": "album"
   },
   {
    "artist": "Týr",
@@ -516,7 +571,8 @@
    "genre": "Folk/Pagan",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/0dufuWZ6dkqtpj79Orl2Ie"
+   "spotifyUrl": "https://open.spotify.com/album/0dufuWZ6dkqtpj79Orl2Ie",
+   "type": "album"
   },
   {
    "artist": "Aodon",
@@ -525,7 +581,8 @@
    "genre": "Black Metal",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/5wAyUtHPinTCPoV4rw8Vk0"
+   "spotifyUrl": "https://open.spotify.com/album/5wAyUtHPinTCPoV4rw8Vk0",
+   "type": "album"
   },
   {
    "artist": "Carnal Savagery",
@@ -534,7 +591,8 @@
    "genre": "Death Metal",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/35d6Gkq17HVVY6DGrdZZTC"
+   "spotifyUrl": "https://open.spotify.com/album/35d6Gkq17HVVY6DGrdZZTC",
+   "type": "album"
   },
   {
    "artist": "Contrarian",
@@ -543,7 +601,8 @@
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/7vrgx1XYnpEOPNVrpLD7M7"
+   "spotifyUrl": "https://open.spotify.com/album/7vrgx1XYnpEOPNVrpLD7M7",
+   "type": "album"
   },
   {
    "artist": "Leviathan",
@@ -552,7 +611,8 @@
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/6VzgZvdcOWpJIuxBf4X5L3"
+   "spotifyUrl": "https://open.spotify.com/album/6VzgZvdcOWpJIuxBf4X5L3",
+   "type": "album"
   },
   {
    "artist": "Mystic Prophecy",
@@ -561,7 +621,8 @@
    "genre": "Power Metal",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/1V2uDIiHmY3EDmibA5pfXs"
+   "spotifyUrl": "https://open.spotify.com/album/1V2uDIiHmY3EDmibA5pfXs",
+   "type": "album"
   },
   {
    "artist": "Northlane",
@@ -570,7 +631,8 @@
    "genre": "Metalcore",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/7yMWsbfHNltTLoasYCbXBw"
+   "spotifyUrl": "https://open.spotify.com/album/7yMWsbfHNltTLoasYCbXBw",
+   "type": "album"
   },
   {
    "artist": "Ophis",
@@ -579,7 +641,8 @@
    "genre": "Doom/Stoner",
    "source": "Demonic Nights",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/2hhs3UoPrL6ewcksw4J37k"
+   "spotifyUrl": "https://open.spotify.com/album/2hhs3UoPrL6ewcksw4J37k",
+   "type": "album"
   },
   {
    "artist": "PeelingFlesh",
@@ -588,7 +651,8 @@
    "genre": "Death Metal",
    "source": "Metal Lair",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3QPyiUIOXOLFyolBw7v7cu"
+   "spotifyUrl": "https://open.spotify.com/album/3QPyiUIOXOLFyolBw7v7cu",
+   "type": "album"
   },
   {
    "artist": "Repentance",
@@ -597,7 +661,8 @@
    "genre": "Thrash Metal",
    "source": "Demonic Nights",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/52RRhqdMHS6VBiYRKRx7cZ"
+   "spotifyUrl": "https://open.spotify.com/album/52RRhqdMHS6VBiYRKRx7cZ",
+   "type": "album"
   },
   {
    "artist": "Whiplash",
@@ -606,7 +671,8 @@
    "genre": "Thrash Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/5NU5irBBlLRXFvfjZd66nQ"
+   "spotifyUrl": "https://open.spotify.com/album/5NU5irBBlLRXFvfjZd66nQ",
+   "type": "album"
   },
   {
    "artist": "Infant Annihilator",
@@ -615,7 +681,8 @@
    "genre": "Death Metal",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/2Uhma4B3JEAkmwgkQmyvK1"
+   "spotifyUrl": "https://open.spotify.com/album/2Uhma4B3JEAkmwgkQmyvK1",
+   "type": "album"
   },
   {
    "artist": "Hanabie.",
@@ -623,7 +690,28 @@
    "releaseDate": "2026-12-02",
    "genre": "Metalcore",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Alterium",
+   "album": "Of Ice and Snow",
+   "releaseDate": "2026-12-04",
+   "genre": "Power Metal",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/2qP5lv6W8kCHIRppSoUe65"
+  },
+  {
+   "artist": "Breaking Benjamin",
+   "album": "Through The White",
+   "releaseDate": "2026-12-04",
+   "genre": "Heavy Metal",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv"
   },
   {
    "artist": "Catalyst Crime",
@@ -632,7 +720,8 @@
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/5yP3qtOmtgnE9IgAyO3pvz"
+   "spotifyUrl": "https://open.spotify.com/album/5yP3qtOmtgnE9IgAyO3pvz",
+   "type": "album"
   },
   {
    "artist": "Eleine",
@@ -641,7 +730,58 @@
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/5RV13lcX5MCqNrHdistSNU"
+   "spotifyUrl": "https://open.spotify.com/album/5RV13lcX5MCqNrHdistSNU",
+   "type": "album"
+  },
+  {
+   "artist": "Horrenda",
+   "album": "Dead March",
+   "releaseDate": "2026-12-04",
+   "genre": "Black Metal",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/2FEAm9W8CxqagpHTp3RFaN"
+  },
+  {
+   "artist": "Silent Planet",
+   "album": "Magnolia",
+   "releaseDate": "2026-12-08",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/2EQ7YVco1No0c5L3jLvp7U"
+  },
+  {
+   "artist": "Bring Me The Horizon",
+   "album": "PROTOTYPE",
+   "releaseDate": "2026-12-10",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz"
+  },
+  {
+   "artist": "Neovise",
+   "album": "Stay",
+   "releaseDate": "2026-12-10",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/40sT30WuQbic9tlnmTRgxt"
+  },
+  {
+   "artist": "Venues",
+   "album": "SHEEN",
+   "releaseDate": "2026-12-10",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/1mDf7P7JgrXQJtFM6srnkF"
   },
   {
    "artist": "Archon Angel",
@@ -650,7 +790,8 @@
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/2V57Z1TpJH47vDRS78gy5g"
+   "spotifyUrl": "https://open.spotify.com/album/2V57Z1TpJH47vDRS78gy5g",
+   "type": "album"
   },
   {
    "artist": "Void Sector Zero",
@@ -659,7 +800,8 @@
    "genre": "Progressive Metal",
    "source": "Demonic Nights",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/79t7KZPfsLEGU6RbjoBgKl"
+   "spotifyUrl": "https://open.spotify.com/album/79t7KZPfsLEGU6RbjoBgKl",
+   "type": "album"
   },
   {
    "artist": "Æther Realm",
@@ -668,7 +810,18 @@
    "genre": "Folk/Pagan",
    "source": "Wikipedia",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3gBOzTLLtWYGUoke6mBns1"
+   "spotifyUrl": "https://open.spotify.com/album/3gBOzTLLtWYGUoke6mBns1",
+   "type": "album"
+  },
+  {
+   "artist": "Art Of Shock",
+   "album": "Forget Us All",
+   "releaseDate": "2026-12-18",
+   "genre": "Heavy Metal",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/4kXLNilLMCtjZh3WemM7yg"
   },
   {
    "artist": "Brother Against Brother",
@@ -677,7 +830,18 @@
    "genre": "Heavy Metal",
    "source": "Demonic Nights",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3PLDUkr28aFVkK3LmW3GWO"
+   "spotifyUrl": "https://open.spotify.com/album/3PLDUkr28aFVkK3LmW3GWO",
+   "type": "album"
+  },
+  {
+   "artist": "Deadvoid Inc.",
+   "album": "My Enemy Within",
+   "releaseDate": "2026-12-18",
+   "genre": "Death Metal",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/0PuAvIMl4guB9qqBGwT6tM"
   },
   {
    "artist": "Knife",
@@ -686,7 +850,8 @@
    "genre": "Thrash Metal",
    "source": "Demonic Nights",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/1Mc3F8VYOu84UGsZfWbwNf"
+   "spotifyUrl": "https://open.spotify.com/album/1Mc3F8VYOu84UGsZfWbwNf",
+   "type": "album"
   },
   {
    "artist": "Wind Wraith",
@@ -695,7 +860,36 @@
    "genre": "Power Metal",
    "source": "The Metalverse",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/62DIv1FqyzDdWXsnZH8fdj"
+   "spotifyUrl": "https://open.spotify.com/album/62DIv1FqyzDdWXsnZH8fdj",
+   "type": "album"
+  },
+  {
+   "artist": "Confess",
+   "album": "Reach Out",
+   "releaseDate": "2026-12-21",
+   "genre": "Heavy Metal",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/33uKjEEyhyEBuTUg1BJb7f"
+  },
+  {
+   "artist": "Gallows",
+   "album": "Chaos",
+   "releaseDate": "2026-12-21",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single"
+  },
+  {
+   "artist": "Gallows",
+   "album": "Rot",
+   "releaseDate": "2026-12-21",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single"
   },
   {
    "artist": "Hexcastle",
@@ -703,7 +897,18 @@
    "releaseDate": "2026-12-23",
    "genre": "Black Metal",
    "source": "Metal Archives",
-   "note": null
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Klapan",
+   "album": "Turncloak",
+   "releaseDate": "2026-12-23",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/1x28ANMdIgmJ4TzvbSTIqE"
   },
   {
    "artist": "Lifeblood",
@@ -711,7 +916,8 @@
    "releaseDate": "2026-12-23",
    "genre": "Black Metal",
    "source": "Metal Archives",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Soulers",
@@ -719,7 +925,8 @@
    "releaseDate": "2026-12-23",
    "genre": "Doom/Stoner",
    "source": "Metal Archives",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Supremative / Genocidal Rites",
@@ -727,7 +934,8 @@
    "releaseDate": "2026-12-23",
    "genre": "Black Metal",
    "source": "Metal Archives",
-   "note": "Split"
+   "note": "Split",
+   "type": "album"
   },
   {
    "artist": "Unflesh",
@@ -736,6 +944,7 @@
    "genre": "Death Metal",
    "source": "Metal Archives",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/671Ud2StjyWNjsgnYJeAqM"
   },
   {
@@ -744,7 +953,8 @@
    "releaseDate": "2026-12-23",
    "genre": "Heavy Metal",
    "source": "Metal Archives",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Funus",
@@ -753,6 +963,7 @@
    "genre": "Black Metal",
    "source": "Metal Archives",
    "note": "Single",
+   "type": "single",
    "spotifyUrl": "https://open.spotify.com/album/4wN2kFliWJo5CIMGSabVTn"
   },
   {
@@ -762,6 +973,7 @@
    "genre": "Death Metal",
    "source": "Websuche · Metal Archives",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/76dTAABDMBYeB6oFH9HiOH"
   },
   {
@@ -770,7 +982,8 @@
    "releaseDate": "2026-12-24",
    "genre": "Death Metal",
    "source": "Metal Archives",
-   "note": "Compilation"
+   "note": "Compilation",
+   "type": "album"
   },
   {
    "artist": "Vaticide",
@@ -779,6 +992,7 @@
    "genre": "Thrash Metal",
    "source": "Metal Archives",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/1gJYAhf57adow5sLxyi2dK"
   },
   {
@@ -788,6 +1002,7 @@
    "genre": "Black Metal",
    "source": "Metal Archives",
    "note": "EP",
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/7xR6rHmc1VyKD20IhLy96W"
   },
   {
@@ -797,6 +1012,7 @@
    "genre": "Folk/Pagan",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/6aNiLscLidWlW8j9G3yFbf"
   },
   {
@@ -805,7 +1021,8 @@
    "releaseDate": "2026-12-25",
    "genre": "Death Metal",
    "source": "Metal Archives",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Döderjök",
@@ -814,6 +1031,7 @@
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/0rkz7Rvctx0dAArtmNnJEl"
   },
   {
@@ -822,7 +1040,8 @@
    "releaseDate": "2026-12-25",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Jesus Cringe",
@@ -831,6 +1050,7 @@
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/28RvCJrU3z4qECpIKZ748D"
   },
   {
@@ -840,6 +1060,7 @@
    "genre": "Heavy Metal",
    "source": "Wikipedia · Heavy Music HQ · Loudwire",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/0J6HrgbBhe1GGqrkXXLPL6"
   },
   {
@@ -849,6 +1070,7 @@
    "genre": "Folk/Pagan",
    "source": "Wikipedia · Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/5sZfqoqxCuxHJLkZRlAeLO"
   },
   {
@@ -857,7 +1079,8 @@
    "releaseDate": "2026-12-25",
    "genre": "Black Metal",
    "source": "Metal Archives",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Osmazome / Sadoghoul",
@@ -865,7 +1088,8 @@
    "releaseDate": "2026-12-25",
    "genre": "Black Metal",
    "source": "Metal Archives",
-   "note": "Split"
+   "note": "Split",
+   "type": "album"
   },
   {
    "artist": "Skagos",
@@ -873,7 +1097,8 @@
    "releaseDate": "2026-12-25",
    "genre": "Black Metal",
    "source": "Wikipedia · Loudwire",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Sukkubys",
@@ -882,6 +1107,7 @@
    "genre": "Black Metal",
    "source": "Metal Archives",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/0vpuGJ1Cl3KorDja2WEyRJ"
   },
   {
@@ -891,6 +1117,7 @@
    "genre": "Black Metal",
    "source": "Metal Archives",
    "note": "EP",
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3WYlt0ampVCjIvXW9GKxNw"
   },
   {
@@ -899,7 +1126,8 @@
    "releaseDate": "2026-12-28",
    "genre": "Black Metal",
    "source": "Metal Archives · Websuche",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Lost Dawning",
@@ -907,7 +1135,8 @@
    "releaseDate": "2026-12-28",
    "genre": "Power Metal",
    "source": "Metal Archives · Websuche",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Obscurus Rex",
@@ -915,7 +1144,9 @@
    "releaseDate": "2026-12-28",
    "genre": "Heavy Metal",
    "source": "Metal Archives · Websuche",
-   "note": null
+   "note": null,
+   "type": "album",
+   "spotifyUrl": "https://open.spotify.com/album/5gRUco6Zh0lPQsecTx4fH0"
   },
   {
    "artist": "Sadael",
@@ -923,7 +1154,9 @@
    "releaseDate": "2026-12-28",
    "genre": "Death Metal",
    "source": "Metal Archives · Websuche",
-   "note": null
+   "note": null,
+   "type": "album",
+   "spotifyUrl": "https://open.spotify.com/album/2qNqz9ExiebN8xX6v5adgL"
   },
   {
    "artist": "Wocket Launcher",
@@ -931,7 +1164,9 @@
    "releaseDate": "2026-12-28",
    "genre": "Metalcore",
    "source": "Metal Archives · Websuche",
-   "note": null
+   "note": null,
+   "type": "album",
+   "spotifyUrl": "https://open.spotify.com/album/1CVbgDLCfcFTZopeXbkqDO"
   },
   {
    "artist": "Mortal",
@@ -939,7 +1174,17 @@
    "releaseDate": "2026-12-29",
    "genre": "Black Metal",
    "source": "Metal Archives · Websuche",
-   "note": null
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Merauder",
+   "album": "The Return",
+   "releaseDate": "2026-12-31",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single"
   },
   {
    "artist": "Ulver",
@@ -947,7 +1192,8 @@
    "releaseDate": "2026-12-31",
    "genre": "Black Metal",
    "source": "Wikipedia",
-   "note": "Digital; physisch 5. März 2027"
+   "note": "Digital; physisch 5. März 2027",
+   "type": "album"
   },
   {
    "artist": "Callejon",
@@ -956,6 +1202,7 @@
    "genre": "Metalcore",
    "source": "Wikipedia",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/6DgTe9g3UMMm9Kk5L8iZym"
   },
   {
@@ -964,7 +1211,8 @@
    "releaseDate": "2027-01-01",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Owls Woods Graves",
@@ -973,7 +1221,17 @@
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/0QU2JvIwbWxQFLXvg47gQ5"
+  },
+  {
+   "artist": "Black Veil Brides",
+   "album": "RE/VENGER",
+   "releaseDate": "2027-01-04",
+   "genre": "Heavy Metal",
+   "source": "Metal Lair",
+   "note": "EP",
+   "type": "album"
   },
   {
    "artist": "Graupel",
@@ -981,7 +1239,8 @@
    "releaseDate": "2027-01-06",
    "genre": "Metalcore",
    "source": "Manuell",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Aegror",
@@ -990,6 +1249,7 @@
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3lh6JLi1E5ut8IirczsQFt"
   },
   {
@@ -999,6 +1259,7 @@
    "genre": "Metalcore",
    "source": "Demonic Nights",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/2sJCf8mi31MHPxLkezUL4R"
   },
   {
@@ -1007,7 +1268,8 @@
    "releaseDate": "2027-01-08",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Lord Velvet",
@@ -1016,7 +1278,17 @@
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/7G9Qb3jGOHGPUDc1rlVmj0"
+  },
+  {
+   "artist": "Orden Ogan",
+   "album": "Lords of the Grave",
+   "releaseDate": "2027-01-08",
+   "genre": "Power Metal",
+   "source": "Wikipedia",
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Patriarchs in Black",
@@ -1024,7 +1296,8 @@
    "releaseDate": "2027-01-08",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Powerglove",
@@ -1032,7 +1305,8 @@
    "releaseDate": "2027-01-08",
    "genre": "Power Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Scary Kids Scaring Kids",
@@ -1040,7 +1314,17 @@
    "releaseDate": "2027-01-08",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Seventh Dimension",
+   "album": "Lost Contact",
+   "releaseDate": "2027-01-08",
+   "genre": "Progressive Metal",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single"
   },
   {
    "artist": "Takida",
@@ -1048,7 +1332,8 @@
    "releaseDate": "2027-01-08",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "U.D.O.",
@@ -1056,7 +1341,17 @@
    "releaseDate": "2027-01-08",
    "genre": "Heavy Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Kerry King",
+   "album": "Driving The Nails",
+   "releaseDate": "2027-01-12",
+   "genre": "Thrash Metal",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single"
   },
   {
    "artist": "Blacktoothed",
@@ -1064,7 +1359,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Carnal Ghoul",
@@ -1072,7 +1368,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Dirty Honey",
@@ -1080,7 +1377,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Heavy Metal",
    "source": "Websuche · Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Enemy Inside",
@@ -1089,6 +1387,7 @@
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3qfaU0blcH8GAWftrdyJQP"
   },
   {
@@ -1097,7 +1396,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Power Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Floor Jansen",
@@ -1105,7 +1405,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Symphonic/Gothic",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Grave Digger",
@@ -1114,6 +1415,7 @@
    "genre": "Power Metal",
    "source": "Wikipedia",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3H1NYCz9SecIWFxXvnMHQf"
   },
   {
@@ -1123,6 +1425,7 @@
    "genre": "Power Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/6K83H6rrdrJQ8rl4v1wZW2"
   },
   {
@@ -1131,7 +1434,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Metalcore",
    "source": "Demonic Nights",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Jaded Heart",
@@ -1139,7 +1443,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Lambrini Girls",
@@ -1147,7 +1452,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Metalcore",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Margin Code",
@@ -1155,7 +1461,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Progressive Metal",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Pyogenesis",
@@ -1163,7 +1470,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Death Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Resolve",
@@ -1172,6 +1480,7 @@
    "genre": "Metalcore",
    "source": "Wikipedia · joshuaclear.github.io",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/1QSwzyZhcBJt9jfRjM3NQ8"
   },
   {
@@ -1180,7 +1489,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Heavy Metal",
    "source": "Media Junkbox",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Soul Glo",
@@ -1188,7 +1498,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Metalcore",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Spiritus Mortis",
@@ -1196,7 +1507,8 @@
    "releaseDate": "2027-01-15",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Wisdom in Chains",
@@ -1205,6 +1517,7 @@
    "genre": "Metalcore",
    "source": "Heavy Music HQ · joshuaclear.github.io",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/0lrE2TxHuD2CjkwrQykY2l"
   },
   {
@@ -1213,7 +1526,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Doom/Stoner",
    "source": "Demonic Nights",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Celestial Sanctuary",
@@ -1221,7 +1535,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Death Metal",
    "source": "Websuche · Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Chris Harms",
@@ -1229,7 +1544,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Clutch",
@@ -1238,6 +1554,7 @@
    "genre": "Doom/Stoner",
    "source": "Wikipedia",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/2Q8InCLAm10CF6uu96FqBs"
   },
   {
@@ -1246,7 +1563,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Lifesick",
@@ -1254,7 +1572,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Meridian Veil",
@@ -1262,7 +1581,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Monolithe",
@@ -1271,6 +1591,7 @@
    "genre": "Doom/Stoner",
    "source": "Demonic Nights",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/6m0MZBbWmVtJGLvUEKPKTl"
   },
   {
@@ -1279,7 +1600,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Metalcore",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Palaye Royale",
@@ -1287,7 +1609,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Heavy Metal",
    "source": "The Metalverse",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Sangreal",
@@ -1295,15 +1618,17 @@
    "releaseDate": "2027-01-22",
    "genre": "Power Metal",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Saxon",
    "album": "Gods of Thunder",
    "releaseDate": "2027-01-22",
    "genre": "Heavy Metal",
-   "source": "Wikipedia",
+   "source": "Wikipedia · Media Junkbox",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/4pwyXCb0pKfaHfbOgFbGv9"
   },
   {
@@ -1313,6 +1638,7 @@
    "genre": "Thrash Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/2aE0LZe0aGUDVD0rRjbqsD"
   },
   {
@@ -1322,6 +1648,7 @@
    "genre": "Death Metal",
    "source": "Wikipedia",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/0HmqR1ZjBXNybEiOoPj9xD"
   },
   {
@@ -1330,7 +1657,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Progressive Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Winona Fighter",
@@ -1338,7 +1666,8 @@
    "releaseDate": "2027-01-22",
    "genre": "Metalcore",
    "source": "Media Junkbox",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Words of Farewell",
@@ -1346,7 +1675,17 @@
    "releaseDate": "2027-01-22",
    "genre": "Death Metal",
    "source": "Demonic Nights",
-   "note": null
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Abythic",
+   "album": "Funeral of the Flesh",
+   "releaseDate": "2027-01-25",
+   "genre": "Death Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Gherzen",
@@ -1354,7 +1693,8 @@
    "releaseDate": "2027-01-27",
    "genre": "Black Metal",
    "source": "Manuell",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Avslut",
@@ -1362,7 +1702,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Black Metal",
    "source": "Demonic Nights",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Beneath Moonlight",
@@ -1371,6 +1712,7 @@
    "genre": "Black Metal",
    "source": "Manuell",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3mYxnq6UFbJG8KKO8IulVH"
   },
   {
@@ -1380,6 +1722,7 @@
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3kT0OGSMo3q64LSIUxgHZZ"
   },
   {
@@ -1389,6 +1732,7 @@
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/52qXauNWcoPzDr38odogH6"
   },
   {
@@ -1398,6 +1742,7 @@
    "genre": "Heavy Metal",
    "source": "Metal Lair",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/4c2z5M8fhqX4PpS85aEltq"
   },
   {
@@ -1406,7 +1751,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Iron Mask",
@@ -1414,7 +1760,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Power Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Memoriam",
@@ -1422,7 +1769,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Death Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "MxPx",
@@ -1430,7 +1778,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Overpower",
@@ -1438,7 +1787,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Serious Black",
@@ -1446,7 +1796,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Power Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Seven Kingdoms",
@@ -1455,6 +1806,7 @@
    "genre": "Power Metal",
    "source": "Wikipedia",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/0mmW8lJ0aRI6z39ODciVUp"
   },
   {
@@ -1463,7 +1815,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Progressive Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Silent Planet",
@@ -1471,7 +1824,17 @@
    "releaseDate": "2027-01-29",
    "genre": "Metalcore",
    "source": "Wikipedia · joshuaclear.github.io",
-   "note": null
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Steel Prowler",
+   "album": "Bound For The Night",
+   "releaseDate": "2027-01-29",
+   "genre": "Heavy Metal",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single"
   },
   {
    "artist": "Suidakra",
@@ -1480,6 +1843,7 @@
    "genre": "Folk/Pagan",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/6buxwRcA8ObUQYpWgwAn2n"
   },
   {
@@ -1488,7 +1852,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "The Offspring",
@@ -1496,7 +1861,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Metalcore",
    "source": "Websuche · Metal Lair",
-   "note": "Live-Album"
+   "note": "Live-Album",
+   "type": "album"
   },
   {
    "artist": "Trivax",
@@ -1504,7 +1870,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Vallendusk",
@@ -1512,7 +1879,8 @@
    "releaseDate": "2027-01-29",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Abyssic",
@@ -1520,7 +1888,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "As I Lay Dying",
@@ -1528,7 +1897,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Metalcore",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Charlotte Wessels",
@@ -1536,7 +1906,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Symphonic/Gothic",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Extreme",
@@ -1544,7 +1915,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Heavy Metal",
    "source": "Wikipedia",
-   "note": "Live-Album"
+   "note": "Live-Album",
+   "type": "album"
   },
   {
    "artist": "Gwydion",
@@ -1552,7 +1924,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Folk/Pagan",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Horned Almighty",
@@ -1560,7 +1933,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Impending Doom",
@@ -1568,7 +1942,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Metalcore",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Knoll",
@@ -1576,7 +1951,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Death Metal",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Secret Rule",
@@ -1585,6 +1961,7 @@
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3ic2cV9MU7mZko8gmuUnX4"
   },
   {
@@ -1593,7 +1970,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Terveet Kädet",
@@ -1601,7 +1979,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "The 69 Eyes",
@@ -1609,7 +1988,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "The Intersphere",
@@ -1617,7 +1997,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Progressive Metal",
    "source": "Demonic Nights",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Thundermother",
@@ -1625,7 +2006,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Unlight",
@@ -1633,7 +2015,8 @@
    "releaseDate": "2027-02-05",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Cloak",
@@ -1641,7 +2024,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Currents",
@@ -1649,7 +2033,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Metalcore",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Cyco Miko",
@@ -1657,7 +2042,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Metalcore",
    "source": "Wikipedia",
-   "note": "Compilation"
+   "note": "Compilation",
+   "type": "album"
   },
   {
    "artist": "Dawn of Solace",
@@ -1666,6 +2052,7 @@
    "genre": "Doom/Stoner",
    "source": "Wikipedia",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/2UsysRnB94jJQSE1F7SSae"
   },
   {
@@ -1674,7 +2061,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Death Metal",
    "source": "Metal Lair · Websuche",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Dream State",
@@ -1682,7 +2070,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Gatta Morta",
@@ -1690,7 +2079,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Hemotoxin",
@@ -1698,7 +2088,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Illumishade",
@@ -1706,7 +2097,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Kerry King",
@@ -1714,7 +2106,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Thrash Metal",
    "source": "Wikipedia · The Metalverse",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Petals Of Carrion",
@@ -1722,7 +2115,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Metalcore",
    "source": "joshuaclear.github.io",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Pulled Apart by Horses",
@@ -1730,7 +2124,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Heavy Metal",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Reliqa",
@@ -1738,7 +2133,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Serenity",
@@ -1747,6 +2143,7 @@
    "genre": "Symphonic/Gothic",
    "source": "Wikipedia",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/68uK67Pu64pY8KsXgi5I6k"
   },
   {
@@ -1755,7 +2152,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Metalcore",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Vestige",
@@ -1763,7 +2161,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Viscera",
@@ -1771,7 +2170,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Warpath",
@@ -1779,7 +2179,8 @@
    "releaseDate": "2027-02-12",
    "genre": "Thrash Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "200 Stab Wounds",
@@ -1787,7 +2188,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Death Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Atomwinter",
@@ -1795,7 +2197,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Battlesnake",
@@ -1803,7 +2206,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Heavy Metal",
    "source": "Demonic Nights",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Bipolar Architecture",
@@ -1811,7 +2215,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Brave Rival",
@@ -1819,7 +2224,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Heavy Metal",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Colour Haze",
@@ -1827,7 +2233,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Evil Invaders",
@@ -1835,7 +2242,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Thrash Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Firewind",
@@ -1843,7 +2251,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Power Metal",
    "source": "Wikipedia · Websuche",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Heathen",
@@ -1851,7 +2260,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Thrash Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Håndgemeng",
@@ -1859,7 +2269,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Knosis",
@@ -1867,7 +2278,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Krilloan",
@@ -1875,7 +2287,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Power Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Strychnos",
@@ -1883,7 +2296,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Tanith",
@@ -1891,7 +2305,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "The Halo Effect",
@@ -1899,7 +2314,8 @@
    "releaseDate": "2027-02-19",
    "genre": "Death Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Axel Rudi Pell",
@@ -1907,7 +2323,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Ayron Jones",
@@ -1915,7 +2332,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Heavy Metal",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Bombus",
@@ -1923,7 +2341,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ · Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Burn Eternal",
@@ -1931,7 +2350,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Candlemass",
@@ -1939,7 +2359,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Doom/Stoner",
    "source": "Wikipedia",
-   "note": "Box-Set"
+   "note": "Box-Set",
+   "type": "album"
   },
   {
    "artist": "Ciemra",
@@ -1947,7 +2368,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Dream Theater",
@@ -1955,7 +2377,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Progressive Metal",
    "source": "Wikipedia",
-   "note": "Live-Album"
+   "note": "Live-Album",
+   "type": "album"
   },
   {
    "artist": "Fearless V",
@@ -1963,7 +2386,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Power Metal",
    "source": "Demonic Nights",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Grope",
@@ -1971,7 +2395,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Horndal",
@@ -1979,7 +2404,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Kassogtha",
@@ -1987,7 +2413,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "League of Distortion",
@@ -1995,7 +2422,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Lord Vicar",
@@ -2003,7 +2431,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Mar de Grises",
@@ -2011,7 +2440,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Mass Hysteria",
@@ -2019,7 +2449,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Metalcore",
    "source": "Websuche",
-   "note": "live album"
+   "note": "live album",
+   "type": "album"
   },
   {
    "artist": "Monasterium",
@@ -2028,6 +2459,7 @@
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/6kILXdhGGkXZXXmJXFrAqE"
   },
   {
@@ -2036,7 +2468,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Heavy Metal",
    "source": "Wikipedia · The Metalverse",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Steve Hackett",
@@ -2044,7 +2477,8 @@
    "releaseDate": "2027-02-26",
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Terrifier",
@@ -2053,6 +2487,7 @@
    "genre": "Thrash Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/5veUTdENakpFBKQ32RSHn9"
   },
   {
@@ -2062,6 +2497,7 @@
    "genre": "Heavy Metal",
    "source": "Metal Lair",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/1JoqTXvidqeo28OAz0Gywv"
   },
   {
@@ -2070,7 +2506,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Power Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Care of Night",
@@ -2078,7 +2515,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Destroy Boys",
@@ -2086,7 +2524,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Dynazty",
@@ -2094,7 +2533,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Power Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Knives",
@@ -2102,7 +2542,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Metalcore",
    "source": "Demonic Nights",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Mavis",
@@ -2110,7 +2551,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Pain of Salvation",
@@ -2118,7 +2560,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Progressive Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Sabaton",
@@ -2126,7 +2569,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Power Metal",
    "source": "Websuche · Heavy Music HQ",
-   "note": "reissue"
+   "note": "reissue",
+   "type": "album"
   },
   {
    "artist": "Staind",
@@ -2134,7 +2578,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Metalcore",
    "source": "Wikipedia · The Metalverse",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Tesseract",
@@ -2142,7 +2587,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Progressive Metal",
    "source": "Wikipedia",
-   "note": "EP"
+   "note": "EP",
+   "type": "album"
   },
   {
    "artist": "The Chats",
@@ -2150,7 +2596,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Metalcore",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Vorga",
@@ -2158,7 +2605,8 @@
    "releaseDate": "2027-03-05",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Airbag",
@@ -2166,7 +2614,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Blutengel",
@@ -2174,7 +2623,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Symphonic/Gothic",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Bokassa",
@@ -2182,7 +2632,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Doom/Stoner",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Bruce Dickinson",
@@ -2190,7 +2641,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Heavy Metal",
    "source": "Wikipedia · The Metalverse",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Chaosbay",
@@ -2199,6 +2651,7 @@
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3aU5OUjdkdbL8q2aOSl20T"
   },
   {
@@ -2207,7 +2660,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Disguised Malignance",
@@ -2215,7 +2669,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Dragged Under",
@@ -2223,7 +2678,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Klone",
@@ -2231,7 +2687,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Opeth",
@@ -2239,7 +2696,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
-   "note": "Reissue"
+   "note": "Reissue",
+   "type": "album"
   },
   {
    "artist": "Wargasm",
@@ -2247,7 +2705,8 @@
    "releaseDate": "2027-03-12",
    "genre": "Metalcore",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Awake Again",
@@ -2255,7 +2714,8 @@
    "releaseDate": "2027-03-18",
    "genre": "Metalcore",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Alexisonfire",
@@ -2263,7 +2723,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Metalcore",
    "source": "Websuche · Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Breaking Benjamin",
@@ -2271,7 +2732,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Heavy Metal",
    "source": "Wikipedia · overdrivelive.net · The Metalverse",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Bullet for My Valentine",
@@ -2280,6 +2742,7 @@
    "genre": "Metalcore",
    "source": "Wikipedia · The Metalverse",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/6TBRv74cGwsNjrRWKx1pWk"
   },
   {
@@ -2288,7 +2751,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "DragonForce",
@@ -2296,7 +2760,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Power Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Dragony",
@@ -2304,7 +2769,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Power Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Enforcer",
@@ -2312,7 +2778,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": "EP"
+   "note": "EP",
+   "type": "album"
   },
   {
    "artist": "Grand Slam",
@@ -2320,7 +2787,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Nelson",
@@ -2328,7 +2796,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Sum 41 & Deryck Whibley",
@@ -2336,7 +2805,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Metalcore",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "The Obsessed",
@@ -2344,7 +2814,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Doom/Stoner",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Unto Others",
@@ -2352,7 +2823,8 @@
    "releaseDate": "2027-03-19",
    "genre": "Symphonic/Gothic",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Graham Bonnet Band",
@@ -2360,7 +2832,8 @@
    "releaseDate": "2027-03-26",
    "genre": "Heavy Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Grimming",
@@ -2368,7 +2841,8 @@
    "releaseDate": "2027-03-26",
    "genre": "Black Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Havukruunu",
@@ -2376,7 +2850,8 @@
    "releaseDate": "2027-03-26",
    "genre": "Folk/Pagan",
    "source": "Heavy Music HQ",
-   "note": "Live-Album"
+   "note": "Live-Album",
+   "type": "album"
   },
   {
    "artist": "Phantom Wolf",
@@ -2385,6 +2860,7 @@
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/2wxizbI90ziVRyRsNZheZT"
   },
   {
@@ -2394,6 +2870,7 @@
    "genre": "Heavy Metal",
    "source": "Metal Lair",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/2WbhdwBkbf80akeqd7BvCQ"
   },
   {
@@ -2402,7 +2879,8 @@
    "releaseDate": "2027-04-02",
    "genre": "Progressive Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Harem Scarem",
@@ -2411,6 +2889,7 @@
    "genre": "Heavy Metal",
    "source": "Heavy Music HQ",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/4pf2dRDs6oyIt7p3lDNqAk"
   },
   {
@@ -2419,7 +2898,8 @@
    "releaseDate": "2027-04-02",
    "genre": "Folk/Pagan",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Delain",
@@ -2427,7 +2907,8 @@
    "releaseDate": "2027-04-09",
    "genre": "Symphonic/Gothic",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Fear Factory",
@@ -2436,6 +2917,7 @@
    "genre": "Metalcore",
    "source": "Wikipedia · The Metalverse",
    "note": null,
+   "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/1MQP8y8cF0kIUGWcJCiGBd"
   },
   {
@@ -2444,7 +2926,8 @@
    "releaseDate": "2027-04-09",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Wolves at the Gate",
@@ -2452,7 +2935,8 @@
    "releaseDate": "2027-04-09",
    "genre": "Metalcore",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Ianwill",
@@ -2460,7 +2944,8 @@
    "releaseDate": "2027-04-16",
    "genre": "Symphonic/Gothic",
    "source": "Metal Lair",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Oh, Sleeper",
@@ -2468,7 +2953,8 @@
    "releaseDate": "2027-04-16",
    "genre": "Metalcore",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Primal Fear",
@@ -2476,7 +2962,8 @@
    "releaseDate": "2027-04-16",
    "genre": "Power Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Dame Tu Alma",
@@ -2484,7 +2971,8 @@
    "releaseDate": "2027-04-23",
    "genre": "Black Metal",
    "source": "Demonic Nights",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Dying Light",
@@ -2492,7 +2980,8 @@
    "releaseDate": "2027-04-23",
    "genre": "Death Metal",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Legion of the Damned",
@@ -2500,7 +2989,8 @@
    "releaseDate": "2027-04-23",
    "genre": "Thrash Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Vulvarine",
@@ -2508,7 +2998,8 @@
    "releaseDate": "2027-05-07",
    "genre": "Heavy Metal",
    "source": "Websuche · Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Black Coast",
@@ -2516,7 +3007,8 @@
    "releaseDate": "2027-05-14",
    "genre": "Metalcore",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Hate World Hero",
@@ -2524,15 +3016,17 @@
    "releaseDate": "2027-05-14",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
-   "note": null
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Project 86",
    "album": "Omni Part III",
-   "releaseDate": "2027-06-01",
+   "releaseDate": "2027-06-04",
    "genre": "Metalcore",
-   "source": "Websuche · Metal Lair",
-   "note": null
+   "source": "Websuche · Metal Lair · The Metalverse",
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Wolfheart",
@@ -2540,7 +3034,8 @@
    "releaseDate": "2027-09-24",
    "genre": "Death Metal",
    "source": "Wikipedia",
-   "note": null
+   "note": null,
+   "type": "album"
   }
  ],
  "concerts": [
@@ -2973,6 +3468,10 @@
    "genre": "Doom/Stoner"
   },
   {
+   "artist": "Abythic",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Aegror",
    "genre": "Death Metal"
   },
@@ -2983,6 +3482,10 @@
   {
    "artist": "Alexisonfire",
    "genre": "Metalcore"
+  },
+  {
+   "artist": "Alterium",
+   "genre": "Power Metal"
   },
   {
    "artist": "Amon Amarth",
@@ -2999,6 +3502,10 @@
   {
    "artist": "Archon Angel",
    "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Art Of Shock",
+   "genre": "Heavy Metal"
   },
   {
    "artist": "Artificial Brain",
@@ -3057,6 +3564,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Black Veil Brides",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Black Winter",
    "genre": "Black Metal"
   },
@@ -3091,6 +3602,10 @@
   {
    "artist": "Breaking Benjamin",
    "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Bring Me The Horizon",
+   "genre": "Metalcore"
   },
   {
    "artist": "Brother Against Brother",
@@ -3181,6 +3696,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Confess",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Contrarian",
    "genre": "Progressive Metal"
   },
@@ -3227,6 +3746,10 @@
   {
    "artist": "Dawn of Solace",
    "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Deadvoid Inc.",
+   "genre": "Death Metal"
   },
   {
    "artist": "Death from Above 1979",
@@ -3385,6 +3908,10 @@
    "genre": "Black Metal"
   },
   {
+   "artist": "Gallows",
+   "genre": "Metalcore"
+  },
+  {
    "artist": "Gates of Ishtar",
    "genre": "Death Metal"
   },
@@ -3485,6 +4012,10 @@
    "genre": "Black Metal"
   },
   {
+   "artist": "Horrenda",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Hypno5e",
    "genre": "Progressive Metal"
   },
@@ -3555,6 +4086,10 @@
   {
    "artist": "Kerry King",
    "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Klapan",
+   "genre": "Metalcore"
   },
   {
    "artist": "Klone",
@@ -3657,6 +4192,10 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Merauder",
+   "genre": "Metalcore"
+  },
+  {
    "artist": "Meridian Veil",
    "genre": "Black Metal"
   },
@@ -3701,6 +4240,10 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "Neovise",
+   "genre": "Metalcore"
+  },
+  {
    "artist": "Northlane",
    "genre": "Metalcore"
   },
@@ -3723,6 +4266,10 @@
   {
    "artist": "Ophis",
    "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "Orden Ogan",
+   "genre": "Power Metal"
   },
   {
    "artist": "Osmazome / Sadoghoul",
@@ -3849,6 +4396,10 @@
    "genre": "Power Metal"
   },
   {
+   "artist": "Seventh Dimension",
+   "genre": "Progressive Metal"
+  },
+  {
    "artist": "Seventh Wonder",
    "genre": "Progressive Metal"
   },
@@ -3903,6 +4454,10 @@
   {
    "artist": "Starkill",
    "genre": "Death Metal"
+  },
+  {
+   "artist": "Steel Prowler",
+   "genre": "Heavy Metal"
   },
   {
    "artist": "Steve Hackett",
@@ -4063,6 +4618,10 @@
   {
    "artist": "Vaticide",
    "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Venues",
+   "genre": "Metalcore"
   },
   {
    "artist": "Vestige",
