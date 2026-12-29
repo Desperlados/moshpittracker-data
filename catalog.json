@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T21:30:00+01:00",
- "releasesUpdatedAt": "2026-12-28T01:00:28.732Z",
- "concertsUpdatedAt": "2026-12-28T21:30:00+01:00",
+ "generatedAt": "2026-12-29T02:07:15+01:00",
+ "releasesUpdatedAt": "2026-12-29T01:00:37.048Z",
+ "concertsUpdatedAt": "2026-12-29T02:07:15+01:00",
  "genres": [
   "Heavy Metal",
   "Power Metal",
@@ -675,6 +675,16 @@
    "type": "album"
   },
   {
+   "artist": "Kassogtha",
+   "album": "Decide",
+   "releaseDate": "2026-11-30",
+   "genre": "Progressive Metal",
+   "source": "Chaoszine",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/7IhSRKqze5eJtDG1yCj57f"
+  },
+  {
    "artist": "Infant Annihilator",
    "album": "The Somnial Plunge into Cyclic Ebullition",
    "releaseDate": "2026-12-01",
@@ -692,6 +702,16 @@
    "source": "Wikipedia",
    "note": null,
    "type": "album"
+  },
+  {
+   "artist": "Mastodon",
+   "album": "Supernaut",
+   "releaseDate": "2026-12-03",
+   "genre": "Doom/Stoner",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/5LXxx6mqbKfwoSKeTSbjJE"
   },
   {
    "artist": "Alterium",
@@ -724,6 +744,16 @@
    "type": "album"
   },
   {
+   "artist": "Currents",
+   "album": "Lost",
+   "releaseDate": "2026-12-04",
+   "genre": "Metalcore",
+   "source": "Metal Lair",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/14TOjU2HixQgDoU1sovQPs"
+  },
+  {
    "artist": "Eleine",
    "album": "The Water Taste of Blood",
    "releaseDate": "2026-12-04",
@@ -734,6 +764,16 @@
    "type": "album"
   },
   {
+   "artist": "Flamestrike",
+   "album": "Enslaved By The Steel",
+   "releaseDate": "2026-12-04",
+   "genre": "Power Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/4MZK2BrtIb4B7qnpNZoih8"
+  },
+  {
    "artist": "Horrenda",
    "album": "Dead March",
    "releaseDate": "2026-12-04",
@@ -742,6 +782,16 @@
    "note": "Single",
    "type": "single",
    "spotifyUrl": "https://open.spotify.com/album/2FEAm9W8CxqagpHTp3RFaN"
+  },
+  {
+   "artist": "Nightfall",
+   "album": "Season of Mist",
+   "releaseDate": "2026-12-08",
+   "genre": "Death Metal",
+   "source": "Metal Lair",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/2joq9w9rsG1ULkzPKPiuuG"
   },
   {
    "artist": "Silent Planet",
@@ -794,6 +844,16 @@
    "type": "album"
   },
   {
+   "artist": "Æther Realm",
+   "album": "Season of Bloodshed",
+   "releaseDate": "2026-12-11",
+   "genre": "Folk/Pagan",
+   "source": "Wikipedia",
+   "note": null,
+   "spotifyUrl": "https://open.spotify.com/album/3gBOzTLLtWYGUoke6mBns1",
+   "type": "album"
+  },
+  {
    "artist": "Void Sector Zero",
    "album": "Dead Space Enigma",
    "releaseDate": "2026-12-11",
@@ -804,14 +864,43 @@
    "type": "album"
   },
   {
-   "artist": "Æther Realm",
-   "album": "Season of Bloodshed",
-   "releaseDate": "2026-12-11",
-   "genre": "Folk/Pagan",
-   "source": "Wikipedia",
+   "artist": "As I Lay Dying",
+   "album": "Relentless",
+   "releaseDate": "2026-12-15",
+   "genre": "Metalcore",
+   "source": "Websuche",
    "note": null,
-   "spotifyUrl": "https://open.spotify.com/album/3gBOzTLLtWYGUoke6mBns1",
-   "type": "album"
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/6DxnaKsq7BDcGQbGCjZ7Fm"
+  },
+  {
+   "artist": "Thundermother",
+   "album": "The Wet Blues",
+   "releaseDate": "2026-12-15",
+   "genre": "Heavy Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/4rvjbxbsWzJvQhZfEyRDg0"
+  },
+  {
+   "artist": "Kim Dracula",
+   "album": "They Only Like You (When You're Skinny)",
+   "releaseDate": "2026-12-16",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/3PvA1xkIkApOsYSut1Ibyg"
+  },
+  {
+   "artist": "Serenity",
+   "album": "Lucretia's Fall",
+   "releaseDate": "2026-12-16",
+   "genre": "Symphonic/Gothic",
+   "source": "Chaoszine",
+   "note": null,
+   "type": "single"
   },
   {
    "artist": "Art Of Shock",
@@ -844,6 +933,26 @@
    "spotifyUrl": "https://open.spotify.com/album/0PuAvIMl4guB9qqBGwT6tM"
   },
   {
+   "artist": "Dragony",
+   "album": "The Erlking",
+   "releaseDate": "2026-12-18",
+   "genre": "Power Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/5ew0HjQvR8p5TE85FS3pCI"
+  },
+  {
+   "artist": "Drift Into Black",
+   "album": "A Guest Room Graveyard",
+   "releaseDate": "2026-12-18",
+   "genre": "Doom/Stoner",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/5nNJBJDhLgvvufhyYNZP5U"
+  },
+  {
    "artist": "Knife",
    "album": "Into Your Nightmare",
    "releaseDate": "2026-12-18",
@@ -852,6 +961,26 @@
    "note": null,
    "spotifyUrl": "https://open.spotify.com/album/1Mc3F8VYOu84UGsZfWbwNf",
    "type": "album"
+  },
+  {
+   "artist": "Primal Fear",
+   "album": "Vengeance Now",
+   "releaseDate": "2026-12-18",
+   "genre": "Power Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/3LHWgIgGxQbRDpIejiqqMZ"
+  },
+  {
+   "artist": "The Halo Effect",
+   "album": "Strangers We Are",
+   "releaseDate": "2026-12-18",
+   "genre": "Death Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/0yVvY9VMgtzLFeVxyyC6ZE"
   },
   {
    "artist": "Wind Wraith",
@@ -874,6 +1003,16 @@
    "spotifyUrl": "https://open.spotify.com/album/33uKjEEyhyEBuTUg1BJb7f"
   },
   {
+   "artist": "Faun",
+   "album": "Winter",
+   "releaseDate": "2026-12-21",
+   "genre": "Folk/Pagan",
+   "source": "Chaoszine",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/6iKL0uWPRg2sHqD8mUrbcf"
+  },
+  {
    "artist": "Gallows",
    "album": "Chaos",
    "releaseDate": "2026-12-21",
@@ -890,6 +1029,44 @@
    "source": "Websuche",
    "note": "Single",
    "type": "single"
+  },
+  {
+   "artist": "Skagos",
+   "album": "Stricken",
+   "releaseDate": "2026-12-21",
+   "genre": "Black Metal",
+   "source": "Wikipedia · Loudwire",
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Ladrones",
+   "album": "Perdido (feat. Prayers)",
+   "releaseDate": "2026-12-22",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": null,
+   "type": "single"
+  },
+  {
+   "artist": "Manntra",
+   "album": "Iron Storm",
+   "releaseDate": "2026-12-22",
+   "genre": "Folk/Pagan",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/2lSws6flywLZFCaF6GCh7w"
+  },
+  {
+   "artist": "We Came As Romans",
+   "album": "two-way mirror",
+   "releaseDate": "2026-12-22",
+   "genre": "Metalcore",
+   "source": "Chaoszine",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/7yehq1sKWm1qHM4R7N4vJd"
   },
   {
    "artist": "Hexcastle",
@@ -965,6 +1142,15 @@
    "note": "Single",
    "type": "single",
    "spotifyUrl": "https://open.spotify.com/album/4wN2kFliWJo5CIMGSabVTn"
+  },
+  {
+   "artist": "Nox Infernum",
+   "album": "Imperium Satanae",
+   "releaseDate": "2026-12-24",
+   "genre": "Black Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single"
   },
   {
    "artist": "Sentient Ignition",
@@ -1092,15 +1278,6 @@
    "type": "album"
   },
   {
-   "artist": "Skagos",
-   "album": "Stricken",
-   "releaseDate": "2026-12-25",
-   "genre": "Black Metal",
-   "source": "Wikipedia · Loudwire",
-   "note": null,
-   "type": "album"
-  },
-  {
    "artist": "Sukkubys",
    "album": "Schadenfreude",
    "releaseDate": "2026-12-25",
@@ -1119,6 +1296,16 @@
    "note": "EP",
    "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3WYlt0ampVCjIvXW9GKxNw"
+  },
+  {
+   "artist": "Slingblade",
+   "album": "Serpent of Eden",
+   "releaseDate": "2026-12-27",
+   "genre": "Heavy Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/25Yv482NbnnCjjfDlUw9QJ"
   },
   {
    "artist": "Black Winter",
@@ -1175,7 +1362,8 @@
    "genre": "Black Metal",
    "source": "Metal Archives · Websuche",
    "note": null,
-   "type": "album"
+   "type": "album",
+   "spotifyUrl": "https://open.spotify.com/album/2Kuk6j9N8pFTUD16An958s"
   },
   {
    "artist": "Merauder",
@@ -1243,6 +1431,15 @@
    "type": "album"
   },
   {
+   "artist": "ION",
+   "album": "A Lost Cause",
+   "releaseDate": "2027-01-07",
+   "genre": "Death Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single"
+  },
+  {
    "artist": "Aegror",
    "album": "Reign of Disease",
    "releaseDate": "2027-01-08",
@@ -1251,6 +1448,15 @@
    "note": null,
    "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/3lh6JLi1E5ut8IirczsQFt"
+  },
+  {
+   "artist": "Cascade Effect",
+   "album": "The Weight of Nothingness",
+   "releaseDate": "2027-01-08",
+   "genre": "Metalcore",
+   "source": "Metal Archives · Websuche",
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "concealer.",
@@ -1280,15 +1486,6 @@
    "note": null,
    "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/7G9Qb3jGOHGPUDc1rlVmj0"
-  },
-  {
-   "artist": "Orden Ogan",
-   "album": "Lords of the Grave",
-   "releaseDate": "2027-01-08",
-   "genre": "Power Metal",
-   "source": "Wikipedia",
-   "note": null,
-   "type": "album"
   },
   {
    "artist": "Patriarchs in Black",
@@ -1341,6 +1538,24 @@
    "releaseDate": "2027-01-08",
    "genre": "Heavy Metal",
    "source": "Wikipedia",
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Avgrum",
+   "album": "Womb of Death",
+   "releaseDate": "2027-01-12",
+   "genre": "Black Metal",
+   "source": "Metal Archives · Websuche",
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Isenblåst",
+   "album": "Destructing the Constraints of Time",
+   "releaseDate": "2027-01-12",
+   "genre": "Black Metal",
+   "source": "Metal Archives · Websuche",
    "note": null,
    "type": "album"
   },
@@ -1465,6 +1680,15 @@
    "type": "album"
   },
   {
+   "artist": "Nicke Andersson And Nobody Else",
+   "album": "Flying In By Night / She's A Pretender",
+   "releaseDate": "2027-01-15",
+   "genre": "Heavy Metal",
+   "source": "BraveWords",
+   "note": null,
+   "type": "single"
+  },
+  {
    "artist": "Pyogenesis",
    "album": "Adolescence",
    "releaseDate": "2027-01-15",
@@ -1519,6 +1743,15 @@
    "note": null,
    "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/0lrE2TxHuD2CjkwrQykY2l"
+  },
+  {
+   "artist": "SNOT",
+   "album": "Head Trip",
+   "releaseDate": "2027-01-20",
+   "genre": "Heavy Metal",
+   "source": "Blabbermouth",
+   "note": null,
+   "type": "single"
   },
   {
    "artist": "Band of Spice",
@@ -1611,6 +1844,15 @@
    "source": "The Metalverse",
    "note": null,
    "type": "album"
+  },
+  {
+   "artist": "Pteroglyph",
+   "album": "Bronson",
+   "releaseDate": "2027-01-22",
+   "genre": "Progressive Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single"
   },
   {
    "artist": "Sangreal",
@@ -1901,11 +2143,11 @@
    "type": "album"
   },
   {
-   "artist": "Charlotte Wessels",
+   "artist": "Charlotte Wessels’ The Obsession",
    "album": "Mute Swan Empire",
    "releaseDate": "2027-02-05",
    "genre": "Symphonic/Gothic",
-   "source": "Wikipedia",
+   "source": "Metal Lair",
    "note": null,
    "type": "album"
   },
@@ -2255,20 +2497,20 @@
    "type": "album"
   },
   {
-   "artist": "Heathen",
-   "album": "Lifetime in Hell",
-   "releaseDate": "2027-02-19",
-   "genre": "Thrash Metal",
-   "source": "Wikipedia",
-   "note": null,
-   "type": "album"
-  },
-  {
    "artist": "Håndgemeng",
    "album": "Scandinavian Steel",
    "releaseDate": "2027-02-19",
    "genre": "Doom/Stoner",
    "source": "Heavy Music HQ",
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Heathen",
+   "album": "Lifetime in Hell",
+   "releaseDate": "2027-02-19",
+   "genre": "Thrash Metal",
+   "source": "Wikipedia",
    "note": null,
    "type": "album"
   },
@@ -3040,6 +3282,87 @@
  ],
  "concerts": [
   {
+   "artist": "Orden Ogan",
+   "concertDate": "2027-01-07",
+   "city": "München",
+   "country": "DE",
+   "venue": "Backstage",
+   "source": "metal.de",
+   "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
+  },
+  {
+   "artist": "U.D.O.",
+   "concertDate": "2027-01-09",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Haus Auensee",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/u-d-o-announce-triple-anniversary-tour-2027/"
+  },
+  {
+   "artist": "Floor Jansen",
+   "concertDate": "2027-01-14",
+   "city": "Antwerpen",
+   "country": "BE",
+   "venue": "Trix",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/floor-jansen-confirms-nightwish-and-after-forever-songs-will-feature-on-her/"
+  },
+  {
+   "artist": "Grave Digger",
+   "concertDate": "2027-01-14",
+   "city": "Siegburg",
+   "country": "DE",
+   "venue": "Kubana Live Club",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/grave-digger-release-faces-of-pain-single-and-lyric-video/"
+  },
+  {
+   "artist": "Orden Ogan",
+   "concertDate": "2027-01-14",
+   "city": "Kopenhagen",
+   "country": "DK",
+   "venue": "Amager Bio",
+   "source": "Ticketmaster",
+   "url": "https://www.ticketmaster.de/artist/orden-ogan-tickets/966529"
+  },
+  {
+   "artist": "U.D.O.",
+   "concertDate": "2027-01-19",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Bataclan",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/u-d-o-announce-triple-anniversary-tour-2027/"
+  },
+  {
+   "artist": "Bullet For My Valentine",
+   "concertDate": "2027-01-21",
+   "city": "Lissabon",
+   "country": "PT",
+   "venue": "Sagres Campo Pequeno",
+   "source": "Music Existence",
+   "url": "https://musicexistence.com/2026/12/15/bullet-for-my-valentine-pendulum-and-dark-divine-set-for-budapest-arena-in-february-2027/"
+  },
+  {
+   "artist": "Callejon",
+   "concertDate": "2027-01-21",
+   "city": "Wiesbaden",
+   "country": "DE",
+   "venue": "Schlachthof",
+   "source": "Impericon",
+   "url": "https://www.impericon.com/de/blogs/magazine/upcoming-tours-in-2027-metal-and-core-concerts-you-shouldnt-miss"
+  },
+  {
+   "artist": "Floor Jansen",
+   "concertDate": "2027-01-21",
+   "city": "Nürnberg",
+   "country": "DE",
+   "venue": "Löwensaal",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/floor-jansen-confirms-nightwish-and-after-forever-songs-will-feature-on-her/"
+  },
+  {
    "artist": "Bullet For My Valentine",
    "concertDate": "2027-01-26",
    "city": "Zürich",
@@ -3094,6 +3417,24 @@
    "url": "https://us15.campaign-archive.com/?u=9d9f3ec7a6691ef5420befc6d&id=6782f1cd55"
   },
   {
+   "artist": "Callejon",
+   "concertDate": "2027-01-30",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Gruenspan",
+   "source": "Impericon",
+   "url": "https://www.impericon.com/de/blogs/magazine/upcoming-tours-in-2027-metal-and-core-concerts-you-shouldnt-miss"
+  },
+  {
+   "artist": "Delain",
+   "concertDate": "2027-02-02",
+   "city": "Köln",
+   "country": "DE",
+   "venue": "Live Music Hall",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/delain-to-release-lyra-album-in-april-video-posted-for-new-single-forsaken-flame-feat-fabienne-erni-johanna-kurkela/"
+  },
+  {
    "artist": "Five Finger Death Punch",
    "concertDate": "2027-02-02",
    "city": "München",
@@ -3112,6 +3453,15 @@
    "url": "https://knotfest.com/blogs/news/five-finger-death-punch-extend-20th-anniversary-world-tour-with-added-eu-dates"
   },
   {
+   "artist": "Grave Digger",
+   "concertDate": "2027-02-05",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Markthalle",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/grave-digger-release-faces-of-pain-single-and-lyric-video/"
+  },
+  {
    "artist": "Bullet For My Valentine",
    "concertDate": "2027-02-06",
    "city": "München",
@@ -3122,12 +3472,30 @@
   },
   {
    "artist": "Bullet For My Valentine",
+   "concertDate": "2027-02-07",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Zénith Paris",
+   "source": "Music Existence",
+   "url": "https://musicexistence.com/2026/12/15/bullet-for-my-valentine-pendulum-and-dark-divine-set-for-budapest-arena-in-february-2027/"
+  },
+  {
+   "artist": "Bullet For My Valentine",
    "concertDate": "2027-02-11",
    "city": "Frankfurt",
    "country": "DE",
    "venue": "Festhalle",
    "source": "Spinefarm Records",
    "url": "https://us15.campaign-archive.com/?u=9d9f3ec7a6691ef5420befc6d&id=6782f1cd55"
+  },
+  {
+   "artist": "Delain",
+   "concertDate": "2027-02-11",
+   "city": "Tilburg",
+   "country": "NL",
+   "venue": "013",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/delain-to-release-lyra-album-in-april-video-posted-for-new-single-forsaken-flame-feat-fabienne-erni-johanna-kurkela/"
   },
   {
    "artist": "Bullet For My Valentine",
@@ -3166,6 +3534,15 @@
    "url": "https://us15.campaign-archive.com/?u=9d9f3ec7a6691ef5420befc6d&id=6782f1cd55"
   },
   {
+   "artist": "The Halo Effect",
+   "concertDate": "2027-02-18",
+   "city": "Malmö",
+   "country": "SE",
+   "venue": "Slagthuset",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/the-halo-effect-unleash-melancholic-anthem-strangers-we-are-lyric-video/"
+  },
+  {
    "artist": "Bullet For My Valentine",
    "concertDate": "2027-02-19",
    "city": "Amsterdam",
@@ -3173,6 +3550,51 @@
    "venue": "AFAS Live",
    "source": "Spinefarm Records",
    "url": "https://us15.campaign-archive.com/?u=9d9f3ec7a6691ef5420befc6d&id=6782f1cd55"
+  },
+  {
+   "artist": "Heathen",
+   "concertDate": "2027-02-25",
+   "city": "Karlsruhe",
+   "country": "DE",
+   "venue": "Substage",
+   "source": "ConcertMonkey",
+   "url": "https://www.concertmonkey.be/posters/heathen-tour"
+  },
+  {
+   "artist": "Bullet For My Valentine",
+   "concertDate": "2027-02-26",
+   "city": "London",
+   "country": "GB",
+   "venue": "The O2",
+   "source": "Ticketmaster UK",
+   "url": "https://www.ticketmaster.co.uk/artist/1009824"
+  },
+  {
+   "artist": "Heathen",
+   "concertDate": "2027-03-04",
+   "city": "Roskilde",
+   "country": "DK",
+   "venue": "Gimle",
+   "source": "ConcertMonkey",
+   "url": "https://www.concertmonkey.be/posters/heathen-tour"
+  },
+  {
+   "artist": "The Halo Effect",
+   "concertDate": "2027-03-12",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Kulturbrauerei Kesselhaus",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/the-halo-effect-unleash-melancholic-anthem-strangers-we-are-lyric-video/"
+  },
+  {
+   "artist": "Kerry King",
+   "concertDate": "2027-03-18",
+   "city": "Stuttgart",
+   "country": "DE",
+   "venue": "LKA Longhorn",
+   "source": "themosh.net",
+   "url": "https://themosh.net/anthrax-kerry-king-sacred-reich-europe-uk-tour-2027/"
   },
   {
    "artist": "In Flames",
@@ -3184,10 +3606,19 @@
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
+   "artist": "Firewind",
+   "concertDate": "2027-03-31",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Razzmatazz 2",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/firewind-announces-us-firepower-usa-tour-2027-featuring-co-headliner-powerglove/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-03-31",
    "city": "Glasgow",
-   "country": "UK",
+   "country": "GB",
    "venue": "OVO Hydro",
    "source": "lambgoat.com",
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
@@ -3196,16 +3627,25 @@
    "artist": "In Flames",
    "concertDate": "2027-04-02",
    "city": "Manchester",
-   "country": "UK",
+   "country": "GB",
    "venue": "Co-op Live",
    "source": "lambgoat.com",
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
+   "artist": "Korpiklaani",
+   "concertDate": "2027-04-02",
+   "city": "Joensuu",
+   "country": "FI",
+   "venue": "Kerubi",
+   "source": "korpiklaani.com",
+   "url": "https://korpiklaani.com/?page_id=21"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-03",
    "city": "London",
-   "country": "UK",
+   "country": "GB",
    "venue": "Alexandra Palace",
    "source": "lambgoat.com",
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
@@ -3214,7 +3654,7 @@
    "artist": "In Flames",
    "concertDate": "2027-04-04",
    "city": "Cardiff",
-   "country": "UK",
+   "country": "GB",
    "venue": "Utilita Arena Cardiff",
    "source": "lambgoat.com",
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
@@ -3256,6 +3696,15 @@
    "url": "https://bravewords.com/news/mastodons-troy-sanders-guests-on-the-bob-lefsetz-podcast-video/"
   },
   {
+   "artist": "Sabaton",
+   "concertDate": "2027-04-07",
+   "city": "Dublin",
+   "country": "IE",
+   "venue": "3Arena",
+   "source": "MCD.ie",
+   "url": "https://www.mcd.ie/artists/sabaton"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-09",
    "city": "Hamburg",
@@ -3274,6 +3723,15 @@
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
   },
   {
+   "artist": "DragonForce",
+   "concertDate": "2027-04-10",
+   "city": "Köln",
+   "country": "DE",
+   "venue": "E-Werk",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/dragonforce-announce-europe-tour-2027-with-special-guests-visions-of-atlantis-and-wings-of-steel/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-10",
    "city": "Dresden",
@@ -3281,6 +3739,24 @@
    "venue": "Messe Dresden",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/"
+  },
+  {
+   "artist": "Kerry King",
+   "concertDate": "2027-04-10",
+   "city": "London",
+   "country": "GB",
+   "venue": "OVO Arena Wembley",
+   "source": "themosh.net",
+   "url": "https://themosh.net/anthrax-kerry-king-sacred-reich-europe-uk-tour-2027/"
+  },
+  {
+   "artist": "Korpiklaani",
+   "concertDate": "2027-04-10",
+   "city": "Roskilde",
+   "country": "DK",
+   "venue": "Epic Fest",
+   "source": "korpiklaani.com",
+   "url": "https://korpiklaani.com/?page_id=21"
   },
   {
    "artist": "Trivium",
@@ -3400,10 +3876,19 @@
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
   },
   {
+   "artist": "DragonForce",
+   "concertDate": "2027-04-20",
+   "city": "Kopenhagen",
+   "country": "DK",
+   "venue": "Amager Bio",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/dragonforce-announce-europe-tour-2027-with-special-guests-visions-of-atlantis-and-wings-of-steel/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-20",
    "city": "Praha 9",
-   "country": "Czech Republic",
+   "country": "CZ",
    "venue": "O2 universum",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
@@ -3481,6 +3966,15 @@
    "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
   },
   {
+   "artist": "Sabaton",
+   "concertDate": "2027-04-24",
+   "city": "Rotterdam",
+   "country": "NL",
+   "venue": "Ahoy",
+   "source": "MCD.ie",
+   "url": "https://www.mcd.ie/artists/sabaton"
+  },
+  {
    "artist": "Trivium",
    "concertDate": "2027-04-24",
    "city": "München",
@@ -3544,6 +4038,15 @@
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
   },
   {
+   "artist": "As I Lay Dying",
+   "concertDate": "2027-04-28",
+   "city": "Bochum",
+   "country": "DE",
+   "venue": "Matrix",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/as-i-lay-dying-unleash-relentless-ahead-of-self-titled-album-and-2027-tours/"
+  },
+  {
    "artist": "Sabaton",
    "concertDate": "2027-04-28",
    "city": "Hamburg",
@@ -3562,6 +4065,15 @@
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
+   "artist": "Sabaton",
+   "concertDate": "2027-04-30",
+   "city": "Graz",
+   "country": "AT",
+   "venue": "Stadthalle",
+   "source": "MCD.ie",
+   "url": "https://www.mcd.ie/artists/sabaton"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-05-01",
    "city": "Stockholm",
@@ -3569,6 +4081,15 @@
    "venue": "Avicii Arena",
    "source": "lambgoat.com",
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "As I Lay Dying",
+   "concertDate": "2027-05-02",
+   "city": "Wien",
+   "country": "AT",
+   "venue": "SiMM City",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/as-i-lay-dying-unleash-relentless-ahead-of-self-titled-album-and-2027-tours/"
   },
   {
    "artist": "In Flames",
@@ -3601,7 +4122,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-05-15",
    "city": "Columbus",
-   "country": "United States",
+   "country": "US",
    "venue": "Historic Crew Stadium",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.com/beartooth-tickets/artist/1836474?utm_medium=affiliate&utm_source=3585897-New%20Releases%20Now&irgwc=1&afsrc=1&clickid=&camefrom=CFC_BUYAT_3585897&impradid=3585897&REFERRAL_ID=tmfeedbuyat3585897&wt.mc_id=aff_BUYAT_3585897&impradname=New%20Releases%20Now&ircid=4272"
@@ -3610,7 +4131,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-05-29",
    "city": "Leeds",
-   "country": "United Kingdom",
+   "country": "GB",
    "venue": "Temple Newsam",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.com/artist/K8vZ9178zM0?ac_link=setlist_findtickets"
@@ -3619,7 +4140,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-05-30",
    "city": "Hatfield",
-   "country": "UK",
+   "country": "GB",
    "venue": "Slam Dunk (South)",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3628,7 +4149,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-01",
    "city": "Amsterdam",
-   "country": "Netherlands",
+   "country": "NL",
    "venue": "Melkweg",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.com/artist/K8vZ9178zM0?ac_link=setlist_findtickets"
@@ -3646,7 +4167,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-04",
    "city": "Nürburg",
-   "country": "GER",
+   "country": "DE",
    "venue": "Rock am Ring",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3664,7 +4185,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-05",
    "city": "Hradec Králové",
-   "country": "CZE",
+   "country": "CZ",
    "venue": "Rock For People",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3700,7 +4221,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-06",
    "city": "Nürnberg",
-   "country": "GER",
+   "country": "DE",
    "venue": "Rock im Park",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3727,7 +4248,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-08",
    "city": "Budapest",
-   "country": "HUN",
+   "country": "HU",
    "venue": "Akvárium Klub",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3745,7 +4266,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-09",
    "city": "Zagreb",
-   "country": "HRV",
+   "country": "HR",
    "venue": "Arena Zagreb",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3754,7 +4275,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-11",
    "city": "Nickelsdorf",
-   "country": "AUT",
+   "country": "AT",
    "venue": "Nova Rock",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3763,7 +4284,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-12",
    "city": "Interlaken",
-   "country": "SWI",
+   "country": "CH",
    "venue": "Greenfield",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3781,7 +4302,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-15",
    "city": "Dornbirn",
-   "country": "AUT",
+   "country": "AT",
    "venue": "Conrad Sohm",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3790,7 +4311,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-17",
    "city": "Warsaw",
-   "country": "POL",
+   "country": "PL",
    "venue": "Summer Punch",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3799,7 +4320,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-19",
    "city": "Dessel",
-   "country": "BEL",
+   "country": "BE",
    "venue": "Graspop Metal Meeting",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3808,7 +4329,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-25",
    "city": "Leipzig",
-   "country": "GER",
+   "country": "DE",
    "venue": "Impericon",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3826,7 +4347,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-26",
    "city": "Münster",
-   "country": "GER",
+   "country": "DE",
    "venue": "Vainstream",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3835,7 +4356,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-28",
    "city": "Lyon",
-   "country": "FRA",
+   "country": "FR",
    "venue": "CCO",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3844,7 +4365,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-29",
    "city": "Toulouse",
-   "country": "FRA",
+   "country": "FR",
    "venue": "Le Bikini",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3853,16 +4374,25 @@
    "artist": "Beartooth",
    "concertDate": "2027-06-30",
    "city": "Barcelona",
-   "country": "SPA",
+   "country": "ES",
    "venue": "Razzmatazz",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
   },
   {
+   "artist": "Currents",
+   "concertDate": "2027-06-30",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Razzmatazz 1",
+   "source": "ModoFestival",
+   "url": "https://modofestival.es/en/beartooth-fit-for-a-king-and-currents-to-play-razzmatazz-on-30-june-2027/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-07-01",
    "city": "Göteborg",
-   "country": "Sweden",
+   "country": "SE",
    "venue": "Frihamnen",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
@@ -3871,7 +4401,7 @@
    "artist": "Beartooth",
    "concertDate": "2027-07-02",
    "city": "Viveiro",
-   "country": "SPA",
+   "country": "ES",
    "venue": "Resurrection Fest",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
@@ -3880,10 +4410,55 @@
    "artist": "Beartooth",
    "concertDate": "2027-07-04",
    "city": "Lisbon",
-   "country": "POR",
+   "country": "PT",
    "venue": "MEO Arena",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Heaven Shall Burn",
+   "concertDate": "2027-07-31",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Täubchenthal Open Air",
+   "source": "Metalglory",
+   "url": "https://www.metalglory.com/news-metal-to-the-core-2027-heaven-shall-burn/"
+  },
+  {
+   "artist": "Heaven Shall Burn",
+   "concertDate": "2027-08-14",
+   "city": "Wien",
+   "country": "AT",
+   "venue": "Arena Open Air",
+   "source": "Metalglory",
+   "url": "https://www.metalglory.com/news-metal-to-the-core-2027-heaven-shall-burn/"
+  },
+  {
+   "artist": "Wolfheart",
+   "concertDate": "2027-09-22",
+   "city": "Oberhausen",
+   "country": "DE",
+   "venue": "Kulttempel",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/wolfheart-to-release-new-album-in-september-2027-feathers-dark-as-death-over-europe-headline-tour-announced/"
+  },
+  {
+   "artist": "Wolfheart",
+   "concertDate": "2027-09-28",
+   "city": "Prag",
+   "country": "CZ",
+   "venue": "Rock Café",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/wolfheart-to-release-new-album-in-september-2027-feathers-dark-as-death-over-europe-headline-tour-announced/"
+  },
+  {
+   "artist": "Primal Fear",
+   "concertDate": "2027-10-17",
+   "city": "Madrid",
+   "country": "ES",
+   "venue": "Sala Revi Live",
+   "source": "FOTKAI",
+   "url": "https://fotkai.es/en/primal-fear-espana-2027-shadowriders-tour-hammer-king"
   }
  ],
  "bands": [
@@ -3960,6 +4535,10 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Avgrum",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Avslut",
    "genre": "Black Metal"
   },
@@ -3985,6 +4564,10 @@
   },
   {
    "artist": "Battlesnake",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Beartooth",
    "genre": "Heavy Metal"
   },
   {
@@ -4088,6 +4671,10 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Cascade Effect",
+   "genre": "Metalcore"
+  },
+  {
    "artist": "Catalyst Crime",
    "genre": "Symphonic/Gothic"
   },
@@ -4100,7 +4687,7 @@
    "genre": "Progressive Metal"
   },
   {
-   "artist": "Charlotte Wessels",
+   "artist": "Charlotte Wessels’ The Obsession",
    "genre": "Symphonic/Gothic"
   },
   {
@@ -4232,6 +4819,10 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Döderjök",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Domkraft",
    "genre": "Doom/Stoner"
   },
@@ -4264,16 +4855,16 @@
    "genre": "Progressive Metal"
   },
   {
+   "artist": "Drift Into Black",
+   "genre": "Doom/Stoner"
+  },
+  {
    "artist": "Dying Light",
    "genre": "Death Metal"
   },
   {
    "artist": "Dynazty",
    "genre": "Power Metal"
-  },
-  {
-   "artist": "Döderjök",
-   "genre": "Black Metal"
   },
   {
    "artist": "Eleine",
@@ -4316,6 +4907,10 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "Faun",
+   "genre": "Folk/Pagan"
+  },
+  {
    "artist": "Fear Factory",
    "genre": "Metalcore"
   },
@@ -4330,6 +4925,10 @@
   {
    "artist": "Five Finger Death Punch",
    "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Flamestrike",
+   "genre": "Power Metal"
   },
   {
    "artist": "Floor Jansen",
@@ -4368,6 +4967,10 @@
    "genre": "Power Metal"
   },
   {
+   "artist": "Gölden Axe",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Gothminister",
    "genre": "Symphonic/Gothic"
   },
@@ -4400,10 +5003,6 @@
    "genre": "Folk/Pagan"
   },
   {
-   "artist": "Gölden Axe",
-   "genre": "Heavy Metal"
-  },
-  {
    "artist": "Hagane",
    "genre": "Power Metal"
   },
@@ -4414,6 +5013,10 @@
   {
    "artist": "Hanabie.",
    "genre": "Metalcore"
+  },
+  {
+   "artist": "Håndgemeng",
+   "genre": "Doom/Stoner"
   },
   {
    "artist": "Harem Scarem",
@@ -4434,6 +5037,10 @@
   {
    "artist": "Heathen",
    "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Heaven Shall Burn",
+   "genre": "Metalcore"
   },
   {
    "artist": "Hemotoxin",
@@ -4458,10 +5065,6 @@
   {
    "artist": "Hypno5e",
    "genre": "Progressive Metal"
-  },
-  {
-   "artist": "Håndgemeng",
-   "genre": "Doom/Stoner"
   },
   {
    "artist": "Ianwill",
@@ -4492,6 +5095,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "In Flames",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Infant Annihilator",
    "genre": "Death Metal"
   },
@@ -4504,12 +5111,20 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "ION",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Iron Mask",
    "genre": "Power Metal"
   },
   {
    "artist": "Iron Savior",
    "genre": "Power Metal"
+  },
+  {
+   "artist": "Isenblåst",
+   "genre": "Black Metal"
   },
   {
    "artist": "Jaded Heart",
@@ -4521,7 +5136,7 @@
   },
   {
    "artist": "Kassogtha",
-   "genre": "Death Metal"
+   "genre": "Progressive Metal"
   },
   {
    "artist": "Kerry King",
@@ -4529,6 +5144,10 @@
   },
   {
    "artist": "Killswitch Engage",
+   "genre": "Metalcore"
+  },
+  {
+   "artist": "Kim Dracula",
    "genre": "Metalcore"
   },
   {
@@ -4562,6 +5181,10 @@
   {
    "artist": "Krilloan",
    "genre": "Power Metal"
+  },
+  {
+   "artist": "Ladrones",
+   "genre": "Metalcore"
   },
   {
    "artist": "Lambrini Girls",
@@ -4625,7 +5248,7 @@
   },
   {
    "artist": "Mastodon",
-   "genre": "Progressive Metal"
+   "genre": "Doom/Stoner"
   },
   {
    "artist": "Mavis",
@@ -4692,8 +5315,20 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Nicke Andersson And Nobody Else",
+   "genre": "Heavy Metal"
+  },
+  {
+   "artist": "Nightfall",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Northlane",
    "genre": "Metalcore"
+  },
+  {
+   "artist": "Nox Infernum",
+   "genre": "Black Metal"
   },
   {
    "artist": "Obscurus Rex",
@@ -4774,6 +5409,10 @@
   {
    "artist": "Prong",
    "genre": "Thrash Metal"
+  },
+  {
+   "artist": "Pteroglyph",
+   "genre": "Progressive Metal"
   },
   {
    "artist": "Pulled Apart by Horses",
@@ -4872,8 +5511,16 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "Slingblade",
+   "genre": "Heavy Metal"
+  },
+  {
    "artist": "Smoulder",
    "genre": "Doom/Stoner"
+  },
+  {
+   "artist": "SNOT",
+   "genre": "Heavy Metal"
   },
   {
    "artist": "Sons of Cream",
@@ -5004,6 +5651,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Æther Realm",
+   "genre": "Folk/Pagan"
+  },
+  {
    "artist": "Thundermother",
    "genre": "Heavy Metal"
   },
@@ -5116,6 +5767,10 @@
    "genre": "Folk/Pagan"
   },
   {
+   "artist": "We Came As Romans",
+   "genre": "Metalcore"
+  },
+  {
    "artist": "Weerzin",
    "genre": "Black Metal"
   },
@@ -5168,28 +5823,66 @@
    "genre": "Heavy Metal"
   },
   {
-   "artist": "Æther Realm",
-   "genre": "Folk/Pagan"
-  },
-  {
    "artist": "罪號人~Zygote~",
    "genre": "Heavy Metal"
   }
  ],
  "videos": [
   {
+   "artist": "Sentient Ignition",
+   "title": "Where Death Has No Dominion",
+   "videoId": "RUyodDzXz4Y",
+   "channel": "Sentient Ignition",
+   "album": "Maps Of Ancient Light"
+  },
+  {
+   "artist": "Man With A Mission",
+   "title": "Turn The Tables",
+   "videoId": "DOfnxbKTeIE",
+   "channel": "mwamjapan",
+   "album": "The Circus"
+  },
+  {
+   "artist": "Æther Realm",
+   "title": "Get Fukt",
+   "videoId": "shHhbBVsSWI",
+   "channel": "Napalm Records",
+   "album": "Season of Bloodshed"
+  },
+  {
+   "artist": "Brother Against Brother",
+   "title": "When Gargoyles Ruled The Earth",
+   "videoId": "Af5hemr8rdo",
+   "channel": "Frontiers Music srl",
+   "album": "The Legion Awakens"
+  },
+  {
+   "artist": "Void Sector Zero",
+   "title": "Vortex Divinium",
+   "videoId": "2niRD9AE1Kw",
+   "channel": "Season of Mist",
+   "album": "Dead Space Enigma"
+  },
+  {
+   "artist": "Catalyst Crime",
+   "title": "Polaris",
+   "videoId": "i4LRLRZXrmQ",
+   "channel": "Massacre Records",
+   "album": "Acquired Immunity"
+  },
+  {
+   "artist": "Wind Wraith",
+   "title": "A Winter's Requiem",
+   "videoId": "T3LokNnvmyQ",
+   "channel": "Wind Wraith",
+   "album": "The Devil's Songbook"
+  },
+  {
    "artist": "Trivium",
    "title": "Crown In The Grave",
    "videoId": "q08vc253eKw",
    "channel": "Trivium",
    "album": "Crown in the Grave"
-  },
-  {
-   "artist": "Amon Amarth",
-   "title": "Eight Legs of Thunder",
-   "videoId": "LrJjl6FlZ3c",
-   "channel": "Amon Amarth",
-   "album": "The Allfather Awakens"
   },
   {
    "artist": "Hanabie.",
@@ -5206,32 +5899,11 @@
    "album": "Painstream"
   },
   {
-   "artist": "Imminence",
-   "title": "Crestfallen",
-   "videoId": "Wrq85CtBYh8",
-   "channel": "SUMERIAN",
-   "album": "Axis Mundi"
-  },
-  {
-   "artist": "Wage War",
-   "title": "Landfall",
-   "videoId": "t1m4lyZN6sk",
-   "channel": "Wage War",
-   "album": "Landfall"
-  },
-  {
    "artist": "Northlane",
    "title": "Anemoia feat. Dayseeker",
    "videoId": "m5RZK6UwhQQ",
    "channel": "Northlane",
    "album": "Anemoia"
-  },
-  {
-   "artist": "Gloryhammer",
-   "title": "Starfighters Of Leuchars",
-   "videoId": "VIXX8kFi3NQ",
-   "channel": "Napalm Records",
-   "album": "Space 1993: Wrath of Kor-Virliath"
   },
   {
    "artist": "Suicide Silence",
@@ -5253,13 +5925,6 @@
    "videoId": "6OYqFMevLY0",
    "channel": "SUMERIAN",
    "album": "More than Misery"
-  },
-  {
-   "artist": "Insomnium",
-   "title": "The Hour Grows Late",
-   "videoId": "3xl8XZzwdL0",
-   "channel": "Century Media Records",
-   "album": "Netherworlds"
   },
   {
    "artist": "Enslaved",
@@ -5288,20 +5953,6 @@
    "videoId": "m7K8yHxLHho",
    "channel": "Frontiers Music srl",
    "album": "Deathbringer"
-  },
-  {
-   "artist": "Frozen Crown",
-   "title": "The One",
-   "videoId": "CxZRztxo8FM",
-   "channel": "Napalm Records",
-   "album": "The Legend of the Six Kings"
-  },
-  {
-   "artist": "Miss May I",
-   "title": "Sanctuary",
-   "videoId": "HFR3ix5GTuY",
-   "channel": "Solid State Records",
-   "album": "No Place for Me"
   },
   {
    "artist": "Walls of Jericho",
