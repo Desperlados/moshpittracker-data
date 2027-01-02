@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T02:05:01+01:00",
- "releasesUpdatedAt": "2027-01-01T01:00:43.373Z",
- "concertsUpdatedAt": "2027-01-01T02:05:01+01:00",
+ "generatedAt": "2027-01-02T02:05:53+01:00",
+ "releasesUpdatedAt": "2027-01-02T01:00:51.247Z",
+ "concertsUpdatedAt": "2027-01-02T02:05:53+01:00",
  "genres": [
   "Heavy Metal",
   "Power Metal",
@@ -1575,6 +1575,15 @@
    "spotifyUrl": "https://open.spotify.com/album/2Kuk6j9N8pFTUD16An958s"
   },
   {
+   "artist": "Cosmic Eve",
+   "album": "MEGALODON",
+   "releaseDate": "2026-12-30",
+   "genre": "Doom/Stoner",
+   "source": "Websuche",
+   "note": null,
+   "type": "single"
+  },
+  {
    "artist": "HYL",
    "album": "Black Seed",
    "releaseDate": "2026-12-30",
@@ -1613,16 +1622,6 @@
    "note": "Deathcore, Single aus EP „To Suffer“",
    "type": "single",
    "spotifyUrl": "https://open.spotify.com/album/3OYXFXEvaSkaAa0QFOrdkV"
-  },
-  {
-   "artist": "Merauder",
-   "album": "The Return",
-   "releaseDate": "2026-12-31",
-   "genre": "Metalcore",
-   "source": "Websuche",
-   "note": "Single",
-   "type": "single",
-   "spotifyUrl": "https://open.spotify.com/album/56zKnGTUZCb8jzuQZARGm1"
   },
   {
    "artist": "Ulver",
@@ -1679,7 +1678,38 @@
    "genre": "Death Metal",
    "source": "kaosmetal.com",
    "note": "EP",
-   "type": "album"
+   "type": "album",
+   "spotifyUrl": "https://open.spotify.com/album/5gITy6gVwU4K9OhMC8vegf"
+  },
+  {
+   "artist": "INEVITABLE",
+   "album": "The Last Warden",
+   "releaseDate": "2027-01-01",
+   "genre": "Progressive Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/6WEd7RfWLq6s5a6ljNt5lW"
+  },
+  {
+   "artist": "Merauder",
+   "album": "The Return",
+   "releaseDate": "2027-01-01",
+   "genre": "Metalcore",
+   "source": "Websuche",
+   "note": "Single",
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/56zKnGTUZCb8jzuQZARGm1"
+  },
+  {
+   "artist": "Mnemocide",
+   "album": "Kingdom Of Filth",
+   "releaseDate": "2027-01-01",
+   "genre": "Death Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/11fqbwkyAN96ucCijgIh7G"
   },
   {
    "artist": "Owls Woods Graves",
@@ -1690,6 +1720,16 @@
    "note": null,
    "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/0QU2JvIwbWxQFLXvg47gQ5"
+  },
+  {
+   "artist": "Sybreed",
+   "album": "A Future Undone",
+   "releaseDate": "2027-01-01",
+   "genre": "Heavy Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "single",
+   "spotifyUrl": "https://open.spotify.com/album/2O04K7BXJ8cPM8gBL1oP5f"
   },
   {
    "artist": "Trooper",
@@ -1848,6 +1888,16 @@
    "source": "Wikipedia",
    "note": null,
    "type": "album"
+  },
+  {
+   "artist": "Mnemocide",
+   "album": "Kingdom Of Filth",
+   "releaseDate": "2027-01-09",
+   "genre": "Death Metal",
+   "source": "Fetzner Death Records · Websuche",
+   "note": null,
+   "type": "album",
+   "spotifyUrl": "https://open.spotify.com/album/11fqbwkyAN96ucCijgIh7G"
   },
   {
    "artist": "Avgrum",
@@ -2117,6 +2167,24 @@
    "type": "single"
   },
   {
+   "artist": "Aetherian",
+   "album": "Fall of Civilization",
+   "releaseDate": "2027-01-21",
+   "genre": "Death Metal",
+   "source": "Websuche",
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Gates of Ishtar",
+   "album": "Murder the Light",
+   "releaseDate": "2027-01-21",
+   "genre": "Death Metal",
+   "source": "Heavy Music HQ",
+   "note": null,
+   "type": "album"
+  },
+  {
    "artist": "Avalanch",
    "album": "Expiación",
    "releaseDate": "2027-01-22",
@@ -2164,15 +2232,6 @@
    "spotifyUrl": "https://open.spotify.com/album/2Q8InCLAm10CF6uu96FqBs"
   },
   {
-   "artist": "Gates of Ishtar",
-   "album": "Murder the Light",
-   "releaseDate": "2027-01-22",
-   "genre": "Death Metal",
-   "source": "Heavy Music HQ",
-   "note": null,
-   "type": "album"
-  },
-  {
    "artist": "Hellgate Necrosodomy",
    "album": "The Angel of Graves",
    "releaseDate": "2027-01-22",
@@ -2216,6 +2275,15 @@
    "genre": "Death Metal",
    "source": "Websuche",
    "note": "Eigenständige Single, darkTunes",
+   "type": "single"
+  },
+  {
+   "artist": "MURASHITA",
+   "album": "Tolerance Zero",
+   "releaseDate": "2027-01-22",
+   "genre": "Thrash Metal",
+   "source": "Websuche",
+   "note": null,
    "type": "single"
   },
   {
@@ -2282,6 +2350,15 @@
    "note": null,
    "type": "album",
    "spotifyUrl": "https://open.spotify.com/album/2aE0LZe0aGUDVD0rRjbqsD"
+  },
+  {
+   "artist": "Seventh Dimension",
+   "album": "Liminal",
+   "releaseDate": "2027-01-22",
+   "genre": "Progressive Metal",
+   "source": "Heavy Music HQ · Websuche",
+   "note": null,
+   "type": "album"
   },
   {
    "artist": "Starkill",
@@ -2415,6 +2492,16 @@
    "type": "album"
   },
   {
+   "artist": "Lucifuge",
+   "album": "Under Wheels Of Sacrilege",
+   "releaseDate": "2027-01-29",
+   "genre": "Black Metal",
+   "source": "Dying Victims Productions · Websuche",
+   "note": null,
+   "type": "album",
+   "spotifyUrl": "https://open.spotify.com/album/2h2jKyTpe0nXh0XTwn5eLs"
+  },
+  {
    "artist": "Memoriam",
    "album": "Endgame",
    "releaseDate": "2027-01-29",
@@ -2429,6 +2516,15 @@
    "releaseDate": "2027-01-29",
    "genre": "Metalcore",
    "source": "Heavy Music HQ",
+   "note": null,
+   "type": "album"
+  },
+  {
+   "artist": "Outre-Tombe",
+   "album": "Fléau des âmes",
+   "releaseDate": "2027-01-29",
+   "genre": "Death Metal",
+   "source": "Dying Victims Productions · Websuche",
    "note": null,
    "type": "album"
   },
@@ -3756,6 +3852,15 @@
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-07",
+   "city": "Essen",
+   "country": "DE",
+   "venue": "Turock",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
    "artist": "Imminence",
    "concertDate": "2027-01-08",
    "city": "Gothenburg",
@@ -3774,6 +3879,15 @@
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-08",
+   "city": "Tilburg",
+   "country": "NL",
+   "venue": "013",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
    "artist": "Imminence",
    "concertDate": "2027-01-09",
    "city": "Hamburg",
@@ -3781,6 +3895,15 @@
    "venue": "Sporthalle",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-09",
+   "city": "Siegburg",
+   "country": "DE",
+   "venue": "Kubana",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
   },
   {
    "artist": "U.D.O.",
@@ -3828,6 +3951,15 @@
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-11",
+   "city": "London",
+   "country": "GB",
+   "venue": "Underworld",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
    "artist": "U.D.O.",
    "concertDate": "2027-01-11",
    "city": "Berlin",
@@ -3855,6 +3987,15 @@
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-12",
+   "city": "Manchester",
+   "country": "GB",
+   "venue": "Rebellion",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
    "artist": "U.D.O.",
    "concertDate": "2027-01-12",
    "city": "Frankfurt am Main",
@@ -3880,6 +4021,15 @@
    "venue": "Hellraiser",
    "source": "metal.de",
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-13",
+   "city": "Wolverhampton",
+   "country": "GB",
+   "venue": "KK's Steel Mill",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
   },
   {
    "artist": "U.D.O.",
@@ -3918,6 +4068,24 @@
    "url": "https://www.ticketmaster.de/artist/orden-ogan-tickets/966529"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-14",
+   "city": "Lille",
+   "country": "FR",
+   "venue": "The Black Lab",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-14",
+   "city": "Frankfurt",
+   "country": "DE",
+   "venue": "Batschkapp",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
    "artist": "Grave Digger",
    "concertDate": "2027-01-15",
    "city": "Münster",
@@ -3943,6 +4111,24 @@
    "venue": "Markthalle",
    "source": "metal.de",
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-15",
+   "city": "Vauréal",
+   "country": "FR",
+   "venue": "Le Forum",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-15",
+   "city": "Köln",
+   "country": "DE",
+   "venue": "Essigfabrik",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "U.D.O.",
@@ -3990,6 +4176,24 @@
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-16",
+   "city": "Limoges",
+   "country": "FR",
+   "venue": "CCM John Lennon",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-16",
+   "city": "Bochum",
+   "country": "DE",
+   "venue": "Matrix",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
    "artist": "U.D.O.",
    "concertDate": "2027-01-16",
    "city": "Markneukirchen",
@@ -4026,6 +4230,24 @@
    "url": "https://vollgas-richtung-rock.de/magazin/orden-ogan-die-tour-of-the-grave-2027-steht-vor-der-tuer/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-17",
+   "city": "Bordeaux",
+   "country": "FR",
+   "venue": "Rocher de Palmer",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-17",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Columbia Theater",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
    "artist": "U.D.O.",
    "concertDate": "2027-01-17",
    "city": "München",
@@ -4042,6 +4264,15 @@
    "venue": "O2 Ritz",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.co.uk/artist/1926855"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-18",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Grünspan",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "U.D.O.",
@@ -4071,6 +4302,15 @@
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-19",
+   "city": "Madrid",
+   "country": "ES",
+   "venue": "Revi Live",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
    "artist": "U.D.O.",
    "concertDate": "2027-01-19",
    "city": "Paris",
@@ -4098,6 +4338,15 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-20",
+   "city": "Oberhausen",
+   "country": "DE",
+   "venue": "Kulttempel",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-20",
    "city": "Aschaffenburg",
@@ -4114,6 +4363,24 @@
    "venue": "La Rayonne",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.de/artist/orden-ogan-tickets/966529"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-20",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Salamandra",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-20",
+   "city": "Copenhagen",
+   "country": "DK",
+   "venue": "Pumpehuset",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "Wage War",
@@ -4179,6 +4446,15 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-21",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Logo",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-21",
    "city": "Utrecht",
@@ -4186,6 +4462,24 @@
    "venue": "TivoliVredenburg",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-21",
+   "city": "Montpellier",
+   "country": "FR",
+   "venue": "Victoire 2",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-21",
+   "city": "Stockholm",
+   "country": "SE",
+   "venue": "Debaser",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "Amorphis",
@@ -4215,6 +4509,15 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-22",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Hole44",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-22",
    "city": "Dresden",
@@ -4224,6 +4527,24 @@
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-22",
+   "city": "Toulouse",
+   "country": "FR",
+   "venue": "Metronum",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-22",
+   "city": "Oslo",
+   "country": "NO",
+   "venue": "John Dee",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
    "artist": "Wage War",
    "concertDate": "2027-01-22",
    "city": "Paris",
@@ -4231,6 +4552,15 @@
    "venue": "Le Trabendo",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.co.uk/artist/1926855"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-01-22",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Hellraiser",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4260,6 +4590,15 @@
    "url": "https://bravewords.com/news/grave-digger-release-faces-of-pain-single-and-lyric-video/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-23",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Conne Island",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-23",
    "city": "Dortmund",
@@ -4267,6 +4606,33 @@
    "venue": "Junkyard",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-23",
+   "city": "Riom",
+   "country": "FR",
+   "venue": "La Puce a L'Oreille",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-23",
+   "city": "Gothenburg",
+   "country": "SE",
+   "venue": "Filmstudion",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-01-23",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "venue": "Batschkapp",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4305,6 +4671,15 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-24",
+   "city": "Prague",
+   "country": "CZ",
+   "venue": "Futurum",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-24",
    "city": "Berlin",
@@ -4314,6 +4689,24 @@
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-24",
+   "city": "Colmar",
+   "country": "FR",
+   "venue": "Le Grillen",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-24",
+   "city": "Hannover",
+   "country": "DE",
+   "venue": "Faust",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
    "artist": "Wage War",
    "concertDate": "2027-01-24",
    "city": "Amsterdam",
@@ -4321,6 +4714,15 @@
    "venue": "Melkweg",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.co.uk/artist/1926855"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-01-24",
+   "city": "Antwerp",
+   "country": "BE",
+   "venue": "Trix",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4348,6 +4750,15 @@
    "venue": "Proxima",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-25",
+   "city": "Prague",
+   "country": "CZ",
+   "venue": "Futurum",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "Bullet For My Valentine",
@@ -4386,6 +4797,15 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-26",
+   "city": "Vienna",
+   "country": "AT",
+   "venue": "Viper Room",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-26",
    "city": "Ostrava",
@@ -4402,6 +4822,33 @@
    "venue": "La Machine du Moulin Rouge",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.de/artist/orden-ogan-tickets/966529"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-26",
+   "city": "Erlenbach",
+   "country": "DE",
+   "venue": "Beavers",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-26",
+   "city": "Krakow",
+   "country": "PL",
+   "venue": "Kwadrat",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-01-26",
+   "city": "Dublin",
+   "country": "IE",
+   "venue": "The Academy",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4449,6 +4896,24 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-27",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "Backstage",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-01-27",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "L'Alhambra",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-27",
    "city": "Vienna",
@@ -4465,6 +4930,24 @@
    "venue": "La Laiterie",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.de/artist/orden-ogan-tickets/966529"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-27",
+   "city": "Pratteln",
+   "country": "CH",
+   "venue": "Z7",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-27",
+   "city": "Budapest",
+   "country": "HU",
+   "venue": "Dürer Kert",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "Amorphis",
@@ -4485,6 +4968,24 @@
    "url": "https://bravewords.com/news/grave-digger-release-faces-of-pain-single-and-lyric-video/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-28",
+   "city": "Lucerne",
+   "country": "CH",
+   "venue": "Sedel",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-01-28",
+   "city": "Uden",
+   "country": "NL",
+   "venue": "Culture Stage De Pul",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-28",
    "city": "Salzburg",
@@ -4501,6 +5002,33 @@
    "venue": "Garage",
    "source": "metal.de",
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-28",
+   "city": "Grenoble",
+   "country": "FR",
+   "venue": "L'Ilyade",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-28",
+   "city": "Ljubljana",
+   "country": "SI",
+   "venue": "Kino Siska",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-01-28",
+   "city": "Glasgow",
+   "country": "GB",
+   "venue": "SWG3 Galvanizers",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4548,6 +5076,24 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-29",
+   "city": "Karlsruhe",
+   "country": "DE",
+   "venue": "Die Stadtmitte",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-01-29",
+   "city": "Köln",
+   "country": "DE",
+   "venue": "Essigfabrik",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-29",
    "city": "Frauenfeld",
@@ -4564,6 +5110,33 @@
    "venue": "Patronaat",
    "source": "Ticketmaster",
    "url": "https://www.ticketmaster.de/artist/orden-ogan-tickets/966529"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-29",
+   "city": "Milano",
+   "country": "IT",
+   "venue": "Alcatraz",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-29",
+   "city": "Vienna",
+   "country": "AT",
+   "venue": "Flex Club",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-01-29",
+   "city": "London",
+   "country": "GB",
+   "venue": "Electric Ballroom",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4620,6 +5193,24 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-30",
+   "city": "Rotterdam",
+   "country": "NL",
+   "venue": "Baroeg",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-01-30",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Astra Kulturhaus",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-30",
    "city": "Geneva",
@@ -4636,6 +5227,33 @@
    "venue": "Neue Stadthalle Langen",
    "source": "metal.de",
    "url": "https://www.metal.de/konzerte/orden-ogan-tour-of-the-grave-2027-stadthalle-langen-645706/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-30",
+   "city": "Lindau",
+   "country": "DE",
+   "venue": "Vaudeville",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-30",
+   "city": "Salzburg",
+   "country": "AT",
+   "venue": "Rock House",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-01-30",
+   "city": "Manchester",
+   "country": "GB",
+   "venue": "Manchester Academy 2",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4665,6 +5283,24 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-01-31",
+   "city": "Antwerp",
+   "country": "BE",
+   "venue": "Zappa",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-01-31",
+   "city": "Wrocław",
+   "country": "PL",
+   "venue": "A2",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-01-31",
    "city": "Treviso",
@@ -4674,6 +5310,42 @@
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-01-31",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "Backstage",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-01-31",
+   "city": "München",
+   "country": "DE",
+   "venue": "Backstage",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-01-31",
+   "city": "Bristol",
+   "country": "GB",
+   "venue": "O2 Academy",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
+  },
+  {
+   "artist": "Ingested",
+   "concertDate": "2027-02-01",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Backstage By The Mill",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-01",
    "city": "Rome",
@@ -4681,6 +5353,15 @@
    "venue": "Orion",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-01",
+   "city": "Birmingham",
+   "country": "GB",
+   "venue": "XOYO",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4719,6 +5400,15 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-02",
+   "city": "München",
+   "country": "DE",
+   "venue": "Backstage",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-02",
    "city": "Milan",
@@ -4726,6 +5416,24 @@
    "venue": "Legend Club",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-02",
+   "city": "Budapest",
+   "country": "HU",
+   "venue": "Analog Music Club",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-02",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Petit Bain",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "Amorphis",
@@ -4746,6 +5454,24 @@
    "url": "https://www.pressure-magazine.de/news/delain-tour-2027-termine-tickets-290086/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-03",
+   "city": "Exeter",
+   "country": "GB",
+   "venue": "Phoenix",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-03",
+   "city": "Budapest",
+   "country": "HU",
+   "venue": "Dürer Kert",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-03",
    "city": "Grenoble",
@@ -4753,6 +5479,33 @@
    "venue": "L'Ilyade",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-03",
+   "city": "Nitra",
+   "country": "SK",
+   "venue": "JS Retro Bar",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-03",
+   "city": "Lille/Wasquehal",
+   "country": "FR",
+   "venue": "The Black Lab",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-03",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Trabendo",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Delain",
@@ -4791,6 +5544,24 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-04",
+   "city": "Bristol",
+   "country": "GB",
+   "venue": "The Fleece",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-04",
+   "city": "Wien",
+   "country": "AT",
+   "venue": "Arena Wien",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-04",
    "city": "Montpellier",
@@ -4798,6 +5569,24 @@
    "venue": "Victoire 2",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-04",
+   "city": "Praha",
+   "country": "CZ",
+   "venue": "Futurum",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-04",
+   "city": "London",
+   "country": "GB",
+   "venue": "The Dome",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "Amorphis",
@@ -4836,6 +5625,24 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-05",
+   "city": "Southampton",
+   "country": "GB",
+   "venue": "Papillon",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-05",
+   "city": "Brno",
+   "country": "CZ",
+   "venue": "Fléda Club",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-05",
    "city": "Barcelona",
@@ -4843,6 +5650,33 @@
    "venue": "Wolf",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-05",
+   "city": "Krakow",
+   "country": "PL",
+   "venue": "Studio",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-05",
+   "city": "Tilburg",
+   "country": "NL",
+   "venue": "013 Next Stage",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-05",
+   "city": "Madrid",
+   "country": "ES",
+   "venue": "Sala Lab/Wagon",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4890,6 +5724,24 @@
    "url": "https://chaoszine.net/imminence-to-bring-a-string-quartet-on-their-entire-2027-european-tour/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-06",
+   "city": "Manchester",
+   "country": "GB",
+   "venue": "Rebellion",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-06",
+   "city": "Dresden",
+   "country": "DE",
+   "venue": "Reithalle",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-06",
    "city": "Madrid",
@@ -4897,6 +5749,33 @@
    "venue": "Revi Live",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-06",
+   "city": "Warsaw",
+   "country": "PL",
+   "venue": "Stodola",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-06",
+   "city": "Drachten",
+   "country": "NL",
+   "venue": "Drachten Deathfest",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-06",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Razzmatazz 2",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -4926,6 +5805,24 @@
    "url": "https://www.pressure-magazine.de/news/delain-tour-2027-termine-tickets-290086/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-07",
+   "city": "Glasgow",
+   "country": "GB",
+   "venue": "Slay",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-07",
+   "city": "Saarbrücken",
+   "country": "DE",
+   "venue": "Garage",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-07",
    "city": "Sevilla",
@@ -4933,6 +5830,24 @@
    "venue": "Sala Custom",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-07",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Hellraiser",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-07",
+   "city": "Lyon",
+   "country": "FR",
+   "venue": "Rayonne",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Delain",
@@ -4944,6 +5859,15 @@
    "url": "https://www.pressure-magazine.de/news/delain-tour-2027-termine-tickets-290086/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-08",
+   "city": "Newcastle",
+   "country": "GB",
+   "venue": "Anarchy Brew",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-08",
    "city": "Lisbon",
@@ -4951,6 +5875,24 @@
    "venue": "República da Música",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-08",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Orwo Haus",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-08",
+   "city": "Nantes",
+   "country": "FR",
+   "venue": "Le Ferrailleur",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "Amorphis",
@@ -4980,6 +5922,33 @@
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
   },
   {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-09",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Logo",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-09",
+   "city": "Toulouse",
+   "country": "FR",
+   "venue": "Le Rex",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-09",
+   "city": "Milan",
+   "country": "IT",
+   "venue": "Magazzini Generali",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
+  },
+  {
    "artist": "Amorphis",
    "concertDate": "2027-02-10",
    "city": "Madrid",
@@ -4989,6 +5958,24 @@
    "url": "https://stalker-magazine.rocks/en/2026/12/31/preview-amorphis-hitting-europe-for-borderland-tour-in-2027/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-10",
+   "city": "Leeds",
+   "country": "GB",
+   "venue": "The Key Club",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-10",
+   "city": "Karlsruhe",
+   "country": "DE",
+   "venue": "SUBSTAGE",
+   "source": "Eventim",
+   "url": "https://www.Eventim.DE/city/karlsruhe-66/konzerte-1/hard-heavy-2/"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-10",
    "city": "Pamplona",
@@ -4996,6 +5983,33 @@
    "venue": "Totem",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-10",
+   "city": "Kortrijk",
+   "country": "BE",
+   "venue": "DVG Club",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-10",
+   "city": "Fribourg",
+   "country": "CH",
+   "venue": "Fri-Son",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-10",
+   "city": "Pratteln",
+   "country": "CH",
+   "venue": "Z7 Konzertfabrik",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Bullet For My Valentine",
@@ -5016,6 +6030,24 @@
    "url": "https://bravewords.com/news/delain-to-release-lyra-album-in-april-video-posted-for-new-single-forsaken-flame-feat-fabienne-erni-johanna-kurkela/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-11",
+   "city": "Nottingham",
+   "country": "GB",
+   "venue": "Rescue Rooms",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-11",
+   "city": "Magdeburg",
+   "country": "DE",
+   "venue": "Factory",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-11",
    "city": "Toulouse",
@@ -5023,6 +6055,24 @@
    "venue": "Le Rex",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-11",
+   "city": "Stuttgart",
+   "country": "DE",
+   "venue": "Wizemann",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-11",
+   "city": "Winterthur",
+   "country": "CH",
+   "venue": "Gaswerk",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
   },
   {
    "artist": "U.D.O.",
@@ -5061,6 +6111,24 @@
    "url": "https://bravewords.com/news/grave-digger-release-faces-of-pain-single-and-lyric-video/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-12",
+   "city": "Norwich",
+   "country": "GB",
+   "venue": "The Adrian Flux Waterfront",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-12",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Gruenspan",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-12",
    "city": "Limoges",
@@ -5068,6 +6136,33 @@
    "venue": "CCO John Lennon",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Serious Black",
+   "concertDate": "2027-02-12",
+   "city": "Selb",
+   "country": "DE",
+   "venue": "Rockclub Nordbayern",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/serious-black-close-out-2026-with-new-single-and-music-video-final-ride/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-12",
+   "city": "Audincourt",
+   "country": "FR",
+   "venue": "Le Moloco",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-12",
+   "city": "Cologne",
+   "country": "DE",
+   "venue": "Live Music Hall",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -5097,6 +6192,24 @@
    "url": "https://bravewords.com/news/grave-digger-release-faces-of-pain-single-and-lyric-video/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-13",
+   "city": "Cambridge",
+   "country": "GB",
+   "venue": "Mash",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-13",
+   "city": "Coesfeld",
+   "country": "DE",
+   "venue": "Fabrik",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-13",
    "city": "Angers",
@@ -5104,6 +6217,24 @@
    "venue": "Le Chabada",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-13",
+   "city": "Metz",
+   "country": "FR",
+   "venue": "Haunting The Chapel",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-13",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Große Freiheit 36",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Amorphis",
@@ -5124,6 +6255,24 @@
    "url": "https://chaoszine.net/electric-callboy-the-savior-acoustic-christmas/"
   },
   {
+   "artist": "Ingested",
+   "concertDate": "2027-02-14",
+   "city": "London",
+   "country": "GB",
+   "venue": "The Underworld",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/ingested-start-the-adam-mercer-era-with-new-single-concrete-casket/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-14",
+   "city": "Seraing",
+   "country": "BE",
+   "venue": "OM",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-14",
    "city": "Paris",
@@ -5133,6 +6282,15 @@
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
   },
   {
+   "artist": "The Black Dahlia Murder",
+   "concertDate": "2027-02-14",
+   "city": "Karlsruhe",
+   "country": "DE",
+   "venue": "Substage",
+   "source": "Metal Blade Records",
+   "url": "https://www.metalblade.com/us/news/the-black-dahlia-murder-announce-nocturnal-european-headline-tour/"
+  },
+  {
    "artist": "U.D.O.",
    "concertDate": "2027-02-14",
    "city": "Warsaw",
@@ -5140,6 +6298,15 @@
    "venue": "Progresja",
    "source": "Contra Promotion",
    "url": "https://contrapromotion.com/Artists/udo/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-14",
+   "city": "Utrecht",
+   "country": "NL",
+   "venue": "Tivoli Vredenburg – Ronda",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Electric Callboy",
@@ -5187,6 +6354,15 @@
    "url": "https://knotfest.com/blogs/news/five-finger-death-punch-extend-20th-anniversary-world-tour-with-added-eu-dates"
   },
   {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-16",
+   "city": "Falmouth",
+   "country": "GB",
+   "venue": "Princess Pavilion",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-16",
    "city": "Birmingham",
@@ -5194,6 +6370,15 @@
    "venue": "O2 Institute",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-16",
+   "city": "Prague",
+   "country": "CZ",
+   "venue": "Roxy",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Bullet For My Valentine",
@@ -5205,6 +6390,15 @@
    "url": "https://us15.campaign-archive.com/?u=9d9f3ec7a6691ef5420befc6d&id=6782f1cd55"
   },
   {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-17",
+   "city": "Glasgow",
+   "country": "GB",
+   "venue": "Clydesdale Room",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-17",
    "city": "Dublin",
@@ -5214,6 +6408,15 @@
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
   },
   {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-17",
+   "city": "Vienna",
+   "country": "AT",
+   "venue": "Arena",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
+  },
+  {
    "artist": "Electric Callboy",
    "concertDate": "2027-02-18",
    "city": "Hannover",
@@ -5221,6 +6424,15 @@
    "venue": "ZAG Arena",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/electric-callboy-the-savior-acoustic-christmas/"
+  },
+  {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-18",
+   "city": "Dublin",
+   "country": "IE",
+   "venue": "The Academy",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
   },
   {
    "artist": "Obscura",
@@ -5250,6 +6462,15 @@
    "url": "https://us15.campaign-archive.com/?u=9d9f3ec7a6691ef5420befc6d&id=6782f1cd55"
   },
   {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-19",
+   "city": "Liverpool",
+   "country": "GB",
+   "venue": "O2 Academy",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-19",
    "city": "Manchester",
@@ -5257,6 +6478,15 @@
    "venue": "Rebellion",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-19",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "Backstage",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Electric Callboy",
@@ -5268,6 +6498,15 @@
    "url": "https://chaoszine.net/electric-callboy-the-savior-acoustic-christmas/"
   },
   {
+   "artist": "Napalm Death",
+   "concertDate": "2027-02-20",
+   "city": "London",
+   "country": "GB",
+   "venue": "Electric Brixton",
+   "source": "Individual Thought Patterns",
+   "url": "http://spak-individualthoughtpatterns.blogspot.com/2026/12/napalm-death-announce-winter-2027.html"
+  },
+  {
    "artist": "Obscura",
    "concertDate": "2027-02-20",
    "city": "London",
@@ -5275,6 +6514,15 @@
    "venue": "The Underworld",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-20",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Metropol",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Electric Callboy",
@@ -5293,6 +6541,15 @@
    "venue": "DVG Club",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-21",
+   "city": "Copenhagen",
+   "country": "DK",
+   "venue": "Amager Bio",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Electric Callboy",
@@ -5322,6 +6579,15 @@
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
   },
   {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-23",
+   "city": "Oslo",
+   "country": "NO",
+   "venue": "Rockefeller",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
+  },
+  {
    "artist": "Electric Callboy",
    "concertDate": "2027-02-24",
    "city": "Prague",
@@ -5338,6 +6604,15 @@
    "venue": "Uebel & Gefährlich",
    "source": "themosh.net",
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-24",
+   "city": "Stockholm",
+   "country": "SE",
+   "venue": "Fållan",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Electric Callboy",
@@ -5385,6 +6660,15 @@
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
   },
   {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-26",
+   "city": "Tampere",
+   "country": "FI",
+   "venue": "Tavara-asema",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
+  },
+  {
    "artist": "Electric Callboy",
    "concertDate": "2027-02-27",
    "city": "Dortmund",
@@ -5403,6 +6687,15 @@
    "url": "https://themosh.net/obscura-akroasis-live-video-hellfest-2026/"
   },
   {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-27",
+   "city": "Helsinki",
+   "country": "FI",
+   "venue": "Ääniwalli",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
+  },
+  {
    "artist": "Electric Callboy",
    "concertDate": "2027-02-28",
    "city": "Nürnberg",
@@ -5412,6 +6705,24 @@
    "url": "https://chaoszine.net/electric-callboy-the-savior-acoustic-christmas/"
   },
   {
+   "artist": "Whitechapel",
+   "concertDate": "2027-02-28",
+   "city": "Tallinn",
+   "country": "EE",
+   "venue": "Helitehas",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-03-01",
+   "city": "Riga",
+   "country": "LV",
+   "venue": "Spelet",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
+  },
+  {
    "artist": "Electric Callboy",
    "concertDate": "2027-03-02",
    "city": "Leipzig",
@@ -5419,6 +6730,15 @@
    "venue": "Quarterback Immobilien Arena",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/electric-callboy-the-savior-acoustic-christmas/"
+  },
+  {
+   "artist": "Whitechapel",
+   "concertDate": "2027-03-02",
+   "city": "Warsaw",
+   "country": "PL",
+   "venue": "Progresja",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/whitechapel-announces-european-headline-tour-for-early-2027/"
   },
   {
    "artist": "Electric Callboy",
@@ -5439,6 +6759,15 @@
    "url": "https://www.concertmonkey.be/posters/heathen-tour"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-04",
+   "city": "Langen",
+   "country": "DE",
+   "venue": "Neue Stadthalle",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Carcass",
    "concertDate": "2027-03-05",
    "city": "Berlin",
@@ -5446,6 +6775,15 @@
    "venue": "Astra Kulturhaus",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-05",
+   "city": "Erfurt",
+   "country": "DE",
+   "venue": "Stadtgarten",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Carcass",
@@ -5457,6 +6795,15 @@
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-06",
+   "city": "Osnabrück",
+   "country": "DE",
+   "venue": "Hyde Park",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Carcass",
    "concertDate": "2027-03-07",
    "city": "Kraków",
@@ -5464,6 +6811,15 @@
    "venue": "Studio",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-07",
+   "city": "Eindhoven",
+   "country": "NL",
+   "venue": "Effenaar",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Carcass",
@@ -5484,6 +6840,15 @@
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-09",
+   "city": "London",
+   "country": "GB",
+   "venue": "The Dome",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Carcass",
    "concertDate": "2027-03-10",
    "city": "München",
@@ -5491,6 +6856,15 @@
    "venue": "Backstage",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-10",
+   "city": "Rennes",
+   "country": "FR",
+   "venue": "L'Etage",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Carcass",
@@ -5502,6 +6876,15 @@
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-11",
+   "city": "Toulouse",
+   "country": "FR",
+   "venue": "Le Bascala",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Carcass",
    "concertDate": "2027-03-12",
    "city": "Košice",
@@ -5509,6 +6892,15 @@
    "venue": "Collosseum Club",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-12",
+   "city": "Madrid",
+   "country": "ES",
+   "venue": "Shoko",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "The Halo Effect",
@@ -5529,6 +6921,15 @@
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-13",
+   "city": "Valencia",
+   "country": "ES",
+   "venue": "Sala Repvblicca",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Anthrax",
    "concertDate": "2027-03-14",
    "city": "Dublin",
@@ -5536,6 +6937,15 @@
    "venue": "3Arena",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1795624808367"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-14",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Razzmatazz 2",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Carcass",
@@ -5565,6 +6975,15 @@
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-16",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "La Machine du Moulin Rouge",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Carcass",
    "concertDate": "2027-03-17",
    "city": "Athens",
@@ -5572,6 +6991,15 @@
    "venue": "Fuzz Live Music Club",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-17",
+   "city": "Pratteln",
+   "country": "CH",
+   "venue": "Z7",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Anthrax",
@@ -5592,6 +7020,15 @@
    "url": "https://themosh.net/anthrax-kerry-king-sacred-reich-europe-uk-tour-2027/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-18",
+   "city": "Karlsruhe",
+   "country": "DE",
+   "venue": "Substage",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Anthrax",
    "concertDate": "2027-03-19",
    "city": "Paris",
@@ -5610,6 +7047,15 @@
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-19",
+   "city": "Hannover",
+   "country": "DE",
+   "venue": "Capitol",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Carcass",
    "concertDate": "2027-03-20",
    "city": "Zagreb",
@@ -5617,6 +7063,15 @@
    "venue": "Boogaloo Club",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-20",
+   "city": "Geiselwind",
+   "country": "DE",
+   "venue": "Music Hall",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Anthrax",
@@ -5635,6 +7090,15 @@
    "venue": "Alcatraz",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-21",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Kesselhaus",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Anthrax",
@@ -5664,6 +7128,15 @@
    "url": "https://www.holdtight.co/news?offset=1795624808367"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-23",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "Backstage Werk",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Carcass",
    "concertDate": "2027-03-24",
    "city": "Copenhagen",
@@ -5671,6 +7144,15 @@
    "venue": "Amager Bio",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-24",
+   "city": "Zagreb",
+   "country": "HR",
+   "venue": "Boogaloo",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Anthrax",
@@ -5691,6 +7173,24 @@
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-25",
+   "city": "Vienna",
+   "country": "AT",
+   "venue": "Simm City",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-03-25",
+   "city": "Sint-Niklaas",
+   "country": "BE",
+   "venue": "De Casino",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
    "artist": "Anthrax",
    "concertDate": "2027-03-26",
    "city": "Zurich",
@@ -5707,6 +7207,15 @@
    "venue": "Debaser",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-26",
+   "city": "Cluj-Napoca",
+   "country": "RO",
+   "venue": "Form Space",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Anthrax",
@@ -5727,6 +7236,42 @@
    "url": "https://bravewords.com/news/carcass-announce-europa-rigor-mortis-tour-part-iii-for-march-2027-rotten-sound-and-bat-confirmed-as-support/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-27",
+   "city": "Bucharest",
+   "country": "RO",
+   "venue": "Quantic Club",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-03-27",
+   "city": "Bristol",
+   "country": "GB",
+   "venue": "Electric Bristol",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-28",
+   "city": "Sofia",
+   "country": "BG",
+   "venue": "Joy Station",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-03-28",
+   "city": "Wolverhampton",
+   "country": "GB",
+   "venue": "KK's Steel Mill",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-03-29",
    "city": "Dublin",
@@ -5743,6 +7288,24 @@
    "venue": "Große Freiheit 36",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1795624808367"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-30",
+   "city": "Thessaloniki",
+   "country": "GR",
+   "venue": "Principal Club",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-03-30",
+   "city": "Norwich",
+   "country": "GB",
+   "venue": "The Waterfront",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
   },
   {
    "artist": "Anthrax",
@@ -5772,6 +7335,15 @@
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-03-31",
+   "city": "Athens",
+   "country": "GR",
+   "venue": "Gagarin 205",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Anthrax",
    "concertDate": "2027-04-01",
    "city": "Berlin",
@@ -5779,6 +7351,24 @@
    "venue": "Huxleys Neue Welt",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1795624808367"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-01",
+   "city": "Skopje",
+   "country": "MK",
+   "venue": "MKC",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-04-01",
+   "city": "Nottingham",
+   "country": "GB",
+   "venue": "Rock City",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
   },
   {
    "artist": "In Flames",
@@ -5799,6 +7389,24 @@
    "url": "https://korpiklaani.com/?page_id=21"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-02",
+   "city": "Belgrade",
+   "country": "RS",
+   "venue": "Zappa",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-04-02",
+   "city": "Portsmouth",
+   "country": "GB",
+   "venue": "Takedown Festival",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
    "artist": "Anthrax",
    "concertDate": "2027-04-03",
    "city": "München",
@@ -5817,6 +7425,24 @@
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-03",
+   "city": "Budapest",
+   "country": "HU",
+   "venue": "Barba Negra",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-04-03",
+   "city": "London",
+   "country": "GB",
+   "venue": "Electric Ballroom",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
    "artist": "Anthrax",
    "concertDate": "2027-04-04",
    "city": "Budapest",
@@ -5833,6 +7459,24 @@
    "venue": "Utilita Arena Cardiff",
    "source": "lambgoat.com",
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-04",
+   "city": "Katowice",
+   "country": "PL",
+   "venue": "P23",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-04-04",
+   "city": "Manchester",
+   "country": "GB",
+   "venue": "O2 Ritz",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
   },
   {
    "artist": "Northlane",
@@ -5871,6 +7515,15 @@
    "url": "https://bravewords.com/news/mastodons-troy-sanders-guests-on-the-bob-lefsetz-podcast-video/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-06",
+   "city": "Gdansk",
+   "country": "PL",
+   "venue": "B90",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Northlane",
    "concertDate": "2027-04-06",
    "city": "Brussels",
@@ -5880,6 +7533,15 @@
    "url": "https://lambgoat.com/news/56381/northlane-to-headline-tour-of-europe-and-the-uk-with-vana-cenobia-reliqa/"
   },
   {
+   "artist": "Snot",
+   "concertDate": "2027-04-06",
+   "city": "Dublin",
+   "country": "IE",
+   "venue": "Opium",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
    "artist": "Anthrax",
    "concertDate": "2027-04-07",
    "city": "Prague",
@@ -5887,6 +7549,15 @@
    "venue": "Forum Karlin",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1795624808367"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-07",
+   "city": "Kortrijk",
+   "country": "BE",
+   "venue": "DVG Club",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
   },
   {
    "artist": "In Flames",
@@ -5907,6 +7578,15 @@
    "url": "https://bravewords.com/news/mastodons-troy-sanders-guests-on-the-bob-lefsetz-podcast-video/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-07",
+   "city": "Warsaw",
+   "country": "PL",
+   "venue": "Progresja",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Northlane",
    "concertDate": "2027-04-07",
    "city": "Esch-sur-Alzette",
@@ -5925,6 +7605,33 @@
    "url": "https://www.mcd.ie/artists/sabaton"
   },
   {
+   "artist": "Snot",
+   "concertDate": "2027-04-07",
+   "city": "Belfast",
+   "country": "GB",
+   "venue": "Limelight 2",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-08",
+   "city": "Cologne",
+   "country": "DE",
+   "venue": "Helios 37",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-08",
+   "city": "Wroclaw",
+   "country": "PL",
+   "venue": "Zaklete Rewiry",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Anthrax",
    "concertDate": "2027-04-09",
    "city": "Brussels",
@@ -5934,6 +7641,15 @@
    "url": "https://www.holdtight.co/news?offset=1795624808367"
   },
   {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-09",
+   "city": "Karlsruhe",
+   "country": "DE",
+   "venue": "Alte Hackerei",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-09",
    "city": "Hamburg",
@@ -5941,6 +7657,15 @@
    "venue": "Sporthalle Hamburg",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-09",
+   "city": "Zlin",
+   "country": "CZ",
+   "venue": "Masters of Rock Cafe",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Northlane",
@@ -5959,6 +7684,15 @@
    "venue": "The OVO Hydro",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/sabaton-announce-second-leg-of-their-legendary-tour-hitting-arenas-all-over-europe-in-spring-2027/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-04-09",
+   "city": "Glasgow",
+   "country": "GB",
+   "venue": "The Garage",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
   },
   {
    "artist": "Trivium",
@@ -5988,6 +7722,15 @@
    "url": "https://bravewords.com/news/dragonforce-announce-europe-tour-2027-with-special-guests-visions-of-atlantis-and-wings-of-steel/"
   },
   {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-10",
+   "city": "Dresden",
+   "country": "DE",
+   "venue": "Chemiefabrik",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-10",
    "city": "Dresden",
@@ -6015,6 +7758,15 @@
    "url": "https://korpiklaani.com/?page_id=21"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-10",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Hellraiser",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Northlane",
    "concertDate": "2027-04-10",
    "city": "Zurich",
@@ -6033,6 +7785,15 @@
    "url": "https://chaoszine.net/sabaton-announce-second-leg-of-their-legendary-tour-hitting-arenas-all-over-europe-in-spring-2027/"
   },
   {
+   "artist": "Snot",
+   "concertDate": "2027-04-10",
+   "city": "Newcastle",
+   "country": "GB",
+   "venue": "Northumbria University",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
    "artist": "Trivium",
    "concertDate": "2027-04-10",
    "city": "Dresden",
@@ -6040,6 +7801,15 @@
    "venue": "Messe Dresden",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-11",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Neue Zukunft",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
   },
   {
    "artist": "In Flames",
@@ -6051,6 +7821,15 @@
    "url": "https://www.eventim.de/en/artist/trivium/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-11",
+   "city": "Copenhagen",
+   "country": "DK",
+   "venue": "Amager Bio",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Northlane",
    "concertDate": "2027-04-11",
    "city": "Roncade",
@@ -6060,6 +7839,15 @@
    "url": "https://lambgoat.com/news/56381/northlane-to-headline-tour-of-europe-and-the-uk-with-vana-cenobia-reliqa/"
   },
   {
+   "artist": "Snot",
+   "concertDate": "2027-04-11",
+   "city": "Leeds",
+   "country": "GB",
+   "venue": "Stylus",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
    "artist": "Trivium",
    "concertDate": "2027-04-11",
    "city": "Berlin",
@@ -6067,6 +7855,15 @@
    "venue": "Velodrom",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-12",
+   "city": "Copenhagen",
+   "country": "DK",
+   "venue": "VEGA",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
   },
   {
    "artist": "Northlane",
@@ -6087,6 +7884,15 @@
    "url": "https://chaoszine.net/sabaton-announce-second-leg-of-their-legendary-tour-hitting-arenas-all-over-europe-in-spring-2027/"
   },
   {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-13",
+   "city": "Aarhus",
+   "country": "DK",
+   "venue": "Radar",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-13",
    "city": "Esch-sur-Alzette",
@@ -6105,6 +7911,15 @@
    "url": "https://bravewords.com/news/mastodons-troy-sanders-guests-on-the-bob-lefsetz-podcast-video/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-13",
+   "city": "Stockholm",
+   "country": "SE",
+   "venue": "Kulturhuset Stadsteatern",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Sabaton",
    "concertDate": "2027-04-13",
    "city": "Toulouse",
@@ -6112,6 +7927,15 @@
    "venue": "Zenith Metropole",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/sabaton-announce-second-leg-of-their-legendary-tour-hitting-arenas-all-over-europe-in-spring-2027/"
+  },
+  {
+   "artist": "Snot",
+   "concertDate": "2027-04-13",
+   "city": "Cambridge",
+   "country": "GB",
+   "venue": "Junction",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
   },
   {
    "artist": "In Flames",
@@ -6123,6 +7947,15 @@
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
   },
   {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-14",
+   "city": "Oslo",
+   "country": "NO",
+   "venue": "Vulkan Arena",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
+  },
+  {
    "artist": "Northlane",
    "concertDate": "2027-04-14",
    "city": "Prague",
@@ -6132,6 +7965,15 @@
    "url": "https://lambgoat.com/news/56381/northlane-to-headline-tour-of-europe-and-the-uk-with-vana-cenobia-reliqa/"
   },
   {
+   "artist": "Snot",
+   "concertDate": "2027-04-14",
+   "city": "Torquay",
+   "country": "GB",
+   "venue": "Arena Torquay",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
    "artist": "Trivium",
    "concertDate": "2027-04-14",
    "city": "Bern",
@@ -6139,6 +7981,24 @@
    "venue": "Festhalle",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-15",
+   "city": "Tilburg",
+   "country": "NL",
+   "venue": "Roadburn Festival",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-15",
+   "city": "Gothenburg",
+   "country": "SE",
+   "venue": "Filmstudion",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Northlane",
@@ -6159,6 +8019,24 @@
    "url": "https://chaoszine.net/sabaton-announce-second-leg-of-their-legendary-tour-hitting-arenas-all-over-europe-in-spring-2027/"
   },
   {
+   "artist": "Snot",
+   "concertDate": "2027-04-15",
+   "city": "Falmouth",
+   "country": "GB",
+   "venue": "Princess Pavilion",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56386/snot-announce-2027-ukeuropean-tour-with-silly-goose/"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-16",
+   "city": "Tilburg",
+   "country": "NL",
+   "venue": "Roadburn Festival",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-16",
    "city": "Frankfurt",
@@ -6166,6 +8044,15 @@
    "venue": "Festhalle Frankfurt",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-16",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Gruenspan",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Northlane",
@@ -6186,6 +8073,15 @@
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
   },
   {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-17",
+   "city": "Wiesbaden",
+   "country": "DE",
+   "venue": "Kesselhaus",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-17",
    "city": "Düsseldorf",
@@ -6193,6 +8089,15 @@
    "venue": "PSD Bank Dome",
    "source": "Eventim",
    "url": "https://www.eventim.de/en/artist/trivium/?pnum=2"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-17",
+   "city": "Cologne",
+   "country": "DE",
+   "venue": "Carlswerk Victoria",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Northlane",
@@ -6213,6 +8118,15 @@
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
   },
   {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-18",
+   "city": "Bulle",
+   "country": "CH",
+   "venue": "Ebullition",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-18",
    "city": "Amsterdam",
@@ -6220,6 +8134,15 @@
    "venue": "AFAS Live",
    "source": "lambgoat.com",
    "url": "https://lambgoat.com/news/56457/in-flames-tease-new-album-release-for-sometime-in-early-2027/"
+  },
+  {
+   "artist": "Moonspell",
+   "concertDate": "2027-04-18",
+   "city": "Haarlem",
+   "country": "NL",
+   "venue": "Patronaat",
+   "source": "Metal Shock Finland",
+   "url": "https://metalshockfinland.com/tag/todomal/"
   },
   {
    "artist": "Northlane",
@@ -6258,6 +8181,15 @@
    "url": "https://bravewords.com/news/dragonforce-announce-europe-tour-2027-with-special-guests-visions-of-atlantis-and-wings-of-steel/"
   },
   {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-20",
+   "city": "Lyon",
+   "country": "FR",
+   "venue": "Rock n Eat",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "In Flames",
    "concertDate": "2027-04-20",
    "city": "Praha 9",
@@ -6283,6 +8215,15 @@
    "venue": "Arene de Genève",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/sabaton-announce-second-leg-of-their-legendary-tour-hitting-arenas-all-over-europe-in-spring-2027/"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-21",
+   "city": "Montpellier",
+   "country": "FR",
+   "venue": "Rockstore",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
   },
   {
    "artist": "In Flames",
@@ -6312,6 +8253,15 @@
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
   },
   {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-22",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Sala Upload",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "Northlane",
    "concertDate": "2027-04-22",
    "city": "Manchester",
@@ -6328,6 +8278,15 @@
    "venue": "PSD Bank Nürnberg ARENA",
    "source": "RADIO BOB!",
    "url": "https://www.radiobob.de/radio-bob-praesentiert-sabaton/duesseldorf-2027-apr-23"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-23",
+   "city": "Madrid",
+   "country": "ES",
+   "venue": "Sala Nazca",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
   },
   {
    "artist": "In Flames",
@@ -6373,6 +8332,15 @@
    "venue": "Schleyer-Halle",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-24",
+   "city": "Barcelos",
+   "country": "PT",
+   "venue": "Distortion Fest #5",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
   },
   {
    "artist": "In Flames",
@@ -6429,6 +8397,15 @@
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
   },
   {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-26",
+   "city": "Portugalete",
+   "country": "ES",
+   "venue": "Groove",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "Sabaton",
    "concertDate": "2027-04-26",
    "city": "Mannheim",
@@ -6474,6 +8451,15 @@
    "url": "https://chaoszine.net/as-i-lay-dying-unleash-relentless-ahead-of-self-titled-album-and-2027-tours/"
   },
   {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-28",
+   "city": "Lucerne",
+   "country": "CH",
+   "venue": "Sedel",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
+  },
+  {
    "artist": "Sabaton",
    "concertDate": "2027-04-28",
    "city": "Hamburg",
@@ -6481,6 +8467,15 @@
    "venue": "Barclays Arena",
    "source": "RADIO BOB!",
    "url": "https://www.radiobob.de/radio-bob-praesentiert-sabaton/duesseldorf-2027-apr-23"
+  },
+  {
+   "artist": "Eyehategod",
+   "concertDate": "2027-04-29",
+   "city": "Cusano Milanino",
+   "country": "IT",
+   "venue": "La Cripta",
+   "source": "themosh.net",
+   "url": "https://themosh.net/eyehategod-blast-european-tour-2027/"
   },
   {
    "artist": "In Flames",
@@ -6582,6 +8577,15 @@
    "url": "https://chaoszine.net/sabaton-announce-second-leg-of-their-legendary-tour-hitting-arenas-all-over-europe-in-spring-2027/"
   },
   {
+   "artist": "Textures",
+   "concertDate": "2027-05-05",
+   "city": "Cologne",
+   "country": "DE",
+   "venue": "Gebäude 9",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-06",
    "city": "Bornstedt",
@@ -6589,6 +8593,33 @@
    "venue": "Dark Troll Festival",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-06",
+   "city": "Oberhausen",
+   "country": "DE",
+   "venue": "Kulttempel",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-06",
+   "city": "Oberhausen",
+   "country": "DE",
+   "venue": "Kulttempel",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-05-06",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "Backstage Club",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
   },
   {
    "artist": "Carach Angren",
@@ -6609,6 +8640,24 @@
    "url": "https://chaoszine.net/in-flames-tease-their-fifteenth-studio-album-ahead-of-planned-spring-2027-arrival/"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-07",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Kent Club",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-07",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Kent Club",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
    "artist": "Sabaton",
    "concertDate": "2027-05-07",
    "city": "Tallinn",
@@ -6627,6 +8676,24 @@
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-08",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Hole44",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-08",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Hole44",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
    "artist": "Sabaton",
    "concertDate": "2027-05-08",
    "city": "Helsinki",
@@ -6634,6 +8701,33 @@
    "venue": "Veikkaus Arena",
    "source": "Chaoszine",
    "url": "https://chaoszine.net/sabaton-announce-second-leg-of-their-legendary-tour-hitting-arenas-all-over-europe-in-spring-2027/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-05-08",
+   "city": "Geneva",
+   "country": "CH",
+   "venue": "L'Usine",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-09",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Felsenkeller",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-09",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Felsenkeller",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
   },
   {
    "artist": "Carach Angren",
@@ -6645,6 +8739,15 @@
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
   },
   {
+   "artist": "Textures",
+   "concertDate": "2027-05-10",
+   "city": "Vienna",
+   "country": "AT",
+   "venue": "Arena",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-11",
    "city": "Madrid",
@@ -6652,6 +8755,33 @@
    "venue": "Revi Live",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-11",
+   "city": "Warsaw",
+   "country": "PL",
+   "venue": "Hydrozagadka",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-11",
+   "city": "Warsaw",
+   "country": "PL",
+   "venue": "Hydrozagadka",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-05-11",
+   "city": "Prague",
+   "country": "CZ",
+   "venue": "Rock Café",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
   },
   {
    "artist": "Carach Angren",
@@ -6663,6 +8793,78 @@
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-12",
+   "city": "Prague",
+   "country": "CZ",
+   "venue": "Fuchs2",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-12",
+   "city": "Prague",
+   "country": "CZ",
+   "venue": "Fuchs2",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-12",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Markthalle",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-05-12",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Lido",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-13",
+   "city": "Vienna",
+   "country": "AT",
+   "venue": "Flex Cafe",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-13",
+   "city": "Vienna",
+   "country": "AT",
+   "venue": "Flex Cafe",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-13",
+   "city": "Essen",
+   "country": "DE",
+   "venue": "Turock",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-05-13",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Logo",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-14",
    "city": "Paris",
@@ -6670,6 +8872,42 @@
    "venue": "Le Petit Bain",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-14",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "Backstage",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-14",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "Backstage",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-14",
+   "city": "Tilburg",
+   "country": "NL",
+   "venue": "013",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-05-14",
+   "city": "Zoetermeer",
+   "country": "NL",
+   "venue": "Boerderij",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
   },
   {
    "artist": "Beartooth",
@@ -6690,6 +8928,42 @@
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-15",
+   "city": "Aarau",
+   "country": "CH",
+   "venue": "KiFF",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-15",
+   "city": "Aarau",
+   "country": "CH",
+   "venue": "KiFF",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-15",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Elysée Montmartre",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-05-15",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Backstage BTM",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-16",
    "city": "Glasgow",
@@ -6697,6 +8971,24 @@
    "venue": "Slay",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-16",
+   "city": "Frankfurt",
+   "country": "DE",
+   "venue": "Das Bett",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-16",
+   "city": "Frankfurt",
+   "country": "DE",
+   "venue": "Das Bett",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
   },
   {
    "artist": "Carach Angren",
@@ -6708,6 +9000,33 @@
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-17",
+   "city": "Stuttgart",
+   "country": "DE",
+   "venue": "Im Wizemann",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-17",
+   "city": "Stuttgart",
+   "country": "DE",
+   "venue": "Im Wizemann",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-17",
+   "city": "Toulouse",
+   "country": "FR",
+   "venue": "Interference",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-18",
    "city": "Kortrijk",
@@ -6715,6 +9034,24 @@
    "venue": "DVG Club",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-18",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Backstage by the Mill",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-18",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Backstage by the Mill",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
   },
   {
    "artist": "Carach Angren",
@@ -6726,6 +9063,15 @@
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
   },
   {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-19",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Razzmatazz",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-20",
    "city": "Herford",
@@ -6733,6 +9079,33 @@
    "venue": "Kulturwerk",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-20",
+   "city": "Manchester",
+   "country": "GB",
+   "venue": "Club Academy",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-20",
+   "city": "Manchester",
+   "country": "GB",
+   "venue": "Club Academy",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-20",
+   "city": "Madrid",
+   "country": "ES",
+   "venue": "Sala Wagon",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Carach Angren",
@@ -6753,6 +9126,33 @@
    "url": "https://www.stormbringer-metal.de/news/74565/manntra-veroeffentlichen-neue-single-iron-storm.html"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-21",
+   "city": "Glasgow",
+   "country": "GB",
+   "venue": "Slay",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-21",
+   "city": "Glasgow",
+   "country": "GB",
+   "venue": "Slay",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-21",
+   "city": "Alicante",
+   "country": "ES",
+   "venue": "El Muelle Live",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-22",
    "city": "Monthey",
@@ -6760,6 +9160,33 @@
    "venue": "Pont Rouge",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-22",
+   "city": "Leeds",
+   "country": "GB",
+   "venue": "The Key Club",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-22",
+   "city": "Leeds",
+   "country": "GB",
+   "venue": "The Key Club",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-22",
+   "city": "Zaragoza",
+   "country": "ES",
+   "venue": "Sala Multiusos",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Carach Angren",
@@ -6771,6 +9198,33 @@
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-23",
+   "city": "London",
+   "country": "GB",
+   "venue": "The Dome",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-23",
+   "city": "London",
+   "country": "GB",
+   "venue": "The Dome",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-23",
+   "city": "Bilbao",
+   "country": "ES",
+   "venue": "Sala Santana 27",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-24",
    "city": "Ostrava",
@@ -6778,6 +9232,24 @@
    "venue": "Barrák Music Club",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-24",
+   "city": "Nottingham",
+   "country": "GB",
+   "venue": "Rescue Rooms",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-24",
+   "city": "Nottingham",
+   "country": "GB",
+   "venue": "Rescue Rooms",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
   },
   {
    "artist": "Carach Angren",
@@ -6789,6 +9261,33 @@
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-25",
+   "city": "Bristol",
+   "country": "GB",
+   "venue": "The Fleece",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-25",
+   "city": "Bristol",
+   "country": "GB",
+   "venue": "The Fleece",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-25",
+   "city": "Milan",
+   "country": "IT",
+   "venue": "Alcatraz",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-26",
    "city": "Berlin",
@@ -6796,6 +9295,33 @@
    "venue": "Lido",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-26",
+   "city": "Southampton",
+   "country": "GB",
+   "venue": "Engine Rooms",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-26",
+   "city": "Southampton",
+   "country": "GB",
+   "venue": "Engine Rooms",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-26",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "Backstage",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Carach Angren",
@@ -6807,6 +9333,33 @@
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-27",
+   "city": "Birmingham",
+   "country": "GB",
+   "venue": "Asylum",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-27",
+   "city": "Birmingham",
+   "country": "GB",
+   "venue": "Asylum",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-27",
+   "city": "Heidelberg",
+   "country": "DE",
+   "venue": "Halle02",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Carach Angren",
    "concertDate": "2027-05-28",
    "city": "Hamburg",
@@ -6814,6 +9367,33 @@
    "venue": "Bahnhof St. Pauli",
    "source": "themosh.net",
    "url": "https://themosh.net/carach-angren-ex-deo-ignea-european-tour-2027/"
+  },
+  {
+   "artist": "No Cure",
+   "concertDate": "2027-05-28",
+   "city": "Antwerp",
+   "country": "BE",
+   "venue": "Zappa",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-28",
+   "city": "Antwerp",
+   "country": "BE",
+   "venue": "Zappa",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-28",
+   "city": "Durbuy",
+   "country": "BE",
+   "venue": "Durbuy Rock Festival",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Beartooth",
@@ -6843,6 +9423,33 @@
    "url": "https://lambgoat.com/news/56389/killswitch-engage-expand-european-2027-summer-tour-dates/"
   },
   {
+   "artist": "No Cure",
+   "concertDate": "2027-05-29",
+   "city": "Utrecht",
+   "country": "NL",
+   "venue": "De Helling",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "PSYCHO-FRAME",
+   "concertDate": "2027-05-29",
+   "city": "Utrecht",
+   "country": "NL",
+   "venue": "De Helling",
+   "source": "Lambgoat",
+   "url": "https://lambgoat.com/news/56341/no-cure-and-psycho-frame-announce-tour-of-europe-and-the-uk-with-gates-to-hell-and-boltcutter/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-29",
+   "city": "Kierspe",
+   "country": "DE",
+   "venue": "Hellpeak Festival",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Beartooth",
    "concertDate": "2027-05-30",
    "city": "Hatfield",
@@ -6870,6 +9477,15 @@
    "url": "https://lambgoat.com/news/56389/killswitch-engage-expand-european-2027-summer-tour-dates/"
   },
   {
+   "artist": "Stratovarius",
+   "concertDate": "2027-05-31",
+   "city": "Aarhus",
+   "country": "DK",
+   "venue": "VoxHall",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Beartooth",
    "concertDate": "2027-06-01",
    "city": "Amsterdam",
@@ -6888,6 +9504,15 @@
    "url": "https://bravewords.com/news/killswitch-engage-announce-2027-european-tour-dates-festival-appearances/"
   },
   {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-01",
+   "city": "Oslo",
+   "country": "NO",
+   "venue": "Rockefeller",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Killswitch Engage",
    "concertDate": "2027-06-02",
    "city": "Hradec Králové",
@@ -6895,6 +9520,15 @@
    "venue": "Rock For People",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56389/killswitch-engage-expand-european-2027-summer-tour-dates/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-02",
+   "city": "Gothenburg",
+   "country": "SE",
+   "venue": "Monument 031",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Kreator",
@@ -6924,6 +9558,15 @@
    "url": "https://gigvault.app/blog/de/rock-am-ring-rock-im-park-2027-neue-bands"
   },
   {
+   "artist": "Faith No More",
+   "concertDate": "2027-06-04",
+   "city": "Nürnberg",
+   "country": "DE",
+   "venue": "Rock im Park",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/faith-no-more-rumoured-north-american-shows-spring-2027/"
+  },
+  {
    "artist": "Killswitch Engage",
    "concertDate": "2027-06-04",
    "city": "Nürburg",
@@ -6949,6 +9592,15 @@
    "venue": "Batschkapp",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56300/static-x-reveal-2027-europeanuk-summer-tour-dates/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-04",
+   "city": "Lund",
+   "country": "SE",
+   "venue": "Mejeriet",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Amon Amarth",
@@ -6996,6 +9648,15 @@
    "url": "https://gigvault.app/blog/de/rock-am-ring-rock-im-park-2027-neue-bands"
   },
   {
+   "artist": "Faith No More",
+   "concertDate": "2027-06-05",
+   "city": "Nürburg",
+   "country": "DE",
+   "venue": "Rock am Ring",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/faith-no-more-rumoured-north-american-shows-spring-2027/"
+  },
+  {
    "artist": "Killswitch Engage",
    "concertDate": "2027-06-05",
    "city": "Maastricht",
@@ -7039,6 +9700,15 @@
    "venue": "Rock For People",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56300/static-x-reveal-2027-europeanuk-summer-tour-dates/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-05",
+   "city": "Roskilde",
+   "country": "DK",
+   "venue": "Gimle",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Amon Amarth",
@@ -7104,6 +9774,15 @@
    "url": "https://lineupscout.com/rock-am-ring"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-06",
+   "city": "Nancy",
+   "country": "FR",
+   "venue": "Heavy Week-End",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Parkway Drive",
    "concertDate": "2027-06-06",
    "city": "Nürburg",
@@ -7120,6 +9799,15 @@
    "venue": "Dürer Kert",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56300/static-x-reveal-2027-europeanuk-summer-tour-dates/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-06",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Hellraiser",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Static-X",
@@ -7158,6 +9846,15 @@
    "url": "https://themosh.net/kreator-summer-krushers-tour-2027/"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-08",
+   "city": "Copenhagen",
+   "country": "DK",
+   "venue": "K.B. Hallen",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Beartooth",
    "concertDate": "2027-06-09",
    "city": "Zagreb",
@@ -7194,6 +9891,15 @@
    "url": "https://lambgoat.com/news/56300/static-x-reveal-2027-europeanuk-summer-tour-dates/"
   },
   {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-09",
+   "city": "Athens",
+   "country": "GR",
+   "venue": "Floyd",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Kreator",
    "concertDate": "2027-06-10",
    "city": "Dornbirn",
@@ -7203,6 +9909,15 @@
    "url": "https://themosh.net/kreator-summer-krushers-tour-2027/"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-10",
+   "city": "Ostrava",
+   "country": "CZ",
+   "venue": "Ostrava Arena",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Static-X",
    "concertDate": "2027-06-10",
    "city": "Gdańsk",
@@ -7210,6 +9925,15 @@
    "venue": "Mystic Festival",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56300/static-x-reveal-2027-europeanuk-summer-tour-dates/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-10",
+   "city": "Thessaloniki",
+   "country": "GR",
+   "venue": "MammothFest",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Beartooth",
@@ -7239,6 +9963,15 @@
    "url": "https://themosh.net/kreator-summer-krushers-tour-2027/"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-11",
+   "city": "Gdańsk",
+   "country": "PL",
+   "venue": "Mystic Festival",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Static-X",
    "concertDate": "2027-06-11",
    "city": "Berlin",
@@ -7246,6 +9979,15 @@
    "venue": "Columbia Theater",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56300/static-x-reveal-2027-europeanuk-summer-tour-dates/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-11",
+   "city": "Bucharest",
+   "country": "RO",
+   "venue": "Quantic Club",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Beartooth",
@@ -7266,6 +10008,15 @@
    "url": "https://lambgoat.com/news/56389/killswitch-engage-expand-european-2027-summer-tour-dates/"
   },
   {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-12",
+   "city": "Budapest",
+   "country": "HU",
+   "venue": "Barba Negra Red Stage",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
+  },
+  {
    "artist": "Killswitch Engage",
    "concertDate": "2027-06-13",
    "city": "München",
@@ -7284,6 +10035,15 @@
    "url": "https://themosh.net/kreator-summer-krushers-tour-2027/"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-13",
+   "city": "Kufstein",
+   "country": "AT",
+   "venue": "Festung Kufstein",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Static-X",
    "concertDate": "2027-06-13",
    "city": "Donington",
@@ -7291,6 +10051,15 @@
    "venue": "Download Festival",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56300/static-x-reveal-2027-europeanuk-summer-tour-dates/"
+  },
+  {
+   "artist": "Stratovarius",
+   "concertDate": "2027-06-13",
+   "city": "Pilsen",
+   "country": "CZ",
+   "venue": "Metalfest Open Air",
+   "source": "Arrow Lords of Metal",
+   "url": "https://arrowlordsofmetal.nl/stratovarius-celebrate-visions-on-2027-tour/"
   },
   {
    "artist": "Static-X",
@@ -7329,6 +10098,15 @@
    "url": "https://themosh.net/kreator-summer-krushers-tour-2027/"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-15",
+   "city": "Lyon",
+   "country": "FR",
+   "venue": "Halle Tony Garnier",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Static-X",
    "concertDate": "2027-06-15",
    "city": "Belfast",
@@ -7365,6 +10143,15 @@
    "url": "https://themosh.net/kreator-summer-krushers-tour-2027/"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-17",
+   "city": "Vitoria-Gasteiz",
+   "country": "ES",
+   "venue": "Azkena Rock Festival",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Static-X",
    "concertDate": "2027-06-17",
    "city": "Dessel",
@@ -7392,6 +10179,15 @@
    "url": "https://themosh.net/kreator-summer-krushers-tour-2027/"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-18",
+   "city": "Clisson",
+   "country": "FR",
+   "venue": "Hellfest",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Static-X",
    "concertDate": "2027-06-18",
    "city": "Clisson",
@@ -7417,6 +10213,15 @@
    "venue": "Garage",
    "source": "themosh.net",
    "url": "https://themosh.net/kreator-summer-krushers-tour-2027/"
+  },
+  {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-19",
+   "city": "Dessel",
+   "country": "BE",
+   "venue": "Graspop Metal Meeting",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
   },
   {
    "artist": "Static-X",
@@ -7689,6 +10494,15 @@
    "url": "https://powermetal.de/news/news-Impericon_Festival_2027__Acht_neue_Bands_mit_CURRENTS__THE_INTERRUPTERS_und_TERROR,64475.html"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-26",
+   "city": "Dresden",
+   "country": "DE",
+   "venue": "Filmnächte am Elbufer",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Silverstein",
    "concertDate": "2027-06-26",
    "city": "Münster",
@@ -7705,6 +10519,15 @@
    "venue": "Jera Open Air",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56300/static-x-reveal-2027-europeanuk-summer-tour-dates/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-06-26",
+   "city": "Spálené Poříčí",
+   "country": "CZ",
+   "venue": "Basin Fire Fest",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
   },
   {
    "artist": "The Devil Wears Prada",
@@ -7734,6 +10557,15 @@
    "url": "https://powermetal.de/news/news-Impericon_Festival_2027__Acht_neue_Bands_mit_CURRENTS__THE_INTERRUPTERS_und_TERROR,64475.html"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-27",
+   "city": "Stuttgart",
+   "country": "DE",
+   "venue": "Porsche Arena",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Beartooth",
    "concertDate": "2027-06-28",
    "city": "Lyon",
@@ -7759,6 +10591,15 @@
    "venue": "Le Bikini",
    "source": "themosh.net",
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-06-29",
+   "city": "Milan",
+   "country": "IT",
+   "venue": "Parco della Musica",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
   },
   {
    "artist": "Beartooth",
@@ -7797,6 +10638,15 @@
    "url": "https://www.ticketmaster.com/in-flames-tickets/artist/781515"
   },
   {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-07-01",
+   "city": "Cartagena",
+   "country": "ES",
+   "venue": "Rock Imperium",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
    "artist": "Beartooth",
    "concertDate": "2027-07-02",
    "city": "Viveiro",
@@ -7806,6 +10656,15 @@
    "url": "https://themosh.net/beartooth-2027-european-uk-tour/"
   },
   {
+   "artist": "Hatebreed",
+   "concertDate": "2027-07-03",
+   "city": "London",
+   "country": "GB",
+   "venue": "Wembley Stadium",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/lorna-shore-will-ramos-hair-auction-raises-25000/"
+  },
+  {
    "artist": "Kreator",
    "concertDate": "2027-07-03",
    "city": "Barcelona",
@@ -7813,6 +10672,33 @@
    "venue": "Barcelona Rock Fest",
    "source": "themosh.net",
    "url": "https://themosh.net/kreator-summer-krushers-tour-2027/"
+  },
+  {
+   "artist": "Lorna Shore",
+   "concertDate": "2027-07-03",
+   "city": "London",
+   "country": "GB",
+   "venue": "Wembley Stadium",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/lorna-shore-will-ramos-hair-auction-raises-25000/"
+  },
+  {
+   "artist": "Marilyn Manson",
+   "concertDate": "2027-07-03",
+   "city": "London",
+   "country": "GB",
+   "venue": "Wembley Stadium",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/marilyn-manson-expands-2027-european-tour/"
+  },
+  {
+   "artist": "Slipknot",
+   "concertDate": "2027-07-03",
+   "city": "London",
+   "country": "GB",
+   "venue": "Wembley Stadium",
+   "source": "Chaoszine",
+   "url": "https://chaoszine.net/lorna-shore-will-ramos-hair-auction-raises-25000/"
   },
   {
    "artist": "Beartooth",
@@ -7932,6 +10818,15 @@
    "url": "https://chaoszine.net/five-finger-death-punch-extend-anniversary-tour-with-more-european-summer-shows-in-2027/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-07-23",
+   "city": "Weil am Rhein",
+   "country": "DE",
+   "venue": "Baden in Blut",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Six Feet Under",
    "concertDate": "2027-07-23",
    "city": "Freissenbüttel",
@@ -8031,6 +10926,15 @@
    "url": "https://chaoszine.net/five-finger-death-punch-extend-anniversary-tour-with-more-european-summer-shows-in-2027/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-07-28",
+   "city": "Bergen",
+   "country": "NO",
+   "venue": "Beyond the Gates",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Six Feet Under",
    "concertDate": "2027-07-28",
    "city": "Ghimbav",
@@ -8038,6 +10942,15 @@
    "venue": "Rockstadt Extreme",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/six-feet-under-announce-return-to-europe-in-june-2027-trek-includes-bands-first-ever-dates-in-scotland-ireland-and-northern-ireland/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-07-29",
+   "city": "London",
+   "country": "GB",
+   "venue": "Barfly",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
   },
   {
    "artist": "Five Finger Death Punch",
@@ -8056,6 +10969,15 @@
    "venue": "Turock Open Air",
    "source": "BraveWords",
    "url": "https://bravewords.com/news/six-feet-under-announce-return-to-europe-in-june-2027-trek-includes-bands-first-ever-dates-in-scotland-ireland-and-northern-ireland/"
+  },
+  {
+   "artist": "Textures",
+   "concertDate": "2027-07-30",
+   "city": "Bristol",
+   "country": "GB",
+   "venue": "Exchange",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
   },
   {
    "artist": "Five Finger Death Punch",
@@ -8103,6 +11025,15 @@
    "url": "https://bravewords.com/news/six-feet-under-announce-return-to-europe-in-june-2027-trek-includes-bands-first-ever-dates-in-scotland-ireland-and-northern-ireland/"
   },
   {
+   "artist": "Textures",
+   "concertDate": "2027-08-01",
+   "city": "Sheffield",
+   "country": "GB",
+   "venue": "Radar Fest",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
+  },
+  {
    "artist": "Six Feet Under",
    "concertDate": "2027-08-02",
    "city": "Leipzig",
@@ -8148,6 +11079,15 @@
    "url": "https://bravewords.com/news/six-feet-under-announce-return-to-europe-in-june-2027-trek-includes-bands-first-ever-dates-in-scotland-ireland-and-northern-ireland/"
   },
   {
+   "artist": "Textures",
+   "concertDate": "2027-08-07",
+   "city": "Courtrai",
+   "country": "BE",
+   "venue": "Alcatraz Fest",
+   "source": "themosh.net",
+   "url": "https://themosh.net/textures-european-headlining-tour-2027/"
+  },
+  {
    "artist": "Heaven Shall Burn",
    "concertDate": "2027-08-14",
    "city": "Wien",
@@ -8157,7 +11097,133 @@
    "url": "https://www.metalglory.com/news-metal-to-the-core-2027-heaven-shall-burn/"
   },
   {
+   "artist": "Clawfinger",
+   "concertDate": "2027-08-18",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Eihwar",
+   "concertDate": "2027-08-18",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Finntroll",
+   "concertDate": "2027-08-18",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "HammerFall",
+   "concertDate": "2027-08-18",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Kupfergold",
+   "concertDate": "2027-08-18",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "A Secret Revealed",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Ahab",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "April Art",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
    "artist": "Architects",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Atreyu",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Brand of Sacrifice",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Dark Funeral",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Defiance HC",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Ellende",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Equilibrium",
    "concertDate": "2027-08-19",
    "city": "Dinkelsbühl",
    "country": "DE",
@@ -8175,6 +11241,150 @@
    "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
   },
   {
+   "artist": "Fimbul Winter",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Gutalax",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Hiraes",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "John Bush",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Lavina",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Long Distance Calling",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Lord of the Lost",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Malevolence",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Nile",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Peeling Flesh",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Saltatio Mortis",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Spitting Glass",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Sunborn",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "The Browning",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "The Wildhearts",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Venues",
+   "concertDate": "2027-08-19",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
    "artist": "Wolfheart",
    "concertDate": "2027-08-19",
    "city": "Dinkelsbühl",
@@ -8184,7 +11394,142 @@
    "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
   },
   {
+   "artist": "Ambush",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Angelus Apatrida",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Asenblut",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Blue Medusa",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Burning Witches",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Caliban",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Carnifex",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Combichrist",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Dust Bolt",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Edguy",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Elwood Stray",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "End of Green",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Fleshcrawl",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Fleshgod Apocalypse",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
    "artist": "Gloryhammer",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Halestorm",
    "concertDate": "2027-08-20",
    "city": "Dinkelsbühl",
    "country": "DE",
@@ -8202,7 +11547,241 @@
    "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
   },
   {
+   "artist": "Kataklysm",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Mittel Alta",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Necrotted",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Samurai Pizza Cats",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Seasons in Black",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Stillbirth",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Sworn",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "The Night Eternal",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Velvet Rush",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Wind Rose",
+   "concertDate": "2027-08-20",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Abbie Falls",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Accvsed",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Anaal Nathrakh",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Ankor",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Any Given Day",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Capacopter",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Children of Bodom",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Dödsrit",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Electric Callboy",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Eluveitie",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Emil Bulls",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Gaerea",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Heavysaurus",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Hurakan",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Infected Rain",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
    "artist": "Knife",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Left to Suffer",
    "concertDate": "2027-08-21",
    "city": "Dinkelsbühl",
    "country": "DE",
@@ -8220,7 +11799,70 @@
    "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
   },
   {
+   "artist": "Make Them Suffer",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Mono Inc.",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Nasty",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
    "artist": "Primal Fear",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Saurom",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Servant",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Shadow of Intent",
+   "concertDate": "2027-08-21",
+   "city": "Dinkelsbühl",
+   "country": "DE",
+   "venue": "Summer Breeze Open Air",
+   "source": "Summer Breeze (Tagesaufteilung)",
+   "url": "https://festivalisten.de/summer-breeze-2027-tagesaufteilung-tagestickets/"
+  },
+  {
+   "artist": "Warkings",
    "concertDate": "2027-08-21",
    "city": "Dinkelsbühl",
    "country": "DE",
@@ -8625,6 +12267,33 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-20",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Grünspan",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-20",
+   "city": "Hamburg",
+   "country": "DE",
+   "venue": "Grünspan",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-21",
+   "city": "Essen",
+   "country": "DE",
+   "venue": "Weststadthalle",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Overkill",
    "concertDate": "2027-10-21",
    "city": "Bochum",
@@ -8632,6 +12301,15 @@
    "venue": "Zeche",
    "source": "Musix / metal.de präsentiert",
    "url": "https://musix.de/overkill-kuendigen-name-it-later-tour-2027-an/"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-21",
+   "city": "Essen",
+   "country": "DE",
+   "venue": "Weststadthalle",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Within Temptation",
@@ -8661,6 +12339,15 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-22",
+   "city": "Nijmegen",
+   "country": "NL",
+   "venue": "Doornroosje",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Overkill",
    "concertDate": "2027-10-22",
    "city": "Osnabrück",
@@ -8668,6 +12355,15 @@
    "venue": "Hyde Park",
    "source": "Musix / metal.de präsentiert",
    "url": "https://musix.de/overkill-kuendigen-name-it-later-tour-2027-an/"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-22",
+   "city": "Nijmegen",
+   "country": "NL",
+   "venue": "Doornroosje",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Cannibal Corpse",
@@ -8688,6 +12384,15 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-23",
+   "city": "Sint-Niklaas",
+   "country": "BE",
+   "venue": "Casino",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Overkill",
    "concertDate": "2027-10-23",
    "city": "Saarbrücken",
@@ -8695,6 +12400,15 @@
    "venue": "Garage",
    "source": "Musix / metal.de präsentiert",
    "url": "https://musix.de/overkill-kuendigen-name-it-later-tour-2027-an/"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-23",
+   "city": "Sint-Niklaas",
+   "country": "BE",
+   "venue": "Casino",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Within Temptation",
@@ -8715,6 +12429,15 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-24",
+   "city": "London",
+   "country": "GB",
+   "venue": "Islington Assembly Hall",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Overkill",
    "concertDate": "2027-10-24",
    "city": "Geiselwind",
@@ -8722,6 +12445,15 @@
    "venue": "Eventzentrum",
    "source": "Musix / metal.de präsentiert",
    "url": "https://musix.de/overkill-kuendigen-name-it-later-tour-2027-an/"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-24",
+   "city": "London",
+   "country": "GB",
+   "venue": "Islington Assembly Hall",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Within Temptation",
@@ -8751,6 +12483,15 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-26",
+   "city": "Strasbourg",
+   "country": "FR",
+   "venue": "La Laiterie",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Overkill",
    "concertDate": "2027-10-26",
    "city": "Regensburg",
@@ -8760,6 +12501,15 @@
    "url": "https://musix.de/overkill-kuendigen-name-it-later-tour-2027-an/"
   },
   {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-26",
+   "city": "Strasbourg",
+   "country": "FR",
+   "venue": "La Laiterie",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Dream Theater",
    "concertDate": "2027-10-27",
    "city": "Prague",
@@ -8767,6 +12517,15 @@
    "venue": "O2 Arena",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-27",
+   "city": "Rennes",
+   "country": "FR",
+   "venue": "L'Antipode",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Overkill",
@@ -8787,6 +12546,15 @@
    "url": "https://www.holdtight.co/news?offset=1794232890283"
   },
   {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-27",
+   "city": "Rennes",
+   "country": "FR",
+   "venue": "L'Antipode",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Dream Theater",
    "concertDate": "2027-10-28",
    "city": "Lodz",
@@ -8805,6 +12573,15 @@
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-28",
+   "city": "Toulouse",
+   "country": "FR",
+   "venue": "Le Bascala",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Overkill",
    "concertDate": "2027-10-28",
    "city": "Bremen",
@@ -8812,6 +12589,15 @@
    "venue": "Tivoli",
    "source": "Musix / metal.de präsentiert",
    "url": "https://musix.de/overkill-kuendigen-name-it-later-tour-2027-an/"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-28",
+   "city": "Toulouse",
+   "country": "FR",
+   "venue": "Le Bascala",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Emil Bulls",
@@ -8823,6 +12609,15 @@
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-29",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Razzmatazz 2",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-10-29",
    "city": "Berlin",
@@ -8830,6 +12625,15 @@
    "venue": "Uber Arena",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-29",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Razzmatazz 2",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Dream Theater",
@@ -8850,6 +12654,15 @@
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-30",
+   "city": "Lyon",
+   "country": "FR",
+   "venue": "La Rayonne",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Overkill",
    "concertDate": "2027-10-30",
    "city": "Köln",
@@ -8868,6 +12681,15 @@
    "url": "https://www.holdtight.co/news?offset=1794232890283"
   },
   {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-30",
+   "city": "Lyon",
+   "country": "FR",
+   "venue": "La Rayonne",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Dream Theater",
    "concertDate": "2027-10-31",
    "city": "Bucharest",
@@ -8875,6 +12697,15 @@
    "venue": "Laminor",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-10-31",
+   "city": "Aarau",
+   "country": "CH",
+   "venue": "Kiff",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Overkill",
@@ -8893,6 +12724,15 @@
    "venue": "Lotto Arena",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-10-31",
+   "city": "Aarau",
+   "country": "CH",
+   "venue": "Kiff",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Dream Theater",
@@ -8922,6 +12762,15 @@
    "url": "https://chaoszine.net/wasp-announce-2027-uk-tour-with-kks-priest/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-02",
+   "city": "Milano",
+   "country": "IT",
+   "venue": "Legend Club",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Overkill",
    "concertDate": "2027-11-02",
    "city": "Lausanne",
@@ -8938,6 +12787,15 @@
    "venue": "Co-op Live",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-02",
+   "city": "Milano",
+   "country": "IT",
+   "venue": "Legend Club",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "W.A.S.P.",
@@ -8958,6 +12816,15 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-03",
+   "city": "Heidelberg",
+   "country": "DE",
+   "venue": "Halle02",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-03",
    "city": "London",
@@ -8967,6 +12834,15 @@
    "url": "https://www.holdtight.co/news?offset=1794232890283"
   },
   {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-03",
+   "city": "Heidelberg",
+   "country": "DE",
+   "venue": "Halle02",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Emil Bulls",
    "concertDate": "2027-11-04",
    "city": "Berlin",
@@ -8974,6 +12850,24 @@
    "venue": "Huxleys Neue Welt",
    "source": "ms-aktuell",
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
+  },
+  {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-04",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "MuffatHalle",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-04",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "MuffatHalle",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "W.A.S.P.",
@@ -8994,6 +12888,15 @@
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-05",
+   "city": "Ljubljana",
+   "country": "SI",
+   "venue": "Kino Siska",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-05",
    "city": "Paris",
@@ -9001,6 +12904,15 @@
    "venue": "Accor Arena",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-05",
+   "city": "Ljubljana",
+   "country": "SI",
+   "venue": "Kino Siska",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "W.A.S.P.",
@@ -9030,6 +12942,15 @@
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-06",
+   "city": "Košice",
+   "country": "SK",
+   "venue": "Collosseum",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-06",
    "city": "Amsterdam",
@@ -9037,6 +12958,15 @@
    "venue": "Ziggo Dome",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-06",
+   "city": "Košice",
+   "country": "SK",
+   "venue": "Collosseum",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "W.A.S.P.",
@@ -9084,6 +13014,15 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-09",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Hellraiser",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-09",
    "city": "Kraków",
@@ -9091,6 +13030,15 @@
    "venue": "Tauron Arena",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-09",
+   "city": "Leipzig",
+   "country": "DE",
+   "venue": "Hellraiser",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Dream Theater",
@@ -9102,6 +13050,15 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-10",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Astra",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-10",
    "city": "Budapest",
@@ -9109,6 +13066,15 @@
    "venue": "MVM Dome",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-10",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Astra",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Within Temptation",
@@ -9201,6 +13167,15 @@
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-13",
+   "city": "Vilnius",
+   "country": "LT",
+   "venue": "Loftas",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-13",
    "city": "Wien",
@@ -9208,6 +13183,15 @@
    "venue": "Stadthalle",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-13",
+   "city": "Vilnius",
+   "country": "LT",
+   "venue": "Loftas",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Within Temptation",
@@ -9226,6 +13210,24 @@
    "venue": "Palazzo Dello Sport",
    "source": "Lambgoat",
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
+  },
+  {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-14",
+   "city": "Helsinki",
+   "country": "FI",
+   "venue": "Ääniwalli",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-14",
+   "city": "Helsinki",
+   "country": "FI",
+   "venue": "Ääniwalli",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Powerwolf",
@@ -9255,6 +13257,15 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-16",
+   "city": "Stockholm",
+   "country": "SE",
+   "venue": "Kulturhuset",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-16",
    "city": "Zurich",
@@ -9262,6 +13273,15 @@
    "venue": "Hallenstadion",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-16",
+   "city": "Stockholm",
+   "country": "SE",
+   "venue": "Kulturhuset",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Within Temptation",
@@ -9282,6 +13302,24 @@
    "url": "https://lambgoat.com/news/56130/dream-theater-announce-2027-european-uk-tour/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-17",
+   "city": "Oslo",
+   "country": "NO",
+   "venue": "Rockefeller",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-17",
+   "city": "Oslo",
+   "country": "NO",
+   "venue": "Rockefeller",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Within Temptation",
    "concertDate": "2027-11-17",
    "city": "Berlin",
@@ -9300,6 +13338,15 @@
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-18",
+   "city": "Gothenburg",
+   "country": "SE",
+   "venue": "Monument",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-18",
    "city": "Stuttgart",
@@ -9307,6 +13354,15 @@
    "venue": "Hanns-Martin-Schleyer-Halle",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-18",
+   "city": "Gothenburg",
+   "country": "SE",
+   "venue": "Monument",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Emil Bulls",
@@ -9318,6 +13374,15 @@
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-19",
+   "city": "Aarhus",
+   "country": "DK",
+   "venue": "VoxHall",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-19",
    "city": "Frankfurt am Main",
@@ -9325,6 +13390,15 @@
    "venue": "Festhalle",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-19",
+   "city": "Aarhus",
+   "country": "DK",
+   "venue": "VoxHall",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Within Temptation",
@@ -9354,6 +13428,15 @@
    "url": "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
   },
   {
+   "artist": "Old Man's Child",
+   "concertDate": "2027-11-20",
+   "city": "Bremen",
+   "country": "DE",
+   "venue": "Tivoli",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
+  },
+  {
    "artist": "Powerwolf",
    "concertDate": "2027-11-20",
    "city": "München",
@@ -9361,6 +13444,15 @@
    "venue": "Olympiahalle",
    "source": "Hold Tight",
    "url": "https://www.holdtight.co/news?offset=1794232890283"
+  },
+  {
+   "artist": "Septicflesh",
+   "concertDate": "2027-11-20",
+   "city": "Bremen",
+   "country": "DE",
+   "venue": "Tivoli",
+   "source": "BraveWords",
+   "url": "https://bravewords.com/news/old-mans-child-sign-with-napalm-records-co-headlining-tour-with-septicflesh-announced-for-october-november-2027/"
   },
   {
    "artist": "Within Temptation",
@@ -9771,6 +13863,10 @@
    "genre": "Death Metal"
   },
   {
+   "artist": "Aetherian",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Agruss",
    "genre": "Black Metal"
   },
@@ -10037,6 +14133,10 @@
   {
    "artist": "Contrarian",
    "genre": "Progressive Metal"
+  },
+  {
+   "artist": "Cosmic Eve",
+   "genre": "Doom/Stoner"
   },
   {
    "artist": "Craneium",
@@ -10471,6 +14571,10 @@
    "genre": "Heavy Metal"
   },
   {
+   "artist": "INEVITABLE",
+   "genre": "Progressive Metal"
+  },
+  {
    "artist": "Infant Annihilator",
    "genre": "Death Metal"
   },
@@ -10595,6 +14699,10 @@
    "genre": "Power Metal"
   },
   {
+   "artist": "Lucifuge",
+   "genre": "Black Metal"
+  },
+  {
    "artist": "Man With A Mission",
    "genre": "Heavy Metal"
   },
@@ -10651,6 +14759,10 @@
    "genre": "Metalcore"
   },
   {
+   "artist": "Mnemocide",
+   "genre": "Death Metal"
+  },
+  {
    "artist": "Monasterium",
    "genre": "Doom/Stoner"
   },
@@ -10673,6 +14785,10 @@
   {
    "artist": "Moyra",
    "genre": "Death Metal"
+  },
+  {
+   "artist": "MURASHITA",
+   "genre": "Thrash Metal"
   },
   {
    "artist": "MxPx",
@@ -10733,6 +14849,10 @@
   {
    "artist": "Osmazome / Sadoghoul",
    "genre": "Black Metal"
+  },
+  {
+   "artist": "Outre-Tombe",
+   "genre": "Death Metal"
   },
   {
    "artist": "Overpower",
@@ -10985,6 +15105,10 @@
   {
    "artist": "Supremative / Genocidal Rites",
    "genre": "Black Metal"
+  },
+  {
+   "artist": "Sybreed",
+   "genre": "Heavy Metal"
   },
   {
    "artist": "Takida",
@@ -11249,6 +15373,76 @@
  ],
  "videos": [
   {
+   "artist": "Face Yourself",
+   "title": "Ungrateful",
+   "videoId": "EtEM1vuDT9w",
+   "channel": "Face Yourself",
+   "album": "Ungrateful"
+  },
+  {
+   "artist": "Gallows",
+   "title": "Rot",
+   "videoId": "m3yWfgBlhGE",
+   "channel": "Gallows",
+   "album": "Rot"
+  },
+  {
+   "artist": "Manntra",
+   "title": "Iron Storm",
+   "videoId": "rq_DsNQnQNI",
+   "channel": "Napalm Records",
+   "album": "Wild Hunt"
+  },
+  {
+   "artist": "Dragony",
+   "title": "The Erlking",
+   "videoId": "t1InX3-fSeM",
+   "channel": "Steamhammer",
+   "album": "Folklorn"
+  },
+  {
+   "artist": "League Of Distortion",
+   "title": "This Ship's A Wreck",
+   "videoId": "Xz2Vngqv2yI",
+   "channel": "Napalm Records",
+   "album": "Sick Of Bullshit"
+  },
+  {
+   "artist": "Venues",
+   "title": "SHEEN",
+   "videoId": "DJcdmnj3POw",
+   "channel": "Arising Empire",
+   "album": "SHEEN"
+  },
+  {
+   "artist": "Dust Bolt",
+   "title": "My Monkey Mind",
+   "videoId": "CLRPLTqrV2A",
+   "channel": "DUST↯BOLT ",
+   "album": "My Monkey Mind"
+  },
+  {
+   "artist": "The Word Alive",
+   "title": "Lethal Dose",
+   "videoId": "YpOULRBqLAU",
+   "channel": "TheWordAliveVEVO",
+   "album": "Lethal Dose"
+  },
+  {
+   "artist": "Delain",
+   "title": "Forsaken Flame",
+   "videoId": "PJn1auZAhvg",
+   "channel": "Napalm Records",
+   "album": "Lyra"
+  },
+  {
+   "artist": "Crownshift",
+   "title": "The Shadows We Buried",
+   "videoId": "MwSE5PJSDrA",
+   "channel": "Nuclear Blast Records",
+   "album": "The Shadows We Buried"
+  },
+  {
    "artist": "Charlotte Wessels' The Obsession",
    "title": "Weeping Madonna",
    "videoId": "OHVGdnaaL7A",
@@ -11387,76 +15581,6 @@
    "videoId": "Do0JgIG-Lvs",
    "channel": "Napalm Records",
    "album": "The Legend of the Six Kings"
-  },
-  {
-   "artist": "Sentient Ignition",
-   "title": "Where Death Has No Dominion",
-   "videoId": "RUyodDzXz4Y",
-   "channel": "Sentient Ignition",
-   "album": "Maps Of Ancient Light"
-  },
-  {
-   "artist": "Man With A Mission",
-   "title": "Turn The Tables",
-   "videoId": "DOfnxbKTeIE",
-   "channel": "mwamjapan",
-   "album": "The Circus"
-  },
-  {
-   "artist": "Trivium",
-   "title": "Crown In The Grave",
-   "videoId": "q08vc253eKw",
-   "channel": "Trivium",
-   "album": "Crown in the Grave"
-  },
-  {
-   "artist": "Hanabie.",
-   "title": "Perfect Matcha Day",
-   "videoId": "eig2a9sGQJ0",
-   "channel": "花冷え。公式YouTubeチャンネル",
-   "album": "Umami"
-  },
-  {
-   "artist": "Blind Channel",
-   "title": "Messiah",
-   "videoId": "-ySBGGi_rN8",
-   "channel": "Blind Channel",
-   "album": "Painstream"
-  },
-  {
-   "artist": "Northlane",
-   "title": "Anemoia feat. Dayseeker",
-   "videoId": "m5RZK6UwhQQ",
-   "channel": "Northlane",
-   "album": "Anemoia"
-  },
-  {
-   "artist": "Suicide Silence",
-   "title": "Graceless",
-   "videoId": "LJ3Nmsjysw4",
-   "channel": "Suicide Silence",
-   "album": "Graceless"
-  },
-  {
-   "artist": "Hatebreed",
-   "title": "Kill Count Increase",
-   "videoId": "A1xcFqhfVYk",
-   "channel": "Hatebreed",
-   "album": "Fatal Paradox"
-  },
-  {
-   "artist": "Carnifex",
-   "title": "More Than Misery",
-   "videoId": "6OYqFMevLY0",
-   "channel": "SUMERIAN",
-   "album": "More than Misery"
-  },
-  {
-   "artist": "Enslaved",
-   "title": "Solar Will",
-   "videoId": "K8yPilIDAH0",
-   "channel": "Nuclear Blast Records",
-   "album": "Mið"
   }
  ]
 }
